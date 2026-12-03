@@ -1,0 +1,71 @@
+name: Zulearn competition acceptance
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  native-and-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Native regression
+        run: |
+          node --check docs/app.js
+          node --check docs/model.js
+          node scripts/test-learning.cjs
+          node scripts/test-priority-v2.cjs
+      - name: Browser acceptance
+        run: |
+          npm install --no-save --no-package-lock playwright@1.51.1
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8000 --directory docs > /tmp/zulearn-server.log 2>&1 &
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            for(const [width,height] of [[320,800],[390,844],[1366,900]]){
+              const page=await browser.newPage({viewport:{width,height}});
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.goto('http://localhost:8000/');
+              await page.waitForFunction(()=>!!globalThis.ZulearnApp);
+              assert.equal(await page.locator('nav a').count(),2);
+              assert.equal(await page.locator('[data-unit]').count(),21);
+              assert.equal(await page.locator('#platformCatalogue').evaluate(e=>e.open),false);
+              assert.equal(await page.locator('[data-active-platform]').count(),3);
+              for(const theme of ['light','dark']){
+                await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'resources overflow '+width+' '+theme);
+                const checkbox=page.locator('[data-unit="UNIT-COMP-01"]');
+                await checkbox.check();
+                assert.equal(await page.evaluate(()=>ZulearnApp.getPending()['UNIT-COMP-01'].record.status),'completed_reported');
+                assert.equal(await page.evaluate(()=>Object.keys(ZulearnApp.getProgress().records).length),0);
+                await page.locator('[data-review]').first().click();
+                assert.ok((await page.locator('#batchText').inputValue()).includes('UNIT-COMP-01'));
+                await page.locator('[data-discard]').click();
+                assert.equal(await page.evaluate(()=>Object.keys(ZulearnApp.getPending()).length),0);
+                await page.locator('nav a[href="#bank"]').click();
+                await page.waitForFunction(()=>!document.getElementById('bank').hidden);
+                assert.equal(await page.locator('#activeBank').count(),1);
+                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'bank overflow '+width+' '+theme);
+                await page.locator('nav a[href="#resources"]').click();
+                await page.waitForFunction(()=>!document.getElementById('resources').hidden);
+              }
+              await page.locator('#platformCatalogue > summary').click();
+              assert.equal(await page.locator('#platformCatalogue [data-unit]').count(),0);
+              assert.deepEqual(errors,[]);
+              await page.close();
+              console.log('PASS viewport '+width+' both themes and progress interaction');
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          NODE
