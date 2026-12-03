@@ -1,0 +1,1928 @@
+{
+  "schema_version": 1,
+  "authority": "Owner decision 2026-12-03: one ordered competition path, no comprehensive PhD or literature obligations.",
+  "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
+  "sections": [
+    {
+      "title": "01 · Arithmetic, algebra and independent Python",
+      "children": [
+        {
+          "id": "LP-FRA-01",
+          "title": "Understand what a fraction means",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/learning/NOW.md",
+          "kind": "selected resource",
+          "scope": "Learn fraction meaning; independently demonstrate LC-01.",
+          "evidence": "Public source locator; login access not tested."
+        },
+        {
+          "title": "Elementary mathematics · complementary problems",
+          "children": [
+            {
+              "id": "OS-PA2-TI-4.29",
+              "title": "OpenStax 4.29 · Construct an equivalent fraction",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.29",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.29",
+              "committed_id": "OS-PA2-TI-4.29",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Construct an equivalent fraction. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.11",
+              "title": "OpenStax 4.11 · Represent an improper fraction",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.11",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.11",
+              "committed_id": "OS-PA2-TI-4.11",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Represent an improper fraction. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.31",
+              "title": "OpenStax 4.31 · Transfer fractions onto a number line",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.31",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.31",
+              "committed_id": "OS-PA2-TI-4.31",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Transfer fractions onto a number line. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.47",
+              "title": "OpenStax 4.47 · Model fraction multiplication",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.47",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.47",
+              "committed_id": "OS-PA2-TI-4.47",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Model fraction multiplication. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.49",
+              "title": "OpenStax 4.49 · Multiply and simplify fractions",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.49",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.49",
+              "committed_id": "OS-PA2-TI-4.49",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Multiply and simplify fractions. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.61",
+              "title": "OpenStax 4.61 · Model fraction division",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.61",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.61",
+              "committed_id": "OS-PA2-TI-4.61",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Model fraction division. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.125",
+              "title": "OpenStax 4.125 · Find a least common denominator",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.125",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.125",
+              "committed_id": "OS-PA2-TI-4.125",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Find a least common denominator. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.133",
+              "title": "OpenStax 4.133 · Add fractions with different units",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.133",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.133",
+              "committed_id": "OS-PA2-TI-4.133",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Add fractions with different units. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-4.139",
+              "title": "OpenStax 4.139 · Subtract with a nontrivial common denominator",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-4.139",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-4.139",
+              "committed_id": "OS-PA2-TI-4.139",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Subtract with a nontrivial common denominator. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.5",
+              "title": "OpenStax 5.5 · Read thousandths",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.5",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.5",
+              "committed_id": "OS-PA2-TI-5.5",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Read thousandths. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.7",
+              "title": "OpenStax 5.7 · Connect decimals to exact fractions",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.7",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.7",
+              "committed_id": "OS-PA2-TI-5.7",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Connect decimals to exact fractions. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.17",
+              "title": "OpenStax 5.17 · Round using place value",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.17",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.17",
+              "committed_id": "OS-PA2-TI-5.17",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Round using place value. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.21",
+              "title": "OpenStax 5.21 · Align decimal places for addition",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.21",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.21",
+              "committed_id": "OS-PA2-TI-5.21",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Align decimal places for addition. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.33",
+              "title": "OpenStax 5.33 · Scale decimal products",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.33",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.33",
+              "committed_id": "OS-PA2-TI-5.33",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Scale decimal products. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.45",
+              "title": "OpenStax 5.45 · Divide by a small decimal",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.45",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.45",
+              "committed_id": "OS-PA2-TI-5.45",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Divide by a small decimal. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-5.115",
+              "title": "OpenStax 5.115 · Distinguish an ordered ratio",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-5.115",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-5.115",
+              "committed_id": "OS-PA2-TI-5.115",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Distinguish an ordered ratio. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-6.5",
+              "title": "OpenStax 6.5 · Convert percent to a fraction",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-6.5",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-6.5",
+              "committed_id": "OS-PA2-TI-6.5",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Convert percent to a fraction. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-3.1",
+              "title": "OpenStax 3.1 · Place signed quantities on a number line",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-3.1",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-3.1",
+              "committed_id": "OS-PA2-TI-3.1",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Place signed quantities on a number line. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-3.31",
+              "title": "OpenStax 3.31 · Explain addition of a negative",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-3.31",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-3.31",
+              "committed_id": "OS-PA2-TI-3.31",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Explain addition of a negative. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-3.65",
+              "title": "OpenStax 3.65 · Explain subtraction of a negative",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-3.65",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-3.65",
+              "committed_id": "OS-PA2-TI-3.65",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Explain subtraction of a negative. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-3.93",
+              "title": "OpenStax 3.93 · Apply and explain signed multiplication",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-3.93",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-3.93",
+              "committed_id": "OS-PA2-TI-3.93",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Apply and explain signed multiplication. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-3.97",
+              "title": "OpenStax 3.97 · Apply signed division",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-3.97",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-3.97",
+              "committed_id": "OS-PA2-TI-3.97",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Apply signed division. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.13",
+              "title": "OpenStax 2.13 · Evaluate integer powers",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.13",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.13",
+              "committed_id": "OS-PA2-TI-2.13",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Evaluate integer powers. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.15",
+              "title": "OpenStax 2.15 · Use parentheses and operation order",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.15",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.15",
+              "committed_id": "OS-PA2-TI-2.15",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Use parentheses and operation order. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-10.125",
+              "title": "OpenStax 10.125 · Interpret negative exponents",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-10.125",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-10.125",
+              "committed_id": "OS-PA2-TI-10.125",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Interpret negative exponents. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.27",
+              "title": "OpenStax 2.27 · Substitute in an expression",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.27",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.27",
+              "committed_id": "OS-PA2-TI-2.27",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Substitute in an expression. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.41",
+              "title": "OpenStax 2.41 · Combine like terms",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.41",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.41",
+              "committed_id": "OS-PA2-TI-2.41",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Combine like terms. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.49",
+              "title": "OpenStax 2.49 · Translate grouping into algebra",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.49",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.49",
+              "committed_id": "OS-PA2-TI-2.49",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Translate grouping into algebra. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.55",
+              "title": "OpenStax 2.55 · Check a proposed solution",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.55",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.55",
+              "committed_id": "OS-PA2-TI-2.55",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Check a proposed solution. No programming or prior mastery of this operation is assumed."
+            },
+            {
+              "id": "OS-PA2-TI-2.61",
+              "title": "OpenStax 2.61 · Preserve equality while solving",
+              "platform": "Zulearn",
+              "url": "#problem-OS-PA2-TI-2.61",
+              "kind": "complementary problem",
+              "source_id": "OS-PA2-TI-2.61",
+              "committed_id": "OS-PA2-TI-2.61",
+              "scope": "Complete exact source activity.",
+              "evidence": "Elementary prerequisite bridge: Preserve equality while solving. No programming or prior mastery of this operation is assumed."
+            }
+          ]
+        },
+        {
+          "id": "LP-MAT-LOG",
+          "title": "Functions, exponentials and logarithms · MAT-LOG",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md",
+          "source_id": "MAT-LOG",
+          "kind": "worksheet",
+          "scope": "Function notation, domains and inverse operations.",
+          "locator": "Search MAT-LOG in linked file.",
+          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "id": "LP-PYTHON",
+          "title": "Python foundations · CODE-01–06",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/learning/LESSONS.md",
+          "kind": "selected resource",
+          "scope": "Six existing introductory lessons; test independently.",
+          "evidence": "Public source locator; login access not tested."
+        }
+      ]
+    },
+    {
+      "title": "02 · Arrays, algorithms and mathematical foundations",
+      "children": [
+        {
+          "id": "LP-UNIT-TT-PLAN-NUMPY",
+          "title": "NumPy Sheet — Array Creation, Indexing & Slicing, Vectorized Operations, Array Utilities",
+          "platform": "TensorTonic",
+          "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+          "source_id": "UNIT-TT-PLAN-NUMPY",
+          "kind": "Study Plans & Roadmap",
+          "scope": "Array Creation, Indexing & Slicing, Vectorized Operations, Array Utilities",
+          "locator": "Study Plans & Roadmap → NumPy Sheet",
+          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+        },
+        {
+          "title": "Deep-Path · Toolbox: Algorithms and Data Structures",
+          "children": [
+            {
+              "id": "D104",
+              "title": "Part 12 · Arrays, strings and two pointers",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D104",
+              "kind": "concept",
+              "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+              "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 104. Arrays, strings and two pointers",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+              "committed_id": "D104"
+            },
+            {
+              "id": "D105",
+              "title": "Part 12 · Hashing, heaps, stacks and queues",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D105",
+              "kind": "concept",
+              "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+              "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 105. Hashing, heaps, stacks and queues",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+              "committed_id": "D105"
+            },
+            {
+              "id": "D106",
+              "title": "Part 12 · Linked lists, trees and tries",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D106",
+              "kind": "concept",
+              "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+              "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 106. Linked lists, trees and tries",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+              "committed_id": "D106"
+            },
+            {
+              "id": "D107",
+              "title": "Part 12 · Graphs, grids and dynamic programming",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D107",
+              "kind": "concept",
+              "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+              "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 107. Graphs, grids and dynamic programming",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+              "committed_id": "D107"
+            }
+          ]
+        },
+        {
+          "id": "LP-MAT-PROOF",
+          "title": "Proof, induction and counterexamples · MAT-PROOF (1, 3, 4)",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md",
+          "source_id": "MAT-PROOF",
+          "kind": "worksheet",
+          "scope": "Induction, graph invariant and independence counterexample.",
+          "locator": "Search MAT-PROOF in linked file.",
+          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "title": "Deep-Path · matrix and tensor foundations",
+          "children": [
+            {
+              "id": "LP-D001",
+              "title": "Part 01 · Vectors and Matrices — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D001",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 1. Vectors and Matrices",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "D024",
+              "title": "Part 02 · Tensor Puzzles: broadcasting fluency",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D024",
+              "kind": "concept",
+              "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 24. Tensor Puzzles: broadcasting fluency",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+              "committed_id": "D024"
+            },
+            {
+              "id": "LP-D110",
+              "title": "Part 14 · Linear algebra drills — rank, eigenvectors, orthogonality and decompositions (math and coding)",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D110",
+              "kind": "concept",
+              "scope": "rank, eigenvectors, orthogonality and decompositions (math and coding)",
+              "locator": "Deep-Path Everything → Part 14 Toolbox: Math Drills → 110. Linear algebra drills",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            }
+          ]
+        },
+        {
+          "id": "LP-MAT-GEO",
+          "title": "Coordinate geometry and geometric series · MAT-GEO (2–3)",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md",
+          "source_id": "MAT-GEO",
+          "kind": "worksheet",
+          "scope": "Right-angle rotations and geometric sums.",
+          "locator": "Search MAT-GEO in linked file.",
+          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "id": "LP-UNIT-TT-PLAN-CALCULUS",
+          "title": "Calculus for ML — Foundations, Single-Variable Differentiation, Integration & Probability Calculus, Multivariable & Matrix Calculus",
+          "platform": "TensorTonic",
+          "url": "https://www.tensortonic.com/study-plans/math-calculus",
+          "source_id": "UNIT-TT-PLAN-CALCULUS",
+          "kind": "Study Plans & Roadmap",
+          "scope": "Foundations, Single-Variable Differentiation, Integration & Probability Calculus, Multivariable & Matrix Calculus",
+          "locator": "Study Plans & Roadmap → Calculus for ML",
+          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+        },
+        {
+          "id": "LP-UNIT-TT-PLAN-PROBABILITY",
+          "title": "Probability & Statistics — Descriptive Statistics, Probability Fundamentals, Distributions, Sampling & CLT",
+          "platform": "TensorTonic",
+          "url": "https://www.tensortonic.com/study-plans/math-probability",
+          "source_id": "UNIT-TT-PLAN-PROBABILITY",
+          "kind": "Study Plans & Roadmap",
+          "scope": "Descriptive Statistics, Probability Fundamentals, Distributions, Sampling & CLT",
+          "locator": "Study Plans & Roadmap → Probability & Statistics",
+          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+        }
+      ]
+    },
+    {
+      "title": "03 · Classical ML and trustworthy evaluation",
+      "children": [
+        {
+          "title": "Deep-Path · Classical Machine Learning",
+          "children": [
+            {
+              "id": "LP-D002",
+              "title": "Part 01 · Linear Regression — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D002",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 2. Linear Regression",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D003",
+              "title": "Part 01 · Data, Splits and Baselines — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D003",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 3. Data, Splits and Baselines",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D004",
+              "title": "Part 01 · Regression Metrics and Diagnosis — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D004",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 4. Regression Metrics and Diagnosis",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D005",
+              "title": "Part 01 · Regularization and Generalization — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D005",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 5. Regularization and Generalization",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D007",
+              "title": "Part 01 · Hypothesis Testing and Experiments — paired comparisons, uncertainty and experiment design (math and problems)",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D007",
+              "kind": "concept",
+              "scope": "paired comparisons, uncertainty and experiment design (math and problems)",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 7. Hypothesis Testing and Experiments",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D008",
+              "title": "Part 01 · Bayesian Inference — posterior inference and predictive uncertainty (math and problems)",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D008",
+              "kind": "concept",
+              "scope": "posterior inference and predictive uncertainty (math and problems)",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 8. Bayesian Inference",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D010",
+              "title": "Part 01 · Logistic Regression — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D010",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 10. Logistic Regression",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D011",
+              "title": "Part 01 · Classification Metrics: thresholds, imbalance and calibration — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D011",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 11. Classification Metrics: thresholds, imbalance and calibration",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D015",
+              "title": "Part 01 · Information Theory — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D015",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 15. Information Theory",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D019",
+              "title": "Part 01 · Clustering and Mixture Models — clustering and mixture models (math and problems)",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D019",
+              "kind": "concept",
+              "scope": "clustering and mixture models (math and problems)",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 19. Clustering and Mixture Models",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D020",
+              "title": "Part 01 · PCA and Dimensionality Reduction — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D020",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 20. PCA and Dimensionality Reduction",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            }
+          ]
+        },
+        {
+          "id": "LP-TT-LEAKAGE",
+          "title": "Data splits and leakage",
+          "platform": "TensorTonic",
+          "url": "https://www.tensortonic.com/ml-design/leakage",
+          "kind": "selected resource",
+          "scope": "Entity/time splits, near duplicates and fitting boundaries.",
+          "evidence": "Public source locator; login access not tested."
+        }
+      ]
+    },
+    {
+      "title": "04 · Neural networks and visual representation",
+      "children": [
+        {
+          "title": "Deep-Path · Deep Learning",
+          "children": [
+            {
+              "id": "LP-D025",
+              "title": "Part 02 · Neurons, Activations and Backprop — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D025",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 25. Neurons, Activations and Backprop",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D026",
+              "title": "Part 02 · Training an MLP: initialization, parameters and convergence — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D026",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 26. Training an MLP: initialization, parameters and convergence",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D027",
+              "title": "Part 02 · PyTorch: tensors, autograd and modules — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D027",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 27. PyTorch: tensors, autograd and modules",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D029",
+              "title": "Part 02 · Optimizers and Learning-Rate Schedules — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D029",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 29. Optimizers and Learning-Rate Schedules",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D030",
+              "title": "Part 02 · Normalization Layers — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D030",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 30. Normalization Layers",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D031",
+              "title": "Part 02 · Regularization and Losses for Deep Nets — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D031",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 31. Regularization and Losses for Deep Nets",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D032",
+              "title": "Part 02 · Training Mechanics: precision, checkpointing, data loading — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D032",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 32. Training Mechanics: precision, checkpointing, data loading",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D042",
+              "title": "Part 02 · Softmax in finite precision: collapse, cancellation and grokking — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D042",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 42. Softmax in finite precision: collapse, cancellation and grokking",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-3B579ABA3C31",
+              "title": "Neural Networks From Scratch: Forward and Backward",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-3B579ABA3C31",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Neural Networks From Scratch: Forward and Backward",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            }
+          ]
+        },
+        {
+          "title": "Deep-Path · vision and object representations",
+          "children": [
+            {
+              "id": "LP-D033",
+              "title": "Part 02 · Convolutional Networks and Computer Vision — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D033",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 33. Convolutional Networks and Computer Vision",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D034",
+              "title": "Part 02 · Classical Computer Vision: filters, features and geometry — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D034",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 34. Classical Computer Vision: filters, features and geometry",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D035",
+              "title": "Part 02 · Object Detection and Segmentation — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D035",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 35. Object Detection and Segmentation",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D039",
+              "title": "Part 02 · Autoencoders, GANs and Contrastive Learning — autoencoders and contrastive representation learning only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D039",
+              "kind": "concept",
+              "scope": "autoencoders and contrastive representation learning only",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 39. Autoencoders, GANs and Contrastive Learning",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D040",
+              "title": "Part 02 · Learning with Fewer Labels — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D040",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 40. Learning with Fewer Labels",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-179304F280FB",
+              "title": "Build a Trainable CNN from Scratch in NumPy",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-179304F280FB",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Build a Trainable CNN from Scratch in NumPy",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-55570E5C61E3",
+              "title": "Classical Computer Vision from Scratch: Filters, Edges, Corners and a Panorama — filters, edges, corners; omit panorama capstone",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-55570E5C61E3",
+              "kind": "Projects",
+              "scope": "filters, edges, corners; omit panorama capstone",
+              "locator": "Projects → Classical Computer Vision from Scratch: Filters, Edges, Corners and a Panorama",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-LAB-CNN",
+              "title": "Train a Tiny CNN Image Classifier",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/labs/91c76ab2-7d3a-43a7-98ce-385aab6f1691",
+              "kind": "selected resource",
+              "scope": "Implement model/training contract; one run and held-out pattern changes.",
+              "evidence": "Public source locator; login access not tested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "05 · Grid abstraction, compositional reasoning and symbolic search",
+      "children": [
+        {
+          "id": "LP-ALG-LANG",
+          "title": "Expression trees and recursive evaluation · ALG-LANG (2–3)",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/ALGORITHMS_TCS.md",
+          "source_id": "ALG-LANG",
+          "kind": "worksheet",
+          "scope": "Recursive functions, bounded expression AST evaluation without unrestricted eval.",
+          "locator": "Search ALG-LANG in linked file.",
+          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "id": "LP-ALG-SYN",
+          "title": "Typed DSL synthesis and constraint-guided search · ALG-SYN",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/ALGORITHMS_TCS.md",
+          "source_id": "ALG-SYN",
+          "kind": "worksheet",
+          "scope": "Bounded typed enumeration, semantic equivalence, consistency and ambiguity; existing task, not a new original problem.",
+          "locator": "Search ALG-SYN in linked file.",
+          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "title": "ARC-AGI · public training tasks",
+          "children": [
+            {
+              "id": "LP-ARC-007bbfb7",
+              "title": "ARC-AGI training task 007bbfb7",
+              "platform": "Zulearn",
+              "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/007bbfb7.json",
+              "kind": "selected resource",
+              "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
+              "evidence": "Public source locator; login access not tested."
+            },
+            {
+              "id": "LP-ARC-00d62c1b",
+              "title": "ARC-AGI training task 00d62c1b",
+              "platform": "Zulearn",
+              "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/00d62c1b.json",
+              "kind": "selected resource",
+              "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
+              "evidence": "Public source locator; login access not tested."
+            },
+            {
+              "id": "LP-ARC-025d127b",
+              "title": "ARC-AGI training task 025d127b",
+              "platform": "Zulearn",
+              "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/025d127b.json",
+              "kind": "selected resource",
+              "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
+              "evidence": "Public source locator; login access not tested."
+            },
+            {
+              "id": "LP-ARC-0520fde7",
+              "title": "ARC-AGI training task 0520fde7",
+              "platform": "Zulearn",
+              "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/0520fde7.json",
+              "kind": "selected resource",
+              "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
+              "evidence": "Public source locator; login access not tested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "06 · Reinforcement learning, planning and games",
+      "children": [
+        {
+          "title": "Deep-Path · Reinforcement Learning (Sutton and Barto)",
+          "children": [
+            {
+              "id": "LP-D069",
+              "title": "Part 05 · Bandits — math, intuition and coding problems; non-gambling examples only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D069",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems; non-gambling examples only",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 69. Bandits",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D070",
+              "title": "Part 05 · MDPs and dynamic programming — math, intuition and coding problems; non-gambling examples only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D070",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems; non-gambling examples only",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 70. MDPs and dynamic programming",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D071",
+              "title": "Part 05 · Monte Carlo and temporal-difference learning — math, intuition and coding problems; non-gambling examples only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D071",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems; non-gambling examples only",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 71. Monte Carlo and temporal-difference learning",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D072",
+              "title": "Part 05 · n-step Methods and Eligibility Traces — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D072",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 72. n-step Methods and Eligibility Traces",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D073",
+              "title": "Part 05 · Function Approximation: semi-gradient TD, tile coding, the deadly triad — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D073",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 73. Function Approximation: semi-gradient TD, tile coding, the deadly triad",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D074",
+              "title": "Part 05 · Planning and Dyna — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D074",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 74. Planning and Dyna",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D075",
+              "title": "Part 05 · Policy Gradients and Actor-Critic — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D075",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 75. Policy Gradients and Actor-Critic",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D076",
+              "title": "Part 05 · Deep RL: DQN, replay, options and beyond — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D076",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 76. Deep RL: DQN, replay, options and beyond",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D077",
+              "title": "Part 05 · Games, search and self-play — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D077",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 77. Games, search and self-play",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D078",
+              "title": "Part 05 · RL systems, environments and sim-to-real — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D078",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 78. RL systems, environments and sim-to-real",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            }
+          ]
+        },
+        {
+          "title": "Deep-ML · integrated RL projects",
+          "children": [
+            {
+              "id": "LP-UNIT-DML-PROJECTS-78F1D6EAB3F7",
+              "title": "Sutton and Barto from Scratch 1: Bandits and Dynamic Programming — nonfinancial bandits and gridworld policy/value iteration",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-78F1D6EAB3F7",
+              "kind": "Projects",
+              "scope": "nonfinancial bandits and gridworld policy/value iteration",
+              "locator": "Projects → Sutton and Barto from Scratch 1: Bandits and Dynamic Programming",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-8D3E20B9246C",
+              "title": "Sutton and Barto from Scratch 2: Monte Carlo and Temporal-Difference Learning — random walk and cliff-walking TD/control; omit blackjack",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-8D3E20B9246C",
+              "kind": "Projects",
+              "scope": "random walk and cliff-walking TD/control; omit blackjack",
+              "locator": "Projects → Sutton and Barto from Scratch 2: Monte Carlo and Temporal-Difference Learning",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-F6B2F018EE5B",
+              "title": "Sutton and Barto from Scratch 3: n-Step Methods, Eligibility Traces and Function Approximation",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-F6B2F018EE5B",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Sutton and Barto from Scratch 3: n-Step Methods, Eligibility Traces and Function Approximation",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-DA086162A2B4",
+              "title": "Sutton and Barto from Scratch 4: Planning and Policy-Gradient Methods — Dyna maze, Dyna-Q+, prioritized sweeping, REINFORCE and actor-critic",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-DA086162A2B4",
+              "kind": "Projects",
+              "scope": "Dyna maze, Dyna-Q+, prioritized sweeping, REINFORCE and actor-critic",
+              "locator": "Projects → Sutton and Barto from Scratch 4: Planning and Policy-Gradient Methods",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-A430C8767EE5",
+              "title": "Deep Q-Learning from Pixels from Scratch in PyTorch",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-A430C8767EE5",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Deep Q-Learning from Pixels from Scratch in PyTorch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-5F01F44BBE09",
+              "title": "AlphaZero on Connect-4 from Scratch",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-5F01F44BBE09",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → AlphaZero on Connect-4 from Scratch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            }
+          ]
+        },
+        {
+          "title": "TensorTonic · complementary RL implementations",
+          "children": [
+            {
+              "id": "LP-UNIT-TT-PROJECTS-76D9187577A6",
+              "title": "Train an Agent with PPO — advantage/GAE, clipping, integrated PPO training",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/projects/ppo-agent-from-scratch",
+              "source_id": "UNIT-TT-PROJECTS-76D9187577A6",
+              "kind": "Projects",
+              "scope": "advantage/GAE, clipping, integrated PPO training",
+              "locator": "Projects → Train an Agent with PPO",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-TT-MCTS",
+              "title": "Build AlphaGo from Scratch · Run Deterministic Neural-Guided MCTS",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/problems/alphago-l05-neural-guided-mcts?studyPlan=alphago-from-scratch",
+              "kind": "selected resource",
+              "scope": "Deterministic player-perspective backup and visit counts.",
+              "evidence": "Public source locator; login access not tested."
+            },
+            {
+              "id": "LP-TT-SYMMETRY",
+              "title": "Build AlphaGo from Scratch · Apply a Dihedral Go Symmetry",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/problems/alphago-l05-dihedral-symmetry?studyPlan=alphago-from-scratch",
+              "kind": "selected resource",
+              "scope": "Joint state and action transform with pass fixed.",
+              "evidence": "Public source locator; login access not tested."
+            },
+            {
+              "id": "LP-TT-ENV",
+              "title": "Build an RL Environment — steps 2, 4, 5",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/projects/rl-environment-from-scratch",
+              "kind": "selected resource",
+              "scope": "Reward/termination, progress reward, summarize seeds.",
+              "evidence": "Public source locator; login access not tested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "07 · Memory, attention and generalist agents",
+      "children": [
+        {
+          "title": "Deep-Path · sequence models and transformers",
+          "children": [
+            {
+              "id": "LP-D036",
+              "title": "Part 02 · Recurrent Networks and Sequences — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D036",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 36. Recurrent Networks and Sequences",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D037",
+              "title": "Part 02 · Attention — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D037",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 37. Attention",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D038",
+              "title": "Part 02 · The Transformer Block: positions, feed-forward, residuals — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D038",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 2 Deep Learning → 38. The Transformer Block: positions, feed-forward, residuals",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D043",
+              "title": "Part 03 · Tokenization — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D043",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 43. Tokenization",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D044",
+              "title": "Part 03 · Token embeddings and next-token data — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D044",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 44. Token embeddings and next-token data",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D045",
+              "title": "Part 03 · First language models: bigram, MLP and perplexity — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D045",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 45. First language models: bigram, MLP and perplexity",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D046",
+              "title": "Part 03 · Build a GPT — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D046",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 46. Build a GPT",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D047",
+              "title": "Part 03 · Decoding and sampling — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D047",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 47. Decoding and sampling",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D048",
+              "title": "Part 03 · Positions and long context — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D048",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 48. Positions and long context",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D049",
+              "title": "Part 03 · Efficient attention and hybrid architectures — efficient attention and bounded context (math and coding problems)",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D049",
+              "kind": "concept",
+              "scope": "efficient attention and bounded context (math and coding problems)",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 49. Efficient attention and hybrid architectures",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D059",
+              "title": "Part 03 · LLM Agents and Tool Use — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D059",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 59. LLM Agents and Tool Use",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D066",
+              "title": "Part 03 · Vision-language and multimodal models — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D066",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 66. Vision-language and multimodal models",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-AA0292BEC707",
+              "title": "Long Short-Term Memory from Scratch in PyTorch",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-AA0292BEC707",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Long Short-Term Memory from Scratch in PyTorch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-621B6B22818F",
+              "title": "Attention Is All You Need: Build the Transformer From Scratch — attention, encoder/decoder blocks and decoding; omit repeated tokenization drills",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-621B6B22818F",
+              "kind": "Projects",
+              "scope": "attention, encoder/decoder blocks and decoding; omit repeated tokenization drills",
+              "locator": "Projects → Attention Is All You Need: Build the Transformer From Scratch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            }
+          ]
+        },
+        {
+          "id": "LP-TT-REACT",
+          "title": "Build a ReAct Agent — steps 3–6",
+          "platform": "TensorTonic",
+          "url": "https://www.tensortonic.com/projects/react-agent-from-scratch",
+          "kind": "selected resource",
+          "scope": "Advance agent state, control loop, authorize action, evaluate trajectory.",
+          "evidence": "Public source locator; login access not tested."
+        }
+      ]
+    },
+    {
+      "title": "08 · Learned dynamics, world models and adaptation",
+      "children": [
+        {
+          "title": "Deep-Path · world models and continual learning",
+          "children": [
+            {
+              "id": "LP-D068",
+              "title": "Part 04 · Video, world models and latent actions — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D068",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 4 Generative Modeling: Diffusion and World Models → 68. Video, world models and latent actions",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D061",
+              "title": "Part 03 · Continual learning — math, intuition and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D061",
+              "kind": "concept",
+              "scope": "math, intuition and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 61. Continual learning",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D054",
+              "title": "Part 03 · Supervised fine-tuning and PEFT — parameter-efficient adaptation only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D054",
+              "kind": "concept",
+              "scope": "parameter-efficient adaptation only",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 54. Supervised fine-tuning and PEFT",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-8EE647C33F25",
+              "title": "JEPA World Model from Scratch",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-8EE647C33F25",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → JEPA World Model from Scratch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-5FE7E2270FA5",
+              "title": "NextLat from Scratch: Next-Latent Prediction in PyTorch",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-5FE7E2270FA5",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → NextLat from Scratch: Next-Latent Prediction in PyTorch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-TT-PROJECTS-F299B0D4CF4A",
+              "title": "Plan with a Learned World Model — steps 2, 4, 5: rollout errors, CEM and ensemble planning",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/projects/world-model-from-scratch",
+              "source_id": "UNIT-TT-PROJECTS-F299B0D4CF4A",
+              "kind": "Projects",
+              "scope": "steps 2, 4, 5: rollout errors, CEM and ensemble planning",
+              "locator": "Projects → Plan with a Learned World Model",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-LAB-MAZE",
+              "title": "Most Goals in a Changing Maze",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/labs/dc348c53-6b06-4fbb-a8ca-57bc562b68d6",
+              "kind": "selected resource",
+              "scope": "One bounded attempt after planning; changing environment, finite interactions.",
+              "evidence": "Public source locator; login access not tested."
+            },
+            {
+              "id": "LP-UNIT-DML-PATHS-A2286F2C9D1D",
+              "title": "Continual Learning: From Catastrophic Forgetting to Continual Pretraining — replay, regularization and sequential-task evaluation",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/paths",
+              "source_id": "UNIT-DML-PATHS-A2286F2C9D1D",
+              "kind": "Learning Paths",
+              "scope": "replay, regularization and sequential-task evaluation",
+              "locator": "Learning Paths → Continual Learning: From Catastrophic Forgetting to Continual Pretraining",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "09 · Advanced reasoning and inference-time computation",
+      "children": [
+        {
+          "title": "Deep-Path · relational and recurrent reasoning",
+          "children": [
+            {
+              "id": "LP-D079",
+              "title": "Part 06 · Graphs as matrices — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D079",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 79. Graphs as matrices",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D080",
+              "title": "Part 06 · Message passing and its limits — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D080",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 80. Message passing and its limits",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D062",
+              "title": "Part 03 · Research architectures: looped, latent and recurrent-depth transformers — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D062",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 62. Research architectures: looped, latent and recurrent-depth transformers",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D063",
+              "title": "Part 03 · Lattice deduction transformers — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D063",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 63. Lattice deduction transformers",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D056",
+              "title": "Part 03 · RL for LLMs: PPO, GRPO and beyond — GRPO, verifier-based rewards and credit assignment only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D056",
+              "kind": "concept",
+              "scope": "GRPO, verifier-based rewards and credit assignment only",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D057",
+              "title": "Part 03 · Evaluating LLMs — held-out evaluation and exact-output scoring only",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D057",
+              "kind": "concept",
+              "scope": "held-out evaluation and exact-output scoring only",
+              "locator": "Deep-Path Everything → Part 3 Large Language Models → 57. Evaluating LLMs",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-99F7428ED762",
+              "title": "Lattice Deduction Transformer from Scratch",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-99F7428ED762",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Lattice Deduction Transformer from Scratch",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-DBEB752B3F54",
+              "title": "Recurrent-Depth Latent Reasoning",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-DBEB752B3F54",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → Recurrent-Depth Latent Reasoning",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            },
+            {
+              "id": "LP-UNIT-DML-PROJECTS-2C18D3690405",
+              "title": "RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/projects",
+              "source_id": "UNIT-DML-PROJECTS-2C18D3690405",
+              "kind": "Projects",
+              "scope": "Complete the named resource on provider.",
+              "locator": "Projects → RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
+              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+            }
+          ]
+        },
+        {
+          "title": "Deep-Path · efficient inference",
+          "children": [
+            {
+              "id": "LP-D082",
+              "title": "Part 07 · Latency, throughput and the roofline — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D082",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 7 Inference Engineering → 82. Latency, throughput and the roofline",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D083",
+              "title": "Part 07 · KV cache, paging, batching and scheduling — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D083",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 7 Inference Engineering → 83. KV cache, paging, batching and scheduling",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D084",
+              "title": "Part 07 · Speculative decoding — math and coding problems",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D084",
+              "kind": "concept",
+              "scope": "math and coding problems",
+              "locator": "Deep-Path Everything → Part 7 Inference Engineering → 84. Speculative decoding",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            },
+            {
+              "id": "LP-D085",
+              "title": "Part 07 · Quantization — quantization error and memory/latency trade-offs (math and problems)",
+              "platform": "Deep-ML",
+              "url": "https://www.deep-ml.com/deep-path",
+              "source_id": "D085",
+              "kind": "concept",
+              "scope": "quantization error and memory/latency trade-offs (math and problems)",
+              "locator": "Deep-Path Everything → Part 7 Inference Engineering → 85. Quantization",
+              "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "10 · Competition-specific transfer",
+      "children": [
+        {
+          "id": "LP-GGA-RULES",
+          "title": "Generalist Gaming Agent · official competition and practice interface",
+          "platform": "Zulearn",
+          "url": "https://generalistgaming.org/competition/",
+          "kind": "selected resource",
+          "scope": "Read official rules and execute permitted public practice; check action validity, runtime and state reset.",
+          "evidence": "Public source locator; login access not tested."
+        },
+        {
+          "id": "LP-ARC-GUIDE",
+          "title": "ARC Prize · official guide",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/guide",
+          "kind": "selected resource",
+          "scope": "Review released tasks and rules; do not infer ARC-AGI-4 details.",
+          "evidence": "Public source locator; login access not tested."
+        }
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "OS-PA2-TI-4.29",
+      "title": "OpenStax 4.29 · Construct an equivalent fraction",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions#fs-id1717726",
+      "locator": "Prealgebra 2e §4, Try It 4.29 (section 4.1)",
+      "purpose": "Construct an equivalent fraction",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-75fa76ffb792"
+    },
+    {
+      "id": "OS-PA2-TI-4.11",
+      "title": "OpenStax 4.11 · Represent an improper fraction",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions#fs-id1752739",
+      "locator": "Prealgebra 2e §4, Try It 4.11 (section 4.1)",
+      "purpose": "Represent an improper fraction",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-75fa76ffb792"
+    },
+    {
+      "id": "OS-PA2-TI-4.31",
+      "title": "OpenStax 4.31 · Transfer fractions onto a number line",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions#fs-id1607494",
+      "locator": "Prealgebra 2e §4, Try It 4.31 (section 4.1)",
+      "purpose": "Transfer fractions onto a number line",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-75fa76ffb792"
+    },
+    {
+      "id": "OS-PA2-TI-4.47",
+      "title": "OpenStax 4.47 · Model fraction multiplication",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions#fs-id1358945",
+      "locator": "Prealgebra 2e §4, Try It 4.47 (section 4.2)",
+      "purpose": "Model fraction multiplication",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-8323a910e96b"
+    },
+    {
+      "id": "OS-PA2-TI-4.49",
+      "title": "OpenStax 4.49 · Multiply and simplify fractions",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions#fs-id2951424",
+      "locator": "Prealgebra 2e §4, Try It 4.49 (section 4.2)",
+      "purpose": "Multiply and simplify fractions",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-8323a910e96b"
+    },
+    {
+      "id": "OS-PA2-TI-4.61",
+      "title": "OpenStax 4.61 · Model fraction division",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions#fs-id1730116",
+      "locator": "Prealgebra 2e §4, Try It 4.61 (section 4.2)",
+      "purpose": "Model fraction division",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-8323a910e96b"
+    },
+    {
+      "id": "OS-PA2-TI-4.125",
+      "title": "OpenStax 4.125 · Find a least common denominator",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators#fs-id1566083",
+      "locator": "Prealgebra 2e §4, Try It 4.125 (section 4.5)",
+      "purpose": "Find a least common denominator",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-cc2b436239ba"
+    },
+    {
+      "id": "OS-PA2-TI-4.133",
+      "title": "OpenStax 4.133 · Add fractions with different units",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators#fs-id1582076",
+      "locator": "Prealgebra 2e §4, Try It 4.133 (section 4.5)",
+      "purpose": "Add fractions with different units",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-cc2b436239ba"
+    },
+    {
+      "id": "OS-PA2-TI-4.139",
+      "title": "OpenStax 4.139 · Subtract with a nontrivial common denominator",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators#fs-id1517188",
+      "locator": "Prealgebra 2e §4, Try It 4.139 (section 4.5)",
+      "purpose": "Subtract with a nontrivial common denominator",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-cc2b436239ba"
+    },
+    {
+      "id": "OS-PA2-TI-5.5",
+      "title": "OpenStax 5.5 · Read thousandths",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-1-decimals#fs-id1730744",
+      "locator": "Prealgebra 2e §5, Try It 5.5 (section 5.1)",
+      "purpose": "Read thousandths",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-d7ef417e6d32"
+    },
+    {
+      "id": "OS-PA2-TI-5.7",
+      "title": "OpenStax 5.7 · Connect decimals to exact fractions",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-1-decimals#fs-id1629545",
+      "locator": "Prealgebra 2e §5, Try It 5.7 (section 5.1)",
+      "purpose": "Connect decimals to exact fractions",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-d7ef417e6d32"
+    },
+    {
+      "id": "OS-PA2-TI-5.17",
+      "title": "OpenStax 5.17 · Round using place value",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-1-decimals#fs-id1983348",
+      "locator": "Prealgebra 2e §5, Try It 5.17 (section 5.1)",
+      "purpose": "Round using place value",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-d7ef417e6d32"
+    },
+    {
+      "id": "OS-PA2-TI-5.21",
+      "title": "OpenStax 5.21 · Align decimal places for addition",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations#fs-id1790869",
+      "locator": "Prealgebra 2e §5, Try It 5.21 (section 5.2)",
+      "purpose": "Align decimal places for addition",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-145f934699b4"
+    },
+    {
+      "id": "OS-PA2-TI-5.33",
+      "title": "OpenStax 5.33 · Scale decimal products",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations#fs-id1301882",
+      "locator": "Prealgebra 2e §5, Try It 5.33 (section 5.2)",
+      "purpose": "Scale decimal products",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-145f934699b4"
+    },
+    {
+      "id": "OS-PA2-TI-5.45",
+      "title": "OpenStax 5.45 · Divide by a small decimal",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations#fs-id1825643",
+      "locator": "Prealgebra 2e §5, Try It 5.45 (section 5.2)",
+      "purpose": "Divide by a small decimal",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-145f934699b4"
+    },
+    {
+      "id": "OS-PA2-TI-5.115",
+      "title": "OpenStax 5.115 · Distinguish an ordered ratio",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate#fs-id4126304",
+      "locator": "Prealgebra 2e §5, Try It 5.115 (section 5.6)",
+      "purpose": "Distinguish an ordered ratio",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-0849d2d4acd6"
+    },
+    {
+      "id": "OS-PA2-TI-6.5",
+      "title": "OpenStax 6.5 · Convert percent to a fraction",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent#fs-id1248689",
+      "locator": "Prealgebra 2e §6, Try It 6.5 (section 6.1)",
+      "purpose": "Convert percent to a fraction",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-a9261bb4d0de"
+    },
+    {
+      "id": "OS-PA2-TI-3.1",
+      "title": "OpenStax 3.1 · Place signed quantities on a number line",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/3-1-introduction-to-integers#fs-id1505758",
+      "locator": "Prealgebra 2e §3, Try It 3.1 (section 3.1)",
+      "purpose": "Place signed quantities on a number line",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-c6f2ebf978c4"
+    },
+    {
+      "id": "OS-PA2-TI-3.31",
+      "title": "OpenStax 3.31 · Explain addition of a negative",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/3-2-add-integers#fs-id1166761472038",
+      "locator": "Prealgebra 2e §3, Try It 3.31 (section 3.2)",
+      "purpose": "Explain addition of a negative",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-c56827adbaa2"
+    },
+    {
+      "id": "OS-PA2-TI-3.65",
+      "title": "OpenStax 3.65 · Explain subtraction of a negative",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/3-3-subtract-integers#fs-id2472624",
+      "locator": "Prealgebra 2e §3, Try It 3.65 (section 3.3)",
+      "purpose": "Explain subtraction of a negative",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-52e7c1996867"
+    },
+    {
+      "id": "OS-PA2-TI-3.93",
+      "title": "OpenStax 3.93 · Apply and explain signed multiplication",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/3-4-multiply-and-divide-integers#fs-id1544747",
+      "locator": "Prealgebra 2e §3, Try It 3.93 (section 3.4)",
+      "purpose": "Apply and explain signed multiplication",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-a89e2cef2707"
+    },
+    {
+      "id": "OS-PA2-TI-3.97",
+      "title": "OpenStax 3.97 · Apply signed division",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/3-4-multiply-and-divide-integers#fs-id1581695",
+      "locator": "Prealgebra 2e §3, Try It 3.97 (section 3.4)",
+      "purpose": "Apply signed division",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-a89e2cef2707"
+    },
+    {
+      "id": "OS-PA2-TI-2.13",
+      "title": "OpenStax 2.13 · Evaluate integer powers",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra#fs-id2139130",
+      "locator": "Prealgebra 2e §2, Try It 2.13 (section 2.1)",
+      "purpose": "Evaluate integer powers",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-fb105c0fe430"
+    },
+    {
+      "id": "OS-PA2-TI-2.15",
+      "title": "OpenStax 2.15 · Use parentheses and operation order",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra#fs-id2399434",
+      "locator": "Prealgebra 2e §2, Try It 2.15 (section 2.1)",
+      "purpose": "Use parentheses and operation order",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-fb105c0fe430"
+    },
+    {
+      "id": "OS-PA2-TI-10.125",
+      "title": "OpenStax 10.125 · Interpret negative exponents",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/10-5-integer-exponents-and-scientific-notation#fs-id788663",
+      "locator": "Prealgebra 2e §10, Try It 10.125 (section 10.5)",
+      "purpose": "Interpret negative exponents",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-ea87a2830c4b"
+    },
+    {
+      "id": "OS-PA2-TI-2.27",
+      "title": "OpenStax 2.27 · Substitute in an expression",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions#fs-id2761352",
+      "locator": "Prealgebra 2e §2, Try It 2.27 (section 2.2)",
+      "purpose": "Substitute in an expression",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-0e58461d0309"
+    },
+    {
+      "id": "OS-PA2-TI-2.41",
+      "title": "OpenStax 2.41 · Combine like terms",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions#fs-id1611433",
+      "locator": "Prealgebra 2e §2, Try It 2.41 (section 2.2)",
+      "purpose": "Combine like terms",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-0e58461d0309"
+    },
+    {
+      "id": "OS-PA2-TI-2.49",
+      "title": "OpenStax 2.49 · Translate grouping into algebra",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions#fs-id1971669",
+      "locator": "Prealgebra 2e §2, Try It 2.49 (section 2.2)",
+      "purpose": "Translate grouping into algebra",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-0e58461d0309"
+    },
+    {
+      "id": "OS-PA2-TI-2.55",
+      "title": "OpenStax 2.55 · Check a proposed solution",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality#fs-id2352945",
+      "locator": "Prealgebra 2e §2, Try It 2.55 (section 2.3)",
+      "purpose": "Check a proposed solution",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-6216de4b1ce5"
+    },
+    {
+      "id": "OS-PA2-TI-2.61",
+      "title": "OpenStax 2.61 · Preserve equality while solving",
+      "platform": "Zulearn",
+      "source_url": "https://openstax.org/books/prealgebra-2e/pages/2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality#fs-id3003345",
+      "locator": "Prealgebra 2e §2, Try It 2.61 (section 2.3)",
+      "purpose": "Preserve equality while solving",
+      "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
+      "source_id": "SRC-6216de4b1ce5"
+    }
+  ],
+  "limits": [
+    "Full Deep-Path item membership and paid task bodies unavailable: concept scopes use exact navigation; actual duplicate provider activities count once.",
+    "No arbitrary target resource count. Project implementations are separated from Deep-Path math/puzzles/coding to avoid repeating entire projects; common underlying tasks still count once on provider.",
+    "Bank uses only prior confirmed complementary elementary source activities; advanced worksheet and official ARC practice are path references, not falsely certified exclusive bank gaps.",
+    "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed."
+  ]
+}

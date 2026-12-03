@@ -20,9 +20,9 @@ jobs:
       - name: Native regression
         run: |
           node --check docs/app.js
-          node --check docs/model.js
           node scripts/test-learning.cjs
           node scripts/test-priority-v2.cjs
+          node scripts/test-learning-path.cjs
       - name: Browser acceptance
         run: |
           npm install --no-save --no-package-lock playwright@1.51.1
@@ -30,42 +30,34 @@ jobs:
           python3 -m http.server 8000 --directory docs > /tmp/zulearn-server.log 2>&1 &
           for i in $(seq 1 20); do curl -fsS http://localhost:8000/ >/dev/null && break; sleep 1; done
           node <<'NODE'
-          const {chromium}=require('playwright');
-          const assert=require('node:assert/strict');
+          const {chromium}=require('playwright'),assert=require('node:assert/strict');
           (async()=>{
-            const browser=await chromium.launch({headless:true, ...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
-            for(const [width,height] of [[320,800],[390,844],[1366,900]]){
-              const page=await browser.newPage({viewport:{width,height}});
+            const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+            for(const width of [320,390,1366])for(const colorScheme of ['light','dark']){
+              const page=await browser.newPage({viewport:{width,height:850},colorScheme});
               const errors=[];page.on('pageerror',e=>errors.push(e.message));
               await page.goto('http://localhost:8000/');
-              await page.waitForFunction(()=>!!globalThis.ZulearnApp);
+              await page.waitForFunction(()=>!!window.ZulearnPath);
               assert.equal(await page.locator('nav a').count(),2);
-              assert.equal(await page.locator('[data-unit]').count(),21);
-              assert.equal(await page.locator('#platformCatalogue').evaluate(e=>e.open),false);
-              assert.equal(await page.locator('[data-active-platform]').count(),3);
-              for(const theme of ['light','dark']){
-                await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
-                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'resources overflow '+width+' '+theme);
-                const checkbox=page.locator('[data-unit="UNIT-COMP-01"]');
-                await checkbox.check();
-                assert.equal(await page.evaluate(()=>ZulearnApp.getPending()['UNIT-COMP-01'].record.status),'completed_reported');
-                assert.equal(await page.evaluate(()=>Object.keys(ZulearnApp.getProgress().records).length),0);
-                await page.locator('[data-review]').first().click();
-                assert.ok((await page.locator('#batchText').inputValue()).includes('UNIT-COMP-01'));
-                await page.locator('[data-discard]').click();
-                assert.equal(await page.evaluate(()=>Object.keys(ZulearnApp.getPending()).length),0);
-                await page.locator('nav a[href="#bank"]').click();
-                await page.waitForFunction(()=>!document.getElementById('bank').hidden);
-                assert.equal(await page.locator('#activeBank').count(),1);
-                assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'bank overflow '+width+' '+theme);
-                await page.locator('nav a[href="#resources"]').click();
-                await page.waitForFunction(()=>!document.getElementById('resources').hidden);
-              }
-              await page.locator('#platformCatalogue > summary').click();
-              assert.equal(await page.locator('#platformCatalogue [data-unit]').count(),0);
-              assert.deepEqual(errors,[]);
-              await page.close();
-              console.log('PASS viewport '+width+' both themes and progress interaction');
+              assert.equal(await page.locator('#resources h1').textContent(),'Learning Path');
+              assert.equal(await page.locator('#resources input[data-unit]').count(),138);
+              assert.equal(await page.locator('#bank input[data-unit]').count(),30);
+              assert.ok(await page.locator('#next').textContent().then(t=>t.includes('Understand what a fraction means')));
+              await page.locator('#resources [data-unit="LP-FRA-01"]').check();
+              await page.reload();await page.waitForFunction(()=>!!window.ZulearnPath);
+              assert.equal(await page.locator('#resources [data-unit="LP-FRA-01"]').isChecked(),true);
+              assert.ok(!(await page.locator('#next').textContent()).includes('Understand what a fraction means'));
+              await page.locator('#next a').click();await page.waitForFunction(()=>!document.getElementById('bank').hidden);
+              const bank=page.locator('#bank [data-unit="OS-PA2-TI-4.29"]');await bank.check();
+              await page.locator('nav a[href="#resources"]').click();await page.waitForFunction(()=>!document.getElementById('resources').hidden);
+              assert.equal(await page.locator('#resources [data-unit="OS-PA2-TI-4.29"]').isChecked(),true);
+              await page.locator('#resources details').evaluateAll(xs=>xs.forEach(x=>x.open=true));
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'path overflow');
+              await page.locator('nav a[href="#bank"]').click();await page.waitForFunction(()=>!document.getElementById('bank').hidden);
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'bank overflow');
+              await bank.uncheck();await page.reload();await page.waitForFunction(()=>!!window.ZulearnPath);
+              assert.equal(await bank.isChecked(),false);assert.deepEqual(errors,[]);
+              await page.close();console.log('PASS '+width+' '+colorScheme+' two pages, shared checkbox, reload, no overflow');
             }
             await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});

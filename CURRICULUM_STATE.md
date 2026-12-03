@@ -4,7 +4,7 @@ The human has approved V1 for learning and made the final architectural decision
 
 ## Current active learning authority
 
-The December 3 human decision supersedes broad V2 execution: [competition-only policy](V2_RESEARCH_PRIORITY.md) and `docs/priority-map.json` competition object define the sole active scopes. All other curriculum, literature and PhD criteria are preserved as deferred. Historical completion scopes and progress remain unchanged, read-only in ordinary learning. The draft requires final acceptance and explicit owner authorization before merge.
+The latest owner decision defines a single ordered competition Learning Path in `docs/learning-path.json`. Only the Learning Path and complementary Problem Bank appear on the website. The previous V2 scheduling/competition maps, comprehensive PhD foundations, literature and frontier curricula are historical, preserved in GitHub. Progress records remain intact; new website checkmarks persist locally in the browser, without rewriting GitHub progress or inferring old scope completion. Scientific decisions and limitations are recorded in `LEARNING_PATH_EVIDENCE.json`. The draft remains unmerged pending explicit authorization.
 
 ## Authority order
 
@@ -27,7 +27,7 @@ Only F01.basic_ops is provisionally assumed. Fraction meaning/operations, decima
 
 Open [NOW](learning/NOW.md), use [ChatGPT Web](learning/CHATGPT_TUTOR.md) during teaching, then close AI for an independent check. The tutor returns one exact next action and a few evidence lines at the end. Paste those into the private learner record; do not rely on chat memory as durable storage. Anki owns card scheduling.
 
-Historical comprehensive Deep-Path exploration is deferred. Follow only the competition object’s numbered selected scopes. Frozen V1 selective-completion notes remain provenance; they do not create blanket omissions under the current policy. Actual identical canonical tasks can share one completion record after identity/constraint inspection. Preserve meaningful mathematical depth, implementations and transfer. Record excluded/deferred contexts explicitly; no mastery follows from a platform badge.
+Historical comprehensive Deep-Path exploration is deferred. Follow the integrated order in `docs/learning-path.json`. Frozen V1 selective-completion notes remain provenance; they do not create blanket omissions under the current policy. Actual identical canonical tasks can share one completion record after identity/constraint inspection. Preserve meaningful mathematical depth, implementations and transfer. Record excluded/deferred contexts explicitly; no mastery follows from a platform badge.
 
 ## Re-entry criterion for software
 
