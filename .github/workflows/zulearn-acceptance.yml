@@ -39,27 +39,32 @@ jobs:
             for(const width of [320,390,1366])for(const colorScheme of ['light','dark']){
               const page=await browser.newPage({viewport:{width,height:850},colorScheme});
               const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.addInitScript(()=>{if(!localStorage.getItem('zulearn-learning-path-v1'))localStorage.setItem('zulearn-learning-path-v1',JSON.stringify({'CP-01':true}));});
               await page.goto('http://localhost:8000/');
               await page.waitForFunction(()=>!!window.ZulearnPath);
               assert.equal(await page.locator('nav a').count(),2);
-              assert.equal(await page.locator('#resources .learning-row .resource-guide').count(),344);
+              assert.equal(await page.locator('#resources .learning-row .resource-guide').count(),2*require('./docs/app.js').leaves(require('./docs/learning-path.json').sections).length);
               assert.equal(await page.locator('#bank .bank-problem').count(),6);
               assert.equal(await page.locator('#bank .bank-reveal[open]').count(),0);
+              assert.equal(await page.locator('#resources [data-unit="CP-01"]').isChecked(),false);
               assert.equal(await page.locator('#resources h1').textContent(),'Learning Path');
-              assert.equal(await page.locator('#resources input[data-unit]').count(),172);
+              assert.equal(await page.locator('#resources input[data-unit]').count(),require('./docs/app.js').leaves(require('./docs/learning-path.json').sections).length);
               assert.equal(await page.locator('#bank input[data-unit]').count(),36);
               assert.ok(await page.locator('#next').textContent().then(t=>t.includes('GGA orientation')));
               await page.locator('#resources [data-unit="LP-GGA-RULES"]').check();await page.locator('#resources [data-unit="LP-ARC-GUIDE"]').check();await page.locator('#resources [data-unit="LP-ARC3-ORIENT"]').check();await page.locator('#resources [data-unit="LP-GGA-BENCHMARK"]').check();
+              await page.locator('#resources [data-unit="CP-01"]').check();
               await page.locator('#resources [data-unit="LP-FRA-01"]').check();
               await page.reload();await page.waitForFunction(()=>!!window.ZulearnPath);
               assert.equal(await page.locator('#resources [data-unit="LP-FRA-01"]').isChecked(),true);
+              assert.equal(await page.locator('#resources [data-unit="CP-01"]').isChecked(),true);
+              assert.equal(await page.evaluate(()=>window.ZulearnPath.getLocal()['CP-01@2026-12-04']),true);
               assert.ok((await page.locator('#next').textContent()).includes('Construct an equivalent fraction'));
               await page.locator('#next a').click();await page.waitForFunction(()=>!document.getElementById('bank').hidden);
               const bank=page.locator('#bank [data-unit="OS-PA2-TI-4.29"]');await bank.check();
               await page.locator('nav a[href="#resources"]').click();await page.waitForFunction(()=>!document.getElementById('resources').hidden);
               assert.equal(await page.locator('#resources [data-unit="OS-PA2-TI-4.29"]').isChecked(),true);
               assert.equal(await page.locator('#resources details:not([open])').count(),0);
-              assert.equal(await page.locator('#resources .learning-row:visible').count(),172);
+              assert.equal(await page.locator('#resources .learning-row:visible').count(),require('./docs/app.js').leaves(require('./docs/learning-path.json').sections).length);
               assert.deepEqual(await page.locator('#resources input[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit)),require('./docs/learning-path.json').sections.flatMap(function flatten(n){return n.children.flatMap(x=>x.children?flatten(x):[x.id])}));
               assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'path overflow');
               await page.locator('nav a[href="#bank"]').click();await page.waitForFunction(()=>!document.getElementById('bank').hidden);
@@ -118,11 +123,11 @@ jobs:
               assert.equal(response.status(),200);
               await page.waitForFunction(()=>!!window.ZulearnPath);
               assert.equal(await page.locator('nav a').count(),2);
-              assert.equal(await page.locator('#resources .learning-row .resource-guide').count(),344);
+              assert.equal(await page.locator('#resources .learning-row .resource-guide').count(),2*require('./docs/app.js').leaves(require('./docs/learning-path.json').sections).length);
               assert.equal(await page.locator('#bank .bank-problem').count(),6);
               assert.equal(await page.locator('#bank .bank-reveal[open]').count(),0);
               assert.equal(await page.locator('#resources h1').textContent(),'Learning Path');
-              assert.equal(await page.locator('#resources .learning-row:visible').count(),172);
+              assert.equal(await page.locator('#resources .learning-row:visible').count(),require('./docs/app.js').leaves(require('./docs/learning-path.json').sections).length);
               assert.deepEqual(await page.locator('#resources input[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit)),ids);
               assert.equal(await page.locator('#resources details:not([open])').count(),0);
               assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
@@ -141,7 +146,7 @@ jobs:
               await page.waitForFunction(()=>!document.getElementById('resources').hidden);
               assert.ok(await page.locator('#resources [data-unit="OS-PA2-TI-4.29"]').isChecked());
               assert.deepEqual(errors,[]);
-              console.log('PASS LIVE '+width+' '+colorScheme+' 172 visible ordered rows; two pages; shared checks; reload; no overflow');
+              console.log('PASS LIVE '+width+' '+colorScheme+' visible ordered rows; two pages; shared checks; reload; no overflow');
               await page.close();
             }
             await browser.close();
