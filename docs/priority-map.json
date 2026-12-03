@@ -8976,12 +8976,12 @@
             "canonical_id": "ALG-SYN"
           },
           {
-            "title": "ARC-AGI public tasks and guide",
-            "url": "https://arcprize.org/guide",
+            "title": "ARC-AGI public training archive",
+            "url": "https://github.com/fchollet/ARC-AGI/tree/master/data/training",
             "kind": "public task archive",
-            "scope": "Released ARC-AGI-1/2 training examples: first three sorted official training identifiers covering object extraction or transformations; move to next matching task if needed. Solve manually, then implement components, rotation/reflection/recolor; test fresh training task. Never use private labels.",
-            "check": "Explain object representation, alternative rule and compositional transfer.",
-            "verification": "Official guide verified; exact task identifiers not retrieved; archive navigation provisional.",
+            "scope": "In order, open 007bbfb7.json, 00d62c1b.json and 025d127b.json in the official training folder. Use training pairs and hide test outputs before attempting; implement one rule per task and reusable connected-component, rotation/reflection and recoloring primitives. Then use 0520fde7.json for a separate fresh public training-task check. Do not use private data or infer ARC-AGI-4 rules.",
+            "check": "Explain object/grid representation, an alternative rule consistent with examples and transfer on the fixed fourth public task; check exact output only after attempt.",
+            "verification": "Official repository and exact four training JSON files inspected 2026-12-03. Public training transfer only, not an unseen official benchmark score.",
             "canonical_id": null
           },
           {
@@ -9000,7 +9000,7 @@
         "default_selected": true,
         "selection": "primary",
         "scope_mode": "local_selection",
-        "completion_scope": "Typed-DSL synthesis and constraint-guided search — ALG-SYN — Typed DSL, bounded enumeration, semantic duplicates, held-out families, discriminating queries. SAT/SMT conditional.; ARC-AGI public tasks and guide — Released ARC-AGI-1/2 training examples: first three sorted official training identifiers covering object extraction or transformations; move to next matching task if needed. Solve manually, then implement components, rotation/reflection/recolor; test fresh training task. Never use private labels.; Verifier-guided reasoning and matched-budget evaluation — ML-VERIFY — Finite oracle, false acceptance and equal-budget comparison.",
+        "completion_scope": "Typed-DSL synthesis and constraint-guided search — ALG-SYN — Typed DSL, bounded enumeration, semantic duplicates, held-out families, discriminating queries. SAT/SMT conditional.; ARC-AGI public training archive — In order, open 007bbfb7.json, 00d62c1b.json and 025d127b.json in the official training folder. Use training pairs and hide test outputs before attempting; implement one rule per task and reusable connected-component, rotation/reflection and recoloring primitives. Then use 0520fde7.json for a separate fresh public training-task check. Do not use private data or infer ARC-AGI-4 rules.; Verifier-guided reasoning and matched-budget evaluation — ML-VERIFY — Finite oracle, false acceptance and equal-budget comparison.",
         "scope_ids": [],
         "category_id": "competition-zulearn",
         "source_url": "https://github.com/khalwaniev/zulearn/blob/be99180eea019301b119f158afe251f6c3eab318/curriculum/v1/curriculum/ALGORITHMS_TCS.md",
