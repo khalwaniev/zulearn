@@ -428,13 +428,23 @@
         },
         {
           "id": "LP-OS-ROOTS",
-          "title": "OpenStax — square roots and inequalities",
+          "title": "OpenStax — square roots and estimates",
           "platform": "Zulearn",
           "url": "https://openstax.org/books/prealgebra-2e/pages/5-7-simplify-and-use-square-roots",
           "locator": "Prealgebra 2e §5.7; square root and estimate sections",
-          "scope": "Use principal square roots, compare quantities using inequalities, bound a nonsquare root between integers; explain order reversal when multiplying an inequality by a negative.",
+          "scope": "Use principal square roots, compare quantities, and bound a nonsquare root between integers.",
           "kind": "selected resource",
           "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-OS-INEQUALITIES",
+          "title": "OpenStax — elementary linear inequalities",
+          "platform": "Zulearn",
+          "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities",
+          "locator": "Elementary Algebra 2e §2.7; addition, subtraction, division and multiplication properties",
+          "scope": "Solve simple linear inequalities, graph solution sets and explain order reversal under multiplication/division by a negative. Transfer to a valid lower-bound test.",
+          "kind": "selected resource",
+          "evidence": "Historical algebra bridge; exact section inspected; not a full algebra course."
         },
         {
           "id": "LP-MAT-LOG",
@@ -518,7 +528,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D003",
           "kind": "concept",
-          "scope": "Begin with held-out splits, simple baselines, metric definitions and fit-only-on-training boundaries; complete the relevant native math, intuition and implementations as familiarity requires. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "Begin with held-out splits, simple baselines, metric definitions and fit-only-on-training boundaries; complete the relevant native math, intuition and implementations as familiarity requires.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 3. Data, Splits and Baselines",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "completion_key": "LP-D003@2026-12-04"
@@ -540,7 +550,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D082",
           "kind": "concept",
-          "scope": "Start with elapsed latency, throughput, units, deadline slack and timing a Python/NumPy policy. Return to roofline and memory/compute bottlenecks when measuring the learned agent; complete the scoped native activities before checking. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "Latency, throughput, units, deadline slack and timing a Python/NumPy policy only. Explain the latency/throughput distinction and measure your policy. Defer roofline analysis until CP-06 or a measured compute/memory bottleneck.",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 82. Latency, throughput and the roofline",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "completion_key": "LP-D082@2026-12-04"
@@ -584,7 +594,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D001",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 1. Vectors and Matrices",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -595,7 +605,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D024",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 24. Tensor Puzzles: broadcasting fluency",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D024"
@@ -607,7 +617,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D110",
           "kind": "concept",
-          "scope": "rank, eigenvectors, orthogonality and decompositions (math and coding) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "rank, eigenvectors, orthogonality and decompositions (math and coding)",
           "locator": "Deep-Path Everything → Part 14 Toolbox: Math Drills → 110. Linear algebra drills",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -657,16 +667,6 @@
               "scope": "Complete the named section's practice and quiz in Probability & Statistics.",
               "locator": "Probability & Statistics → Distributions",
               "evidence": "Public study plan section and exercise inventory inspected."
-            },
-            {
-              "id": "LP-STAT110-STRATEGIC",
-              "title": "Harvard Stat 110 — conditional probability and indicator reasoning",
-              "platform": "Zulearn",
-              "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
-              "locator": "Strategic Practice 2: conditional probability section; Strategic Practice 4: Indicator Random Variables and Linearity of Expectation, problems 1–3",
-              "scope": "Work the conditional-probability section and indicator problems before solutions; derive expected collision count and expected explored states; use Bayes updates for unknown-goal exploration. Skip equivalent drills after transfer is demonstrated.",
-              "kind": "selected resource",
-              "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
             },
             {
               "id": "LP-UNIT-TT-PLAN-PROBABILITY-SECTION-4",
@@ -746,24 +746,13 @@
           "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
         },
         {
-          "id": "LP-MAT-PROOF",
-          "title": "Proof, induction and counterexamples · MAT-PROOF (1, 3, 4)",
-          "platform": "Zulearn",
-          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md",
-          "source_id": "MAT-PROOF",
-          "kind": "worksheet",
-          "scope": "Induction, graph invariant and independence counterexample.",
-          "locator": "Search MAT-PROOF in linked file.",
-          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
-        },
-        {
           "id": "D104",
           "title": "Part 12 · Arrays, strings and two pointers",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D104",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
           "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 104. Arrays, strings and two pointers",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D104"
@@ -785,34 +774,10 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D105",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
           "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 105. Hashing, heaps, stacks and queues",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D105"
-        },
-        {
-          "id": "D106",
-          "title": "Part 12 · Linked lists, trees and tries",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D106",
-          "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
-          "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 106. Linked lists, trees and tries",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
-          "committed_id": "D106"
-        },
-        {
-          "id": "D107",
-          "title": "Part 12 · Graphs, grids and dynamic programming",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D107",
-          "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
-          "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 107. Graphs, grids and dynamic programming",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
-          "committed_id": "D107"
         },
         {
           "id": "LP-MCS-GRAPH",
@@ -825,12 +790,57 @@
           "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
         },
         {
+          "id": "LP-MAT-PROOF",
+          "title": "Proof, induction and counterexamples · MAT-PROOF (1, 3, 4)",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md",
+          "source_id": "MAT-PROOF",
+          "kind": "worksheet",
+          "scope": "Induction, graph invariant and independence counterexample.",
+          "locator": "Search MAT-PROOF in linked file.",
+          "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "id": "D106",
+          "title": "Part 12 · Linked lists, trees and tries",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D106",
+          "kind": "concept",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 106. Linked lists, trees and tries",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "committed_id": "D106"
+        },
+        {
+          "id": "D107",
+          "title": "Part 12 · Graphs, grids and dynamic programming",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D107",
+          "kind": "concept",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 107. Graphs, grids and dynamic programming",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "committed_id": "D107"
+        },
+        {
           "id": "LP-MCS-COUNT",
           "title": "MIT 6.1200J — combinatorial reasoning",
           "platform": "Zulearn",
           "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
           "locator": "Lectures 15–17",
           "scope": "Use product/sum rules, bijections, pigeonhole, inclusion-exclusion and symmetry; derive counts of bounded grid programs and distinguish raw sequences from equivalence classes.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-STAT110-STRATEGIC",
+          "title": "Harvard Stat 110 — conditional probability and indicator reasoning",
+          "platform": "Zulearn",
+          "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+          "locator": "Strategic Practice 2 §3 (Thinking Conditionally), problems 1–3 and 5; Strategic Practice 4 §2 (Indicator Random Variables and Linearity of Expectation), problems 1, 3, 4.",
+          "scope": "Solve the named conditional and indicator problems before opening solutions. Derive expected hash-bucket occupancy and collision counts and explain Bayesian belief updates for unknown-goal exploration. Accelerate equivalent drills after independent transfer.",
           "kind": "selected resource",
           "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
         },
@@ -954,7 +964,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D002",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 2. Linear Regression",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -965,7 +975,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D004",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 4. Regression Metrics and Diagnosis",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -976,7 +986,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D005",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 5. Regularization and Generalization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -987,7 +997,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D007",
           "kind": "concept",
-          "scope": "paired comparisons, uncertainty and experiment design (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "paired comparisons, uncertainty and experiment design (math and problems)",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 7. Hypothesis Testing and Experiments",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -998,7 +1008,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D008",
           "kind": "concept",
-          "scope": "posterior inference and predictive uncertainty (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "posterior inference and predictive uncertainty (math and problems)",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 8. Bayesian Inference",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1009,7 +1019,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D010",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 10. Logistic Regression",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1020,7 +1030,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D011",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 11. Classification Metrics: thresholds, imbalance and calibration",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1031,7 +1041,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D015",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 15. Information Theory",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1052,7 +1062,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D019",
           "kind": "concept",
-          "scope": "clustering and mixture models (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "clustering and mixture models (math and problems)",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 19. Clustering and Mixture Models",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         }
@@ -1068,7 +1078,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D025",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 25. Neurons, Activations and Backprop",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1079,7 +1089,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D026",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 26. Training an MLP: initialization, parameters and convergence",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1101,7 +1111,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D027",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 27. PyTorch: tensors, autograd and modules",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1112,7 +1122,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D029",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 29. Optimizers and Learning-Rate Schedules",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1123,7 +1133,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D030",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 30. Normalization Layers",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1134,7 +1144,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D031",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 31. Regularization and Losses for Deep Nets",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1145,7 +1155,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D032",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 32. Training Mechanics: precision, checkpointing, data loading",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1156,7 +1166,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D034",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 34. Classical Computer Vision: filters, features and geometry",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1178,7 +1188,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D033",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 33. Convolutional Networks and Computer Vision",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1210,7 +1220,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D035",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 35. Object Detection and Segmentation",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1221,7 +1231,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D039",
           "kind": "concept",
-          "scope": "autoencoders and contrastive representation learning only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "autoencoders and contrastive representation learning only",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 39. Autoencoders, GANs and Contrastive Learning",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1232,7 +1242,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D040",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 40. Learning with Fewer Labels",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1268,7 +1278,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D069",
           "kind": "concept",
-          "scope": "math, intuition and coding problems; non-gambling examples only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems; non-gambling examples only",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 69. Bandits",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1279,7 +1289,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D070",
           "kind": "concept",
-          "scope": "math, intuition and coding problems; non-gambling examples only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems; non-gambling examples only",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 70. MDPs and dynamic programming",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1301,7 +1311,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D071",
           "kind": "concept",
-          "scope": "math, intuition and coding problems; non-gambling examples only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems; non-gambling examples only",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 71. Monte Carlo and temporal-difference learning",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1323,7 +1333,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D072",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 72. n-step Methods and Eligibility Traces",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1334,7 +1344,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D073",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 73. Function Approximation: semi-gradient TD, tile coding, the deadly triad",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1356,7 +1366,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D074",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 74. Planning and Dyna",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1367,7 +1377,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D075",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 75. Policy Gradients and Actor-Critic",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1389,7 +1399,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D078",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 78. RL systems, environments and sim-to-real",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1441,7 +1451,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D076",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 76. Deep RL: DQN, replay, options and beyond",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1474,7 +1484,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D077",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 77. Games, search and self-play",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1521,7 +1531,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D036",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 36. Recurrent Networks and Sequences",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1553,7 +1563,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D037",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 37. Attention",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1584,7 +1594,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D038",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 38. The Transformer Block: positions, feed-forward, residuals",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1595,7 +1605,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D043",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 43. Tokenization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1606,7 +1616,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D044",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 44. Token embeddings and next-token data",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1617,7 +1627,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D045",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 45. First language models: bigram, MLP and perplexity",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1628,7 +1638,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D046",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 46. Build a GPT",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1639,7 +1649,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D047",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 47. Decoding and sampling",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1650,7 +1660,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D048",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 48. Positions and long context",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1661,7 +1671,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D066",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 66. Vision-language and multimodal models",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1672,7 +1682,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D057",
           "kind": "concept",
-          "scope": "held-out evaluation and exact-output scoring only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "held-out evaluation and exact-output scoring only",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 57. Evaluating LLMs",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1683,7 +1693,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D059",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 59. LLM Agents and Tool Use",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1709,7 +1719,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D068",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 4 Generative Modeling: Diffusion and World Models → 68. Video, world models and latent actions",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1742,7 +1752,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D054",
           "kind": "concept",
-          "scope": "parameter-efficient adaptation only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "parameter-efficient adaptation only",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 54. Supervised fine-tuning and PEFT",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1804,7 +1814,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D061",
           "kind": "concept",
-          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 61. Continual learning",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1861,7 +1871,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D079",
           "kind": "concept",
-          "scope": "math and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math and coding problems",
           "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 79. Graphs as matrices",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1872,7 +1882,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D062",
           "kind": "concept",
-          "scope": "math and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 62. Research architectures: looped, latent and recurrent-depth transformers",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1914,7 +1924,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D083",
           "kind": "concept",
-          "scope": "math and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "math and coding problems",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 83. KV cache, paging, batching and scheduling",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1925,7 +1935,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D085",
           "kind": "concept",
-          "scope": "quantization error and memory/latency trade-offs (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "scope": "quantization error and memory/latency trade-offs (math and problems)",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 85. Quantization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
