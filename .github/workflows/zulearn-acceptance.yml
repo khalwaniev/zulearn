@@ -3,10 +3,13 @@ on:
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
 permissions:
   contents: read
 jobs:
   native-and-browser:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -51,13 +54,76 @@ jobs:
               const bank=page.locator('#bank [data-unit="OS-PA2-TI-4.29"]');await bank.check();
               await page.locator('nav a[href="#resources"]').click();await page.waitForFunction(()=>!document.getElementById('resources').hidden);
               assert.equal(await page.locator('#resources [data-unit="OS-PA2-TI-4.29"]').isChecked(),true);
-              await page.locator('#resources details').evaluateAll(xs=>xs.forEach(x=>x.open=true));
+              assert.equal(await page.locator('#resources details:not([open])').count(),0);
+              assert.equal(await page.locator('#resources .learning-row:visible').count(),146);
+              assert.deepEqual(await page.locator('#resources input[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit)),require('./docs/learning-path.json').sections.flatMap(function flatten(n){return n.children.flatMap(x=>x.children?flatten(x):[x.id])}));
               assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'path overflow');
               await page.locator('nav a[href="#bank"]').click();await page.waitForFunction(()=>!document.getElementById('bank').hidden);
               assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'bank overflow');
               await bank.uncheck();await page.reload();await page.waitForFunction(()=>!!window.ZulearnPath);
               assert.equal(await bank.isChecked(),false);assert.deepEqual(errors,[]);
               await page.close();console.log('PASS '+width+' '+colorScheme+' two pages, shared checkbox, reload, no overflow');
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          NODE
+  production:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify actual GitHub Pages deployment
+        run: |
+          npm install --no-save --no-package-lock playwright@1.51.1
+          if command -v google-chrome >/dev/null; then export CHROME_PATH=$(command -v google-chrome); else npx playwright install --with-deps chromium; fi
+          node <<'NODE'
+          const assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),{chromium}=require('playwright');
+          const url='https://khalwaniev.github.io/zulearn/',files=['index.html','app.js','styles.css','learning-path.json','progress.json'];
+          const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+          const expected=Object.fromEntries(files.map(f=>[f,hash(fs.readFileSync('docs/'+f))]));
+          const manifest=JSON.parse(fs.readFileSync('docs/learning-path.json'));
+          const ids=manifest.sections.flatMap(function flat(n){return n.children.flatMap(x=>x.children?flat(x):[x.id])});
+          (async()=>{
+            let matched=false;
+            for(let attempt=0;attempt<40;attempt++){
+              try{
+                const result=await Promise.all(files.map(async f=>{const r=await fetch(url+(f==='index.html'?'':f)+'?verify='+process.env.GITHUB_SHA+'-'+attempt,{cache:'no-store',signal:AbortSignal.timeout(10000)});return r.ok&&hash(Buffer.from(await r.arrayBuffer()))===expected[f]}));
+                if(result.every(Boolean)){matched=true;break;}
+              }catch(e){console.log(e.message)}
+              console.log('Deployment content not yet matched; attempt '+(attempt+1));await new Promise(r=>setTimeout(r,6000));
+            }
+            assert.ok(matched,'Published assets do not match merged commit');
+            console.log('PASS production HTTPS assets byte-identical to main '+process.env.GITHUB_SHA,JSON.stringify(expected));
+            const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+            for(const width of [320,390,1366])for(const colorScheme of ['light','dark']){
+              const page=await browser.newPage({viewport:{width,height:850},colorScheme});
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              const response=await page.goto(url+'?verify='+process.env.GITHUB_SHA);
+              assert.equal(response.status(),200);
+              await page.waitForFunction(()=>!!window.ZulearnPath);
+              assert.equal(await page.locator('nav a').count(),2);
+              assert.equal(await page.locator('#resources h1').textContent(),'Learning Path');
+              assert.equal(await page.locator('#resources .learning-row:visible').count(),146);
+              assert.deepEqual(await page.locator('#resources input[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit)),ids);
+              assert.equal(await page.locator('#resources details:not([open])').count(),0);
+              assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+              await page.locator('#resources [data-unit="LP-FRA-01"]').check();
+              await page.reload();await page.waitForFunction(()=>!!window.ZulearnPath);
+              assert.ok(await page.locator('#resources [data-unit="LP-FRA-01"]').isChecked());
+              await page.locator('#next a').click();await page.waitForFunction(()=>!document.getElementById('bank').hidden);
+              assert.equal(await page.locator('#bank h1').textContent(),'Problem Bank');
+              assert.equal(await page.locator('#bank input').count(),30);
+              await page.locator('#bank [data-unit="OS-PA2-TI-4.29"]').check();
+              await page.locator('nav a[href="#resources"]').click();
+              await page.waitForFunction(()=>!document.getElementById('resources').hidden);
+              assert.ok(await page.locator('#resources [data-unit="OS-PA2-TI-4.29"]').isChecked());
+              assert.deepEqual(errors,[]);
+              console.log('PASS LIVE '+width+' '+colorScheme+' 146 visible ordered rows; two pages; shared checks; reload; no overflow');
+              await page.close();
             }
             await browser.close();
           })().catch(e=>{console.error(e);process.exit(1)});

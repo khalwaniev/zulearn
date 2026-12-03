@@ -4,11 +4,11 @@ The human has approved V1 for learning and made the final architectural decision
 
 ## Current active learning authority
 
-The latest owner decision defines a single ordered competition Learning Path in `docs/learning-path.json`. Only the Learning Path and complementary Problem Bank appear on the website. The previous V2 scheduling/competition maps, comprehensive PhD foundations, literature and frontier curricula are historical, preserved in GitHub. Progress records remain intact; new website checkmarks persist locally in the browser, without rewriting GitHub progress or inferring old scope completion. Scientific decisions and limitations are recorded in `LEARNING_PATH_EVIDENCE.json`. The draft remains unmerged pending explicit authorization.
+The latest owner decision defines a single ordered competition Learning Path in `docs/learning-path.json`. Only the Learning Path and complementary Problem Bank appear on the website. The previous V2 scheduling/competition maps, comprehensive PhD foundations, literature and frontier curricula are historical, preserved in GitHub. Progress records remain intact; new website checkmarks persist locally in the browser, without rewriting GitHub progress or inferring old scope completion. Scientific decisions and limitations are recorded in `LEARNING_PATH_EVIDENCE.json`. The owner explicitly authorized merge into main and production deployment after the final ordering corrections.
 
 ## Authority order
 
-1. Current human decisions: only the four basic operations are assumed; begin fractions; keep execution simple; comprehensive Deep-Path Everything exploration; independent assessments; no application/framework dependency.
+1. Current human decisions: only the four basic operations are assumed; begin fractions; keep execution simple; competition-relevant Deep-Path selection; independent assessments; no application/framework dependency.
 2. Approved V1, SHA-256 `87a7dcf011a1beadad66ea9f546a71446942093dfcd21e6fbc7af544737981a2`, preserved byte for byte under `curriculum/v1/`.
 3. The narrow current execution documents in `learning/`, `tracking/`, `practice/PLATFORM_POLICY.md` and `assessment/CHALLENGE_PROTOCOL.md`.
 4. Historical references, which add no mandatory courses, gates or schedules.
