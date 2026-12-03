@@ -2327,7 +2327,7 @@
         "M02"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Regression and representations",
         "Identifiability and model geometry",
@@ -2373,7 +2373,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute a matrix product, solve a singular system, and separately test a spectral or least-squares claim.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D002",
@@ -2392,7 +2397,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Statistical modeling",
         "Statistical models"
@@ -2420,7 +2425,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "A learned dynamics or reward baseline is needed.",
+      "independent_concept_check": "Derive least squares; fit new synthetic data and compare closed form and gradient descent.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D003",
@@ -2441,7 +2453,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Every empirical study",
         "Decision reliability",
@@ -2487,7 +2499,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Construct group-disjoint splits and a simple baseline; identify a deliberate leakage trap.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D004",
@@ -2508,7 +2525,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Every empirical study",
         "Decision reliability",
@@ -2554,7 +2571,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare residuals and MAE/RMSE with outliers; justify the metric.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D002",
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D005",
@@ -2573,7 +2598,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Reliable prediction",
         "Generalization claims"
@@ -2601,7 +2626,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare held-out risk across regularization strengths and explain bias/variance.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D002",
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D006",
@@ -2620,7 +2653,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Statistical modeling",
         "Statistical models"
@@ -2648,7 +2681,15 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Regression uncertainty affects a decision.",
+      "independent_concept_check": "Derive a standard error and test its coverage when assumptions are violated.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D002",
+        "D008"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D007",
@@ -2669,7 +2710,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Every empirical study",
         "Decision reliability",
@@ -2715,7 +2756,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Design a paired comparison, calculate uncertainty and explain multiplicity.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D008",
@@ -2731,7 +2779,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Statistical models"
       ],
@@ -2750,14 +2798,19 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Calculate posterior odds and predictive probability on an unseen example.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D009",
       "title": "Survival Analysis",
       "part": 1,
-      "primary_priority": 2,
-      "earliest_entry": 1,
+      "primary_priority": 3,
+      "earliest_entry": 3,
       "competency_ids": [
         "S02",
         "M08"
@@ -2768,7 +2821,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "Validity before modeling",
         "Statistical models"
@@ -2796,7 +2849,14 @@
       ],
       "deferral_conditions": "Defer survival analysis until time-to-event or censored-data research.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Construct a censored dataset and explain the bias from treating censoring as events.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D008"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D010",
@@ -2812,7 +2872,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Decision reliability"
       ],
@@ -2831,7 +2891,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive logistic gradient and implement a stable classifier.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D002"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D011",
@@ -2852,7 +2919,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Every empirical study",
         "Decision reliability",
@@ -2898,14 +2965,22 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute precision/recall and calibration; compare thresholds under a stated cost.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003",
+        "D010"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D012",
       "title": "Generative Classifiers and Nearest Neighbours",
       "part": 1,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L03"
       ],
@@ -2914,7 +2989,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Decision reliability"
       ],
@@ -2933,7 +3008,15 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compare Gaussian and nearest-neighbor classifiers under a toy shift.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D008",
+        "D010"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D013",
@@ -2952,7 +3035,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Statistical modeling",
         "Statistical models"
@@ -2980,7 +3063,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Gaussian state/observation modeling is needed.",
+      "independent_concept_check": "Compute a Gaussian posterior and verify numerically; state covariance assumptions.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D008"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D014",
@@ -2997,7 +3087,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Strong simple baselines"
       ],
@@ -3016,7 +3106,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Implement a tree split and test overfitting on new examples.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D015",
@@ -3033,7 +3130,7 @@
         "F03"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Compression, inference and representation"
       ],
@@ -3052,7 +3149,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute entropy, KL and mutual information; explain direction and zeros.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D008"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D016",
@@ -3069,7 +3173,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Strong simple baselines"
       ],
@@ -3088,7 +3192,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Implement bagging or boosting and compare with one tree.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D014"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D017",
@@ -3105,7 +3216,7 @@
         "M01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Nonlinear methods and uncertainty"
       ],
@@ -3124,14 +3235,22 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Construct a kernel Gram matrix and check PSD and regularization.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001",
+        "D010"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D018",
       "title": "Beyond Linearity: Polynomials, Splines, Local Regression and GAMs",
       "part": 1,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L02",
         "L06"
@@ -3144,7 +3263,7 @@
         "M01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Statistical modeling",
         "Nonlinear methods and uncertainty"
@@ -3172,7 +3291,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compare polynomial and local regression on unseen data including extrapolation.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D002"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D019",
@@ -3189,7 +3315,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Latent-variable models"
       ],
@@ -3208,7 +3334,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Fit a mixture and diagnose initialization sensitivity and identifiability.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D008"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D020",
@@ -3225,7 +3358,7 @@
         "C02"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Representations and diagnostics"
       ],
@@ -3244,7 +3377,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive a principal direction and compare reconstruction error on new vectors.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D021",
@@ -3261,7 +3401,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Scientific reliability"
       ],
@@ -3280,14 +3420,21 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare anomaly scores under a controlled distribution shift.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D022",
       "title": "Text, Retrieval and Ranking (classical)",
       "part": 1,
-      "primary_priority": 1,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "L09"
       ],
@@ -3297,7 +3444,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scientific search and reasoning"
       ],
@@ -3314,16 +3461,23 @@
           "evidence": "Explain top-k metrics and query/candidate shift; evaluate on held-out entities"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Implement ranked retrieval and calculate a ranking metric including ties.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D011"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D023",
       "title": "Time Series and Financial ML",
       "part": 1,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L01",
         "L25"
@@ -3335,7 +3489,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Every empirical study",
         "Scientific reliability"
@@ -3363,7 +3517,14 @@
       ],
       "deferral_conditions": "Use non-financial time-series examples only; financial-specific context is excluded, not mastered.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-01"
+      "canonical_branch_id": "UNIT-DP-01",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Make a chronological split of a nonfinancial signal and check leakage.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D024",
@@ -3379,7 +3540,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Scientific computing"
       ],
@@ -3398,7 +3559,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Predict and verify broadcasting shapes including invalid cases.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D025",
@@ -3418,7 +3584,7 @@
         "C02"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Architecture design",
         "Reliable neural experiments",
@@ -3455,7 +3621,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive an MLP gradient and check finite differences.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D024",
+        "D111"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D026",
@@ -3475,7 +3649,7 @@
         "C02"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Architecture design",
         "Reliable neural experiments",
@@ -3512,7 +3686,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Train a tiny MLP with controlled initialization and diagnose convergence.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D027",
@@ -3532,7 +3713,7 @@
         "C02"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Architecture design",
         "Reliable neural experiments",
@@ -3569,7 +3750,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement a PyTorch step and verify gradients and updates.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D024",
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D028",
@@ -3586,7 +3775,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Avoid duplicate framework learning"
       ],
@@ -3605,7 +3794,14 @@
       ],
       "deferral_conditions": "Defer alternative frameworks until a needed implementation is not served by the primary stack.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Reimplement a small autodiff computation in an alternative framework.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D027"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D029",
@@ -3624,7 +3820,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Training reliability",
         "Scientific computation"
@@ -3652,7 +3848,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare SGD and adaptive updates at a matched budget.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D030",
@@ -3671,7 +3874,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Training reliability",
         "Scientific computation"
@@ -3699,7 +3902,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive normalization axes and test train/eval differences.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D026"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D031",
@@ -3718,7 +3928,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Training reliability",
         "Scientific computation"
@@ -3746,7 +3956,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement stable cross-entropy and a regularizer; compare held-out loss.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D032",
@@ -3765,7 +3982,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Training reliability",
         "Scientific computation"
@@ -3793,7 +4010,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Verify mixed precision or checkpoint restart within stated tolerance.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D027"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D033",
@@ -3810,7 +4034,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Vision representations"
       ],
@@ -3829,7 +4053,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive convolution shape and verify a filter on a visual perturbation.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025",
+        "D027"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D034",
@@ -3848,7 +4080,7 @@
         "L12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Vision representations",
         "Optional vision-for-science branch"
@@ -3876,7 +4108,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement a filter or geometric transform on a fresh scene.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001",
+        "D024"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D035",
@@ -3895,7 +4135,7 @@
         "L12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Vision representations",
         "Optional vision-for-science branch"
@@ -3923,7 +4163,15 @@
       ],
       "deferral_conditions": "Use early only if object localization/segmentation is a measured agent bottleneck.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Localization is a measured bottleneck.",
+      "independent_concept_check": "Evaluate localization/segmentation with a small-object metric failure.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D033",
+        "D034"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D036",
@@ -3939,7 +4187,7 @@
         "L10"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Sequence learning and memory"
       ],
@@ -3958,7 +4206,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Unroll a recurrence and test gradients across sequence lengths.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D037",
@@ -3975,7 +4230,7 @@
         "M01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Modern architectures"
       ],
@@ -3994,7 +4249,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive masked scaled-dot-product attention and check a direct oracle.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001",
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D038",
@@ -4011,7 +4274,7 @@
         "M01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Modern architectures"
       ],
@@ -4030,13 +4293,20 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement a residual transformer block; verify masks and positions.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D037"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D039",
       "title": "Autoencoders, GANs and Contrastive Learning",
       "part": 2,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L16",
@@ -4049,7 +4319,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Representations and world models",
         "World models, scientific representations and transfer"
@@ -4075,9 +4345,16 @@
           "evidence": "Define target construction and augmentations; detect collapse/leakage and evaluate held-out representation utility"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "A learned latent state is needed.",
+      "independent_concept_check": "Compare a reconstruction or contrastive objective on held-out data.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D040",
@@ -4096,7 +4373,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "World models, scientific representations and transfer",
         "Scientific reliability"
@@ -4124,7 +4401,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare labeled-only and auxiliary learning with a fixed label budget.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003",
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D041",
@@ -4143,7 +4428,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Compute-aware research",
         "Training reliability"
@@ -4171,7 +4456,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Model size or latency binds.",
+      "independent_concept_check": "Prune or distill a model; measure quality and latency.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D026"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D042",
@@ -4190,7 +4482,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Training reliability",
         "Scientific computation"
@@ -4218,13 +4510,20 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-02"
+      "canonical_branch_id": "UNIT-DP-02",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Construct overflowing logits and verify stable probabilities and gradients.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D043",
       "title": "Tokenization",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L15"
@@ -4235,7 +4534,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research"
       ],
@@ -4252,16 +4551,21 @@
           "evidence": "Train tiny LM, evaluate proper perplexity and distinguish encoder-decoder from decoder-only"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Custom token/action encoding is needed.",
+      "independent_concept_check": "Implement a reversible tokenizer and test new string boundaries.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D044",
       "title": "Token embeddings and next-token data",
       "part": 3,
-      "primary_priority": 1,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "L15"
       ],
@@ -4271,7 +4575,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research"
       ],
@@ -4288,15 +4592,22 @@
           "evidence": "Train tiny LM, evaluate proper perplexity and distinguish encoder-decoder from decoder-only"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Verify shifted next-token targets and leakage-free masking.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D043"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D045",
       "title": "First language models: bigram, MLP and perplexity",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L15"
@@ -4307,7 +4618,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research"
       ],
@@ -4324,15 +4635,22 @@
           "evidence": "Train tiny LM, evaluate proper perplexity and distinguish encoder-decoder from decoder-only"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "A sequence-policy baseline is needed.",
+      "independent_concept_check": "Fit a bigram and compute perplexity; compare with a small model.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D044"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D046",
       "title": "Build a GPT",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L15"
@@ -4343,7 +4661,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research"
       ],
@@ -4360,9 +4678,17 @@
           "evidence": "Train tiny LM, evaluate proper perplexity and distinguish encoder-decoder from decoder-only"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "A trainable sequence policy is necessary.",
+      "independent_concept_check": "Train a tiny causal LM and test future-token perturbation.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038",
+        "D045"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D047",
@@ -4379,7 +4705,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Reasoning and sequence research"
       ],
@@ -4398,13 +4724,20 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare greedy and stochastic decoding with reproducible seeds.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D045"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D048",
       "title": "Positions and long context",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L15"
@@ -4415,7 +4748,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research"
       ],
@@ -4432,16 +4765,23 @@
           "evidence": "Train tiny LM, evaluate proper perplexity and distinguish encoder-decoder from decoder-only"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Long-context memory has measured benefit.",
+      "independent_concept_check": "Test positional encoding on a length-shifted sequence.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D049",
       "title": "Efficient attention and hybrid architectures",
       "part": 3,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L15",
         "C15"
@@ -4453,7 +4793,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research",
         "Scale-triggered research"
@@ -4481,14 +4821,22 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compare exact and efficient attention for error and resource scaling.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038",
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D050",
       "title": "State space models: Mamba and the selective scan",
       "part": 3,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L15",
         "C15"
@@ -4500,7 +4848,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research",
         "Scale-triggered research"
@@ -4528,14 +4876,21 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Implement a state-space recurrence and verify scan versus sequential output.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D036"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D051",
       "title": "Mixture of experts",
       "part": 3,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L15",
         "C15"
@@ -4547,7 +4902,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research",
         "Scale-triggered research"
@@ -4575,14 +4930,21 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Implement expert routing and measure load imbalance.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D052",
       "title": "Training and Serving MoE at Scale",
       "part": 3,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L15",
         "C15"
@@ -4594,7 +4956,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research",
         "Scale-triggered research"
@@ -4622,14 +4984,22 @@
       ],
       "deferral_conditions": "Defer MoE at scale until resource profile warrants it.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Simulate expert capacity and communication; identify a bottleneck.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D051",
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D053",
       "title": "Pretraining at scale: data, scaling laws, distributed training",
       "part": 3,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "L15",
         "C15"
@@ -4641,7 +5011,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning and sequence research",
         "Scale-triggered research"
@@ -4669,14 +5039,22 @@
       ],
       "deferral_conditions": "Defer distributed pretraining until actual scale requires it.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Design a fixed-compute scaling comparison with clean splits.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D046",
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D054",
       "title": "Supervised fine-tuning and PEFT",
       "part": 3,
       "primary_priority": 2,
-      "earliest_entry": 2,
+      "earliest_entry": 1,
       "competency_ids": [
         "L27"
       ],
@@ -4686,7 +5064,7 @@
         "M05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning, alignment and adaptive systems"
       ],
@@ -4705,7 +5083,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "PEFT is justified by an adaptation experiment.",
+      "independent_concept_check": "Fit a small adapter and compare held-out quality versus full update.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D046"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D055",
@@ -4722,7 +5107,7 @@
         "M05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reasoning, alignment and adaptive systems"
       ],
@@ -4741,13 +5126,20 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Calculate a preference loss and test reference-policy sensitivity.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D054"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D056",
       "title": "RL for LLMs: PPO, GRPO and beyond",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L20",
@@ -4760,7 +5152,7 @@
         "L15"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Learning to act and post-training",
         "Reasoning, alignment and adaptive systems"
@@ -4786,15 +5178,23 @@
           "evidence": "Separate SFT, reward-model learning, DPO and RL optimization; derive pairwise logistic/DPO losses and test held-out preference validity"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "A language-policy RL hypothesis needs it.",
+      "independent_concept_check": "Derive a policy update and compare with an enumerable oracle.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D055",
+        "D075"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D057",
       "title": "Evaluating LLMs",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L23",
@@ -4810,7 +5210,7 @@
         "C10"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Reliable research automation",
         "Prize eligibility and trustworthy science",
@@ -4845,15 +5245,23 @@
           "evidence": "Distinguish outcome/process feedback and a checked verifier from a learned judge; compare search under matched token/compute budgets"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "A language-agent evaluation is needed.",
+      "independent_concept_check": "Design a contamination-resistant evaluation with independent task families.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003",
+        "D045"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D058",
       "title": "Embedding models, retrieval and RAG",
       "part": 3,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L09"
@@ -4864,7 +5272,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scientific search and reasoning"
       ],
@@ -4881,9 +5289,17 @@
           "evidence": "Explain top-k metrics and query/candidate shift; evaluate on held-out entities"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Retrieval memory is being tested.",
+      "independent_concept_check": "Compare retrieval-augmented and no-retrieval baselines on conflicting evidence.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D022",
+        "D044"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D059",
@@ -4905,7 +5321,7 @@
         "C10"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Reliable research automation",
         "Prize eligibility and trustworthy science",
@@ -4942,7 +5358,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Build a toy tool agent; measure valid actions, success and cost.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D057"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D060",
@@ -4962,7 +5385,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "Mechanism-level scientific criticism",
         "Mechanistic interpretability branch"
@@ -4990,7 +5413,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Perform activation patching with negative controls.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D061",
@@ -5007,7 +5437,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Adaptation and RSI"
       ],
@@ -5026,7 +5456,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Measure forgetting and transfer for sequential versus isolated tasks.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003",
+        "D026"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D062",
@@ -5052,7 +5490,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "AGI branch",
         "Reasoning branch",
@@ -5098,7 +5536,15 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Recurrent-depth reasoning is an active hypothesis.",
+      "independent_concept_check": "Compare recurrent and fixed depth at matched compute.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038",
+        "D059"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D063",
@@ -5124,7 +5570,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "AGI branch",
         "Reasoning branch",
@@ -5170,14 +5616,22 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Compositional reasoning architecture is being compared.",
+      "independent_concept_check": "Evaluate deduction on a disjoint compositional split; isolate search effects.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D038",
+        "D062"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D064",
       "title": "Byte-Level Models and Dynamic Chunking (H-Net)",
       "part": 3,
       "primary_priority": 3,
-      "earliest_entry": 1,
+      "earliest_entry": 3,
       "competency_ids": [
         "R01",
         "R03",
@@ -5194,7 +5648,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "AGI branch",
         "Reasoning branch",
@@ -5231,14 +5685,22 @@
       ],
       "deferral_conditions": "Defer byte architectures until a specific representation hypothesis exists.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compare token and byte representations at matched compute.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D043",
+        "D045"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D065",
       "title": "From Tokens to Bytes: pretokenization, the prompt boundary and compute multipliers",
       "part": 3,
       "primary_priority": 3,
-      "earliest_entry": 1,
+      "earliest_entry": 3,
       "competency_ids": [
         "R01",
         "R03",
@@ -5255,7 +5717,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "AGI branch",
         "Reasoning branch",
@@ -5292,7 +5754,14 @@
       ],
       "deferral_conditions": "Defer byte boundary experiments until a specific representation hypothesis exists.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Test chunk boundary perturbations and cost per byte.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D064"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D066",
@@ -5311,7 +5780,7 @@
         "L12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Representations and world models",
         "Optional vision-for-science branch"
@@ -5339,13 +5808,21 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-03"
+      "canonical_branch_id": "UNIT-DP-03",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Test multimodal alignment with mismatched controls.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D033",
+        "D038"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D067",
       "title": "Diffusion: from DDPM to flow matching",
       "part": 4,
-      "primary_priority": 3,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "L16"
@@ -5356,7 +5833,7 @@
         "M07"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Representations and world models"
       ],
@@ -5375,7 +5852,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-04"
+      "canonical_branch_id": "UNIT-DP-04",
+      "early_entry_condition": "Generative dynamics need diffusion.",
+      "independent_concept_check": "Derive a noise/flow objective and verify sampling against known statistics.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D039"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D068",
@@ -5392,7 +5876,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "AGI and autonomous discovery"
       ],
@@ -5411,7 +5895,16 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-04"
+      "canonical_branch_id": "UNIT-DP-04",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare learned and oracle dynamics and measure rollout error.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D036",
+        "D039",
+        "D070"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D069",
@@ -5428,7 +5921,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Sequential decision making"
       ],
@@ -5447,7 +5940,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute regret in seeded bandits and compare policies.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D070",
@@ -5464,7 +5962,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Sequential decision making"
       ],
@@ -5483,7 +5981,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Solve a finite MDP exactly; verify Bellman values against enumeration.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D069"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D071",
@@ -5499,7 +6004,7 @@
         "L18"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "RL foundations"
       ],
@@ -5518,7 +6023,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compare Monte Carlo and TD on the same process.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D070"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D072",
@@ -5534,7 +6046,7 @@
         "L18"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "RL foundations"
       ],
@@ -5553,7 +6065,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute n-step targets and traces on a fresh trajectory.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D071"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D073",
@@ -5569,7 +6088,7 @@
         "L18"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "RL foundations"
       ],
@@ -5588,7 +6107,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Construct a function-approximation failure and explain the deadly triad.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D071",
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D074",
@@ -5605,7 +6132,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "AGI and autonomous discovery"
       ],
@@ -5624,7 +6151,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement tabular Dyna and ablate model error at matched interactions.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D070",
+        "D071"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D075",
@@ -5641,7 +6176,7 @@
         "M05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Learning to act and post-training"
       ],
@@ -5660,7 +6195,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Derive and verify a policy-gradient estimator on an enumerable policy.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D070",
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D076",
@@ -5677,7 +6220,7 @@
         "M05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Learning to act and post-training"
       ],
@@ -5696,7 +6239,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement replay or DQN-style learning against an exact/tabular baseline.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D073"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D077",
@@ -5715,7 +6265,7 @@
         "L18"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Reasoning and agents",
         "AGI and autonomous discovery"
@@ -5743,7 +6293,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Implement bounded search or MCTS on a toy game; compare exact minimax.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D074"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D078",
@@ -5763,7 +6320,7 @@
         "M01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Scale-triggered research",
         "World models and continuous dynamics"
@@ -5791,7 +6348,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-05"
+      "canonical_branch_id": "UNIT-DP-05",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Profile environment, inference and action latency separately.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D070",
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D079",
@@ -5810,7 +6375,7 @@
         "F06"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Relational AI and science",
         "Search, GNNs and ontologies"
@@ -5838,7 +6403,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-06"
+      "canonical_branch_id": "UNIT-DP-06",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute graph adjacency and degree and verify permutation behavior.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D080",
@@ -5857,7 +6429,7 @@
         "F06"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Relational AI and science",
         "Search, GNNs and ontologies"
@@ -5885,14 +6457,22 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-06"
+      "canonical_branch_id": "UNIT-DP-06",
+      "early_entry_condition": "Graph state representation helps planning.",
+      "independent_concept_check": "Implement message passing and test equivariance and indistinguishability.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D079",
+        "D025"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D081",
       "title": "Node embeddings, link prediction and spectral filters",
       "part": 6,
       "primary_priority": 3,
-      "earliest_entry": 1,
+      "earliest_entry": 3,
       "competency_ids": [
         "L17",
         "M17"
@@ -5904,7 +6484,7 @@
         "F06"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis warrants",
       "research_relevance": [
         "Relational AI and science",
         "Search, GNNs and ontologies"
@@ -5932,7 +6512,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-06"
+      "canonical_branch_id": "UNIT-DP-06",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compare graph embeddings or spectral filters on a clean graph split.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D080"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D082",
@@ -5948,7 +6535,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Compute-aware research"
       ],
@@ -5967,13 +6554,18 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Measure throughput and latency; identify memory versus compute limits.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D083",
       "title": "KV cache, paging, batching and scheduling",
       "part": 7,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "C15"
@@ -5984,7 +6576,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research"
       ],
@@ -6001,15 +6593,22 @@
           "evidence": "Explain sharding/communication tradeoffs; test one small bottleneck rather than simulate unmeasured speedups"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Cached state limits inference.",
+      "independent_concept_check": "Simulate KV allocation with unequal lengths and verify memory accounting.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D084",
       "title": "Speculative decoding",
       "part": 7,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "C15"
@@ -6020,7 +6619,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research"
       ],
@@ -6037,15 +6636,23 @@
           "evidence": "Explain sharding/communication tradeoffs; test one small bottleneck rather than simulate unmeasured speedups"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Compatible decoding is latency-limited.",
+      "independent_concept_check": "Implement toy speculative acceptance and check output distributions.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D047",
+        "D083"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D085",
       "title": "Quantization",
       "part": 7,
-      "primary_priority": 1,
+      "primary_priority": 2,
       "earliest_entry": 1,
       "competency_ids": [
         "C15"
@@ -6056,7 +6663,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research"
       ],
@@ -6073,9 +6680,16 @@
           "evidence": "Explain sharding/communication tradeoffs; test one small bottleneck rather than simulate unmeasured speedups"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Memory or latency binds.",
+      "independent_concept_check": "Quantize a tensor and report error and measured resource impact.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D086",
@@ -6092,7 +6706,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research"
       ],
@@ -6111,7 +6725,15 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compare a fused decode operation with an unfused oracle.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D082",
+        "D092"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D087",
@@ -6128,7 +6750,7 @@
         "C12"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research"
       ],
@@ -6147,14 +6769,21 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Calculate parallel communication cost and verify assumptions.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D088",
       "title": "Serving operations and MLOps",
       "part": 7,
       "primary_priority": 2,
-      "earliest_entry": 1,
+      "earliest_entry": 2,
       "competency_ids": [
         "C15",
         "L23"
@@ -6167,7 +6796,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research",
         "Reliable research automation"
@@ -6195,14 +6824,21 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Create a serving failure test separating queueing and reliability.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D089",
       "title": "Speech and multimodal serving",
       "part": 7,
-      "primary_priority": 3,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "C15",
         "L23"
@@ -6215,7 +6851,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research",
         "Reliable research automation"
@@ -6243,14 +6879,22 @@
       ],
       "deferral_conditions": "Defer speech serving unless required by the active research interface.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Measure end-to-end multimodal latency and identify interface overhead.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D066",
+        "D088"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D090",
       "title": "Serving at DeepSeek scale: load balancing, the KV store and disaggregation",
       "part": 7,
-      "primary_priority": 3,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "C15",
         "L23"
@@ -6263,7 +6907,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research",
         "Reliable research automation"
@@ -6291,14 +6935,22 @@
       ],
       "deferral_conditions": "Defer large-scale serving architecture unless scale warrants it.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Simulate uneven serving load with a fixed hardware budget.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D083",
+        "D087"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D091",
       "title": "Verifiable inference",
       "part": 7,
-      "primary_priority": 3,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "C15",
         "L23"
@@ -6311,7 +6963,7 @@
         "L01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Scale-triggered research",
         "Reliable research automation"
@@ -6339,14 +6991,21 @@
       ],
       "deferral_conditions": "Defer verifiable inference specialization until a threat model requires it.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-07"
+      "canonical_branch_id": "UNIT-DP-07",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Specify threat model and verifier and demonstrate an insufficient check.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D088"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D092",
       "title": "CUDA basics",
       "part": 8,
       "primary_priority": 2,
-      "earliest_entry": 2,
+      "earliest_entry": 1,
       "competency_ids": [
         "C14"
       ],
@@ -6356,7 +7015,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Performance-triggered systems"
       ],
@@ -6375,7 +7034,15 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-08"
+      "canonical_branch_id": "UNIT-DP-08",
+      "early_entry_condition": "Profiling identifies a kernel bottleneck.",
+      "independent_concept_check": "Implement a GPU kernel and compare CPU oracle on odd sizes.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D024",
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D093",
@@ -6392,7 +7059,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Performance-triggered systems"
       ],
@@ -6411,13 +7078,20 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-08"
+      "canonical_branch_id": "UNIT-DP-08",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Test scan or memory kernels on boundaries; measure bandwidth.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D092"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D094",
       "title": "CUDA pro: attention kernels",
       "part": 8,
-      "primary_priority": 3,
+      "primary_priority": 2,
       "earliest_entry": 2,
       "competency_ids": [
         "C14"
@@ -6428,7 +7102,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-specific derivation, reproduction or controlled transfer when hypothesis requires",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Performance-triggered systems"
       ],
@@ -6447,14 +7121,22 @@
       ],
       "deferral_conditions": "Defer hand-written attention kernels until profiling establishes a kernel bottleneck.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-08"
+      "canonical_branch_id": "UNIT-DP-08",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Check a custom attention kernel against a numerical oracle; profile before/after.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D093",
+        "D037"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D095",
       "title": "Triton",
       "part": 8,
       "primary_priority": 2,
-      "earliest_entry": 2,
+      "earliest_entry": 1,
       "competency_ids": [
         "C14"
       ],
@@ -6464,7 +7146,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Performance-triggered systems"
       ],
@@ -6483,7 +7165,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-08"
+      "canonical_branch_id": "UNIT-DP-08",
+      "early_entry_condition": "Profiling justifies a custom kernel.",
+      "independent_concept_check": "Implement a masked Triton kernel and verify nonmultiple dimensions.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D092"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D096",
@@ -6500,7 +7189,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Avoid duplicate framework learning"
       ],
@@ -6519,7 +7208,15 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-09"
+      "canonical_branch_id": "UNIT-DP-09",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Apply a graph rewrite and verify outputs and gradients on new shapes.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D025",
+        "D082"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D097",
@@ -6536,7 +7233,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Avoid duplicate framework learning"
       ],
@@ -6555,7 +7252,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-09"
+      "canonical_branch_id": "UNIT-DP-09",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Test strides and views on noncontiguous inputs.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D096"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D098",
@@ -6572,7 +7276,7 @@
         "C13"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Avoid duplicate framework learning"
       ],
@@ -6591,7 +7295,14 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-09"
+      "canonical_branch_id": "UNIT-DP-09",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Generate a loop or tiling variant and measure correctness and cost.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D097"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D099",
@@ -6610,7 +7321,7 @@
         "S01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Reliable research automation",
         "Prize eligibility and trustworthy science"
@@ -6638,14 +7349,21 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-10"
+      "canonical_branch_id": "UNIT-DP-10",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Show a proxy failure and define a leakage-safe true-target check.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D003"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D100",
       "title": "SQL basics",
       "part": 11,
-      "primary_priority": 1,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "C16"
       ],
@@ -6654,7 +7372,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Dataset integrity"
       ],
@@ -6671,16 +7389,21 @@
           "evidence": "Join entity tables without multiplying observations; validate keys and temporal boundaries"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-11"
+      "canonical_branch_id": "UNIT-DP-11",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Write a provenance query and validate joins and null handling.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D101",
       "title": "SQL intermediate: joins, windows, product metrics",
       "part": 11,
-      "primary_priority": 1,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "C16"
       ],
@@ -6689,7 +7412,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Dataset integrity"
       ],
@@ -6706,9 +7429,16 @@
           "evidence": "Join entity tables without multiplying observations; validate keys and temporal boundaries"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-11"
+      "canonical_branch_id": "UNIT-DP-11",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Compute window statistics with grouping and ties.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D100"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D102",
@@ -6724,7 +7454,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Dataset integrity"
       ],
@@ -6743,14 +7473,21 @@
       ],
       "deferral_conditions": "Defer until dominant phase or an active research bottleneck; preserve scope and identity.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-11"
+      "canonical_branch_id": "UNIT-DP-11",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Solve a nonfinancial sequence query with missing timestamps.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D101"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D103",
       "title": "pandas",
       "part": 11,
-      "primary_priority": 1,
-      "earliest_entry": 1,
+      "primary_priority": 2,
+      "earliest_entry": 2,
       "competency_ids": [
         "C16"
       ],
@@ -6759,7 +7496,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Dataset integrity"
       ],
@@ -6776,9 +7513,14 @@
           "evidence": "Join entity tables without multiplying observations; validate keys and temporal boundaries"
         }
       ],
-      "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
+      "deferral_conditions": "Defer full concept depth until dominant phase, except when the stated early-entry condition applies; preserve identity and scope.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-11"
+      "canonical_branch_id": "UNIT-DP-11",
+      "early_entry_condition": "Dominant phase, unless a concrete active research demand justifies earlier entry.",
+      "independent_concept_check": "Transform data reproducibly and verify join cardinality.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D104",
@@ -6799,7 +7541,7 @@
         "C05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Algorithm invention",
         "Efficient research code",
@@ -6854,7 +7596,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-12"
+      "canonical_branch_id": "UNIT-DP-12",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Solve an unseen two-pointer problem and prove its invariant.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D105",
@@ -6875,7 +7622,7 @@
         "C05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Algorithm invention",
         "Efficient research code",
@@ -6930,7 +7677,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-12"
+      "canonical_branch_id": "UNIT-DP-12",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Select a heap/hash/stack/queue and justify complexity.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D104"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D106",
@@ -6951,7 +7705,7 @@
         "C05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Algorithm invention",
         "Efficient research code",
@@ -7006,7 +7760,14 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-12"
+      "canonical_branch_id": "UNIT-DP-12",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Traverse a new tree/trie and test empty and duplicate inputs.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D104"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D107",
@@ -7027,7 +7788,7 @@
         "C05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Algorithm invention",
         "Efficient research code",
@@ -7082,7 +7843,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-12"
+      "canonical_branch_id": "UNIT-DP-12",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Solve a new graph/grid/DP problem with brute-force oracle and proof.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D105",
+        "D106"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D108",
@@ -7099,7 +7868,7 @@
         "C01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Reproducibility",
         "Compute-aware research"
@@ -7127,7 +7896,15 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-12"
+      "canonical_branch_id": "UNIT-DP-12",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Design and profile an offline agent pipeline under fixed budgets.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D082",
+        "D104"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D109",
@@ -7145,7 +7922,7 @@
         "M05"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Research-working derivation and representative unseen transfer; do not repeat equivalent drills",
+      "required_depth": "Research-working derivation and unseen transfer; avoid repeated equivalent drills",
       "research_relevance": [
         "Geometric AI for Science",
         "World models and continuous dynamics"
@@ -7173,7 +7950,15 @@
       ],
       "deferral_conditions": "Use early only if a continuous-control or geometry bottleneck is observed.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-13"
+      "canonical_branch_id": "UNIT-DP-13",
+      "early_entry_condition": "Continuous control or geometry is necessary.",
+      "independent_concept_check": "Compute a rotation or state update and compare a filter against synthetic truth.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [
+        "D001",
+        "D111"
+      ],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D110",
@@ -7194,7 +7979,7 @@
         "M02"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Regression and representations",
         "Identifiability and model geometry",
@@ -7240,7 +8025,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-14"
+      "canonical_branch_id": "UNIT-DP-14",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Complete unseen linear algebra derivations and numerical verification.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D111",
@@ -7258,7 +8048,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Backpropagation and continuous probability",
         "Inference and uncertainty"
@@ -7286,7 +8076,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-14"
+      "canonical_branch_id": "UNIT-DP-14",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Differentiate a fresh scalar/vector objective and verify numerically.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     },
     {
       "id": "D112",
@@ -7304,7 +8099,7 @@
         "F01"
       ],
       "entry_semantics": "Potential local operations from mapped V1 competencies; select only what this concept needs. No parent mastery gate.",
-      "required_depth": "Working derivation, independent implementation/transfer; deepen on active experiment bottleneck",
+      "required_depth": "Working derivation, independent implementation/transfer; deepen at experiment bottleneck",
       "research_relevance": [
         "Backpropagation and continuous probability",
         "Inference and uncertainty"
@@ -7332,7 +8127,12 @@
       ],
       "deferral_conditions": "Defer redundant activities only after independent transfer or an explicitly recorded irrelevant context; repair local prerequisites inline.",
       "availability": "Provider concept title and aggregate path verified; individual task/solution coverage not freshly reverified.",
-      "canonical_branch_id": "UNIT-DP-14"
+      "canonical_branch_id": "UNIT-DP-14",
+      "early_entry_condition": "Active competition or prerequisite demand; do not finish the entire concept before experimenting.",
+      "independent_concept_check": "Compute probability or expectation for a new distribution and check by simulation.",
+      "check_provenance": "Original V2 proposed independent transfer check; not a claim of provider coverage or learner completion.",
+      "preferred_predecessor_concepts": [],
+      "predecessor_semantics": "Recommended local mechanism order; not an AND gate or provider requirement."
     }
   ],
   "literature": [
@@ -7494,6 +8294,306 @@
     "competency": "F01",
     "canonical_branch": "UNIT-OPEN-F",
     "parallel_branch": "UNIT-OPEN-C",
-    "experiment": "Run the official GGA practice harness when available; record baseline and latency without treating competition execution as mastery."
-  }
+    "experiment": "Run the official GGA practice harness when available; record baseline and latency without treating competition execution as mastery.",
+    "competition_concepts": [
+      "D001",
+      "D024",
+      "D003",
+      "D069",
+      "D070",
+      "D104",
+      "D105",
+      "D107",
+      "D074",
+      "D033",
+      "D034",
+      "D037",
+      "D068",
+      "D061",
+      "D077",
+      "D082",
+      "D059"
+    ],
+    "competition_concept_semantics": "Initial references, not a completion gate; choose the next measured bottleneck."
+  },
+  "literature_sequence": [
+    {
+      "title": "Turing (1936) — On Computable Numbers",
+      "url": "https://doi.org/10.1112/plms/s2-42.1.230",
+      "priority": 2,
+      "mechanism": "Universal computation and diagonal reasoning after Sipser.",
+      "limitation": "Computability does not imply efficient search.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "Shannon (1948) — A Mathematical Theory of Communication",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "priority": 2,
+      "mechanism": "Entropy, coding and information.",
+      "limitation": "Information alone does not identify semantic structure.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "Turing (1950) — Computing Machinery and Intelligence",
+      "url": "https://doi.org/10.1093/mind/LIX.236.433",
+      "priority": 2,
+      "mechanism": "Operational intelligence question; compare P09.",
+      "limitation": "Behavioral performance does not identify mechanism.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "Bellman (1952) — On the Theory of Dynamic Programming",
+      "url": "https://doi.org/10.1073/pnas.38.8.716",
+      "priority": 1,
+      "mechanism": "Optimal substructure and value recursion.",
+      "limitation": "Requires state/model assumptions.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "Rumelhart, Hinton & Williams (1986) — Back-propagating errors",
+      "url": "https://doi.org/10.1038/323533a0",
+      "priority": 1,
+      "mechanism": "Chain-rule gradients; derive and verify.",
+      "limitation": "Optimization does not guarantee generalization.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "Watkins & Dayan (1992) — Q-learning",
+      "url": "https://doi.org/10.1023/A:1022676722315",
+      "priority": 1,
+      "mechanism": "Off-policy value updates.",
+      "limitation": "Tabular convergence does not extend automatically to nonlinear models.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "canonical_id": "P01",
+      "title": "Long Short-Term Memory",
+      "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+      "priority": 1,
+      "mechanism": "Recurrent memory and gradient flow.",
+      "limitation": "Distinguish original and modern forget-gate cells.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P06",
+      "title": "Optimal Ordered Problem Solver",
+      "url": "https://arxiv.org/abs/cs/0207097",
+      "priority": 2,
+      "mechanism": "Ordered universal search and reuse.",
+      "limitation": "Practical compute costs.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P07",
+      "title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+      "url": "https://arxiv.org/abs/cs/0309048",
+      "priority": 3,
+      "mechanism": "Proof-guided self-modification.",
+      "limitation": "Utility, proof-system assumptions and search overhead.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P03",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "priority": 1,
+      "mechanism": "Adaptive stochastic optimization.",
+      "limitation": "Sensitivity and generalization.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "title": "Mnih et al. (2015) — Human-level control through deep reinforcement learning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25719670/",
+      "priority": 1,
+      "mechanism": "Value networks, replay and target stability.",
+      "limitation": "Fixed task assumptions; no guarantee of continual transfer.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "canonical_id": "P02",
+      "title": "Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "priority": 1,
+      "mechanism": "Attention and parallel sequence modeling.",
+      "limitation": "Context cost.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P17",
+      "title": "On Calibration of Modern Neural Networks",
+      "url": "https://arxiv.org/abs/1706.04599",
+      "priority": 1,
+      "mechanism": "Calibration and confidence.",
+      "limitation": "Shift may break calibration.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P05",
+      "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+      "url": "https://arxiv.org/abs/1703.03400",
+      "priority": 1,
+      "mechanism": "Fast adaptation by meta-learning.",
+      "limitation": "Control adaptation budgets and task-family leakage.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "title": "Silver et al. (2018) — AlphaZero",
+      "url": "https://doi.org/10.1126/science.aar6404",
+      "priority": 1,
+      "mechanism": "Policy/value learning with tree search.",
+      "limitation": "Known simulator and game-specific self-play.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "canonical_id": "P04",
+      "title": "World Models",
+      "url": "https://arxiv.org/abs/1803.10122",
+      "priority": 1,
+      "mechanism": "Latent world models and control.",
+      "limitation": "Rollout error and model bias.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P09",
+      "title": "On the Measure of Intelligence",
+      "url": "https://arxiv.org/abs/1911.01547",
+      "priority": 1,
+      "mechanism": "Acquisition efficiency and priors.",
+      "limitation": "Benchmark conclusions depend on priors, compute and experience.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P10",
+      "title": "DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning",
+      "url": "https://arxiv.org/abs/2006.08381",
+      "priority": 1,
+      "mechanism": "Wake-sleep synthesis and library learning.",
+      "limitation": "DSL priors and search budget.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P08",
+      "title": "Mastering Diverse Domains through World Models",
+      "url": "https://arxiv.org/abs/2301.04104",
+      "priority": 1,
+      "mechanism": "World-model RL across domains.",
+      "limitation": "Sample efficiency and compute are not universal.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "title": "Continual Harness (2026)",
+      "url": "https://arxiv.org/abs/2605.09998",
+      "priority": 1,
+      "mechanism": "Agent memory and online harness adaptation.",
+      "limitation": "Preprint; isolate human intervention and retention.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "GameWorld (2026)",
+      "url": "https://arxiv.org/abs/2604.07429",
+      "priority": 1,
+      "mechanism": "Repeatable multimodal game-agent evaluation.",
+      "limitation": "Interface and task-distribution dependence.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "Generalist Gaming Agents (2026) — official benchmark",
+      "url": "https://generalistgaming.org/benchmark/",
+      "priority": 1,
+      "mechanism": "Real-time agent protocol and permitted practice.",
+      "limitation": "Paper forthcoming; no unpublished results assumed.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "title": "ARC-AGI — official technical guide",
+      "url": "https://arcprize.org/guide",
+      "priority": 1,
+      "mechanism": "Released interfaces and acquisition measures.",
+      "limitation": "Not ARC-AGI-4 specifications.",
+      "trackable": false,
+      "verification": "Primary bibliographic/project locator checked 2026-12-03; full text and reproduction not newly audited."
+    },
+    {
+      "canonical_id": "P11",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "priority": 3,
+      "mechanism": "Transformer circuits and residual stream.",
+      "limitation": "Toy-model external validity.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P12",
+      "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small",
+      "url": "https://arxiv.org/abs/2211.00593",
+      "priority": 3,
+      "mechanism": "Causal circuit localization.",
+      "limitation": "Intervention, distribution and control sensitivity.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P13",
+      "title": "Neural Message Passing for Quantum Chemistry",
+      "url": "https://arxiv.org/abs/1704.01212",
+      "priority": 3,
+      "mechanism": "Molecular message passing.",
+      "limitation": "Data and physical assumptions.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P14",
+      "title": "E(n) Equivariant Graph Neural Networks",
+      "url": "https://arxiv.org/abs/2102.09844",
+      "priority": 3,
+      "mechanism": "Geometric equivariance.",
+      "limitation": "Transformation conventions and symmetry.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P15",
+      "title": "Highly accurate protein structure prediction with AlphaFold",
+      "url": "https://doi.org/10.1038/s41586-021-03819-2",
+      "priority": 3,
+      "mechanism": "Protein structure and confidence.",
+      "limitation": "Homology leakage and function limitations.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    },
+    {
+      "canonical_id": "P16",
+      "title": "The CAFA challenge reports improved protein function prediction and new functional annotations for hundreds of genes through experimental screens",
+      "url": "https://doi.org/10.1186/s13059-019-1835-8",
+      "priority": 3,
+      "mechanism": "Protein function and ontology evaluation.",
+      "limitation": "Temporal annotations and ontology-aware metrics.",
+      "trackable": false,
+      "verification": "Existing V1 canonical source/task retained."
+    }
+  ]
 }

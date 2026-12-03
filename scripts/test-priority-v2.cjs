@@ -11,6 +11,9 @@ for(const x of c){const y=m.get(x.id);assert.deepEqual(y.entry_prerequisites,x.e
 const b=new Set(r.platforms.flatMap(p=>p.categories.flatMap(c=>c.branches.map(b=>b.id))));
 for(const x of v.concepts){assert.ok(b.has(x.canonical_branch_id));assert.ok(x.competency_ids.every(y=>m.has(y)));assert.ok([1,2,3].includes(x.primary_priority)&&x.earliest_entry<=x.primary_priority)}
 for(const x of v.literature)assert.ok(b.has(x.id));
+assert.deepEqual(v.literature_sequence.filter(x=>x.canonical_id).map(x=>x.canonical_id).sort(),ids(a.papers));
+const dc=new Map(v.concepts.map(x=>[x.id,x])),seen=new Set(),active=new Set();function visit(id){assert.ok(!active.has(id));if(seen.has(id))return;assert.ok(dc.has(id));active.add(id);for(const dep of dc.get(id).preferred_predecessor_concepts)visit(dep);active.delete(id);seen.add(id)}
+for(const x of v.concepts){assert.ok(x.independent_concept_check.length>20&&x.early_entry_condition.length>10);visit(x.id)}assert.equal(seen.size,112);
 const protectedPaths=['curriculum/v1','data','docs/activities.json','docs/resources.json','docs/syllabus.json','docs/progress.json','docs/complementary-audit.json','docs/model.js','research/curation','learning','assessment','tracking','practice','reading'];
 const diff=cp.execFileSync('git',['diff','--name-only',v.baseline,'HEAD','--',...protectedPaths],{encoding:'utf8'}).trim();assert.equal(diff,'');
 console.log('PASS: 109 competencies, 112 concepts, 17 paper IDs, dependency order and priority closure; protected trees unchanged');
