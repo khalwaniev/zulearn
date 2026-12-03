@@ -7,3 +7,7 @@ The latest owner decision supersedes the prior competition queue and policy. The
 ## Competition-directed revision (2026-12-03)
 
 Owner requested targeted optimization without redesign. 166 resource scopes ({"Deep-ML":83,"TensorTonic":19,"Zulearn":64}), 36 bank problems. 25 added; 5 deferred. GGA/ARC1–3 orientation first; exact native MAML, active learning, matching and belief-state practice; direct winner analyses; six bounded original integration problems; public competition practice. Prior definitions and progress preserved; browser local keys for deferred entries retained. See existing evidence JSON for sources, limitations and exact changes. No guarantee of rank or empirical curriculum optimum. Full 2026 ARC results not yet announced; ARC4 unknown.
+
+## Final follow-up
+
+172 resource scopes ({"Zulearn":69,"TensorTonic":19,"Deep-ML":84}), 36 bank problems. All 166 prior active IDs retained. Six additions target the official benchmark, early GGA baseline, systematic ARC1 practice, 2026 ARC3 milestone winners, native few-shot lab and learned program libraries. Navigation and scope appear in the path; the six original competition exercises appear directly in the bank with collapsed hints and reference solutions/checks. Canonical OpenStax activities remain external. No progress keys changed. Public practice can start before completion of the entire path.
