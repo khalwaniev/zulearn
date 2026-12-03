@@ -4,3 +4,6 @@ The latest owner decision supersedes the prior competition queue and policy. The
 
 146 unique leaf scopes: {"Deep-ML":84,"TensorTonic":19,"Zulearn":43}; 30 bank activities shared with the path. First: understand what a fraction means.
 \nAll 146 fixed resource IDs are retained. The default vertical path shows every resource in numbered order with open chapter groups and topic headings. No provider-specific queues.\n
+## Competition-directed revision (2026-12-03)
+
+Owner requested targeted optimization without redesign. 166 resource scopes ({"Deep-ML":83,"TensorTonic":19,"Zulearn":64}), 36 bank problems. 25 added; 5 deferred. GGA/ARC1–3 orientation first; exact native MAML, active learning, matching and belief-state practice; direct winner analyses; six bounded original integration problems; public competition practice. Prior definitions and progress preserved; browser local keys for deferred entries retained. See existing evidence JSON for sources, limitations and exact changes. No guarantee of rank or empirical curriculum optimum. Full 2026 ARC results not yet announced; ARC4 unknown.

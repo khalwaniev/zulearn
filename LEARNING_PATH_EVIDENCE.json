@@ -2,9 +2,9 @@
   "schema_version": 1,
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "selection_counts": {
-    "Deep-ML": 84,
+    "Deep-ML": 83,
     "TensorTonic": 19,
-    "Zulearn": 43
+    "Zulearn": 64
   },
   "selected_concepts": [
     "D104",
@@ -234,5 +234,353 @@
     "No arbitrary target resource count. Project implementations are separated from Deep-Path math/puzzles/coding to avoid repeating entire projects; common underlying tasks still count once on provider.",
     "Bank uses only prior confirmed complementary elementary source activities; advanced worksheet and official ARC practice are path references, not falsely certified exclusive bank gaps.",
     "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed."
-  ]
+  ],
+  "competition_revision": {
+    "date": "2026-12-03",
+    "baseline": "7c9ab93abfa19aae10eb9e73f9f0c5e838ff7b07",
+    "source_review": [
+      "https://generalistgaming.org/competition/",
+      "https://generalistgaming.org/benchmark/",
+      "https://generalistgaming.org/faq/",
+      "https://arcprize.org/guide/1",
+      "https://arcprize.org/arc-agi/3",
+      "https://arcprize.org/competitions/2024",
+      "https://arcprize.org/competitions/2025",
+      "https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings",
+      "https://docs.arcprize.org/",
+      "https://github.com/top-quarks/ARC-solution",
+      "https://github.com/1ytic/NVARC",
+      "https://www.deep-ml.com/collections/Probabilistic%20Machine%20Learning%3A%20An%20Introduction",
+      "https://www.deep-ml.com/problems/1876",
+      "https://www.deep-ml.com/problems/1877",
+      "https://www.deep-ml.com/problems/1878",
+      "https://www.deep-ml.com/math-problems/124",
+      "https://www.tensortonic.com/projects/ppo-agent-from-scratch",
+      "https://www.tensortonic.com/guides/build-an-ai-agent-from-scratch"
+    ],
+    "findings": [
+      "GGA: offline single GPU, 32 real-time games with four public practice, goal/key description and screen, normalized mean score, memory across games. Deadline 2027-03-01 per official site. No winner yet.",
+      "ARC1/2: exact output induction, efficient candidate search, task adaptation. Official 2024 ARChitects 53.5% private, 2025 NVARC ~24% private, not comparable across versions.",
+      "ARC3: turn-based unknown goal, action efficiency, exploration, learned dynamics, carry experience. 2025 preview winner StochasticGoose predicts frame changes; Blind Squirrel uses graph/pruning/value. Full 2026 results officially scheduled Dec 4; ARC4 unknown.",
+      "Prior repository inventories: 1,853 observations and 112 concepts, 561 branch observations; targeted public collection §§6.3,19.4–19.6 reveals native active learning/MAML/matching instead of new generic exercises. Provider interiors remain partly inaccessible.",
+      "Preserve existing fundamentals and native RL/world model/vision depth; defer five lower marginal breadth/overlapping items, preserve old definitions here and prior Git history. Native source contracts only where inspected; no exhaustive membership equivalence. New task work is deliberately distinct competition integration, not generic clone."
+    ],
+    "deferred": [
+      {
+        "id": "LP-UNIT-DML-PROJECTS-621B6B22818F",
+        "title": "Attention Is All You Need: Build the Transformer From Scratch — attention, encoder/decoder blocks and decoding; omit repeated tokenization drills",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/projects",
+        "source_id": "UNIT-DML-PROJECTS-621B6B22818F",
+        "kind": "Projects",
+        "scope": "attention, encoder/decoder blocks and decoding; omit repeated tokenization drills",
+        "locator": "Projects → Attention Is All You Need: Build the Transformer From Scratch",
+        "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
+        "reason": "Full encoder-decoder build overlaps D037/D038 and the selected decoder concept; defer complete second transformer implementation."
+      },
+      {
+        "id": "LP-UNIT-DML-PROJECTS-5FE7E2270FA5",
+        "title": "NextLat from Scratch: Next-Latent Prediction in PyTorch",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/projects",
+        "source_id": "UNIT-DML-PROJECTS-5FE7E2270FA5",
+        "kind": "Projects",
+        "scope": "Complete the named resource on provider.",
+        "locator": "Projects → NextLat from Scratch: Next-Latent Prediction in PyTorch",
+        "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
+        "reason": "Second full latent prediction project is lower marginal value than actual action-conditioned world-model planning and adaptation."
+      },
+      {
+        "id": "LP-D080",
+        "title": "Part 06 · Message passing and its limits — math and coding problems",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D080",
+        "kind": "concept",
+        "scope": "math and coding problems",
+        "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 80. Message passing and its limits",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "Message-passing GNN breadth is lower priority than explicit state graph search and object-based induction."
+      },
+      {
+        "id": "LP-D084",
+        "title": "Part 07 · Speculative decoding — math and coding problems",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D084",
+        "kind": "concept",
+        "scope": "math and coding problems",
+        "locator": "Deep-Path Everything → Part 7 Inference Engineering → 84. Speculative decoding",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "Speculative decoding specialized work is deferred until profiling demonstrates decoding bottleneck; retain KV cache, quantization and roofline."
+      },
+      {
+        "id": "LP-D020",
+        "title": "Part 01 · PCA and Dimensionality Reduction — math, intuition and coding problems",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D020",
+        "kind": "concept",
+        "scope": "math, intuition and coding problems",
+        "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 20. PCA and Dimensionality Reduction",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "PCA survey is lower priority than exact grid/object abstraction; retain linear algebra/eigendecomposition and representation learning."
+      }
+    ],
+    "added": [
+      {
+        "id": "LP-ARC3-ORIENT",
+        "title": "ARC-AGI-3 orientation — exploration, goal acquisition, action efficiency",
+        "platform": "Zulearn",
+        "url": "https://arcprize.org/arc-agi/3",
+        "scope": "Read benchmark overview and scoring; distinguish implicit goals and turn-based actions from GGA's real-time control. ARC-AGI-4 format remains unknown.",
+        "locator": "ARC-AGI-3 benchmark overview"
+      },
+      {
+        "id": "LP-ARC2020",
+        "title": "Icecuber — 2020 first-place DSL solver",
+        "platform": "Zulearn",
+        "url": "https://github.com/top-quarks/ARC-solution",
+        "scope": "Read README and linked solution documentation: grid/object primitives, composed programs, pruning and candidate ranking; explain why enumeration fails outside grammar. No full reproduction.",
+        "locator": "README → solution documentation; program search and selection"
+      },
+      {
+        "id": "LP-DML-1876",
+        "title": "Active-learning acquisition scores — entropy, BALD and greedy batch selection",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/problems/1876",
+        "scope": "Implement all functions and pass native grader; distinguish epistemic uncertainty from noise.",
+        "locator": "Probabilistic Machine Learning §19.4 → problem 1876"
+      },
+      {
+        "id": "LP-DML-1877",
+        "title": "MAML for linear-regression tasks — exact meta-gradient",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/problems/1877",
+        "scope": "Implement inner adaptation and exact outer gradient; pass native grader.",
+        "locator": "Probabilistic Machine Learning §19.5 → problem 1877"
+      },
+      {
+        "id": "LP-DML-1878",
+        "title": "Matching Networks — episodic support/query attention",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/problems/1878",
+        "scope": "Implement episode sampling, matching prediction and query loss; pass native grader.",
+        "locator": "Probabilistic Machine Learning §19.6 → problem 1878"
+      },
+      {
+        "id": "LP-DML-BELIEF",
+        "title": "Sufficient Statistics and Belief States — worked math and practice",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/math-problems/124",
+        "scope": "Complete the named worked example and all practice problems; identify when observations alone are insufficient.",
+        "locator": "Probabilistic Machine Learning §6.3 → Sufficient Statistics and Belief States"
+      },
+      {
+        "id": "CP-01",
+        "title": "Typed grid-program search with held-out compositions",
+        "platform": "Zulearn",
+        "url": "#problem-CP-01",
+        "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+        "locator": "Competition practice → CP-01"
+      },
+      {
+        "id": "CP-02",
+        "title": "Deadline-aware perception–action loop",
+        "platform": "Zulearn",
+        "url": "#problem-CP-02",
+        "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+        "locator": "Competition practice → CP-02"
+      },
+      {
+        "id": "LP-ARC3-PREVIEW",
+        "title": "ARC-AGI-3 preview winners — StochasticGoose and Blind Squirrel",
+        "platform": "Zulearn",
+        "url": "https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings",
+        "scope": "Read Agent Preview competition: compare change-predicting action policy with observed-state graph and loop pruning; note preview limitations, not full 2026 results.",
+        "locator": "Agent Preview competition → winners and replay comparisons"
+      },
+      {
+        "id": "CP-03",
+        "title": "Unknown-goal exploration and belief-state planning",
+        "platform": "Zulearn",
+        "url": "#problem-CP-03",
+        "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+        "locator": "Competition practice → CP-03"
+      },
+      {
+        "id": "LP-ARC3-TOOLKIT",
+        "title": "ARC-AGI-3 toolkit — local public environment interaction",
+        "platform": "Zulearn",
+        "url": "https://docs.arcprize.org/",
+        "scope": "Follow Quickstart and local/offline mode; run sample agent on two available public environments; log observation, valid action, level progress and action count. No hidden environment access.",
+        "locator": "Quickstart → local/offline toolkit and sample agent"
+      },
+      {
+        "id": "LP-RL2",
+        "title": "RL² — learned fast adaptation across episodes",
+        "platform": "Zulearn",
+        "url": "https://arxiv.org/abs/1611.02779",
+        "scope": "Read abstract, method and finite bandit/MDP experiment discussion; explain recurrent state retention within task versus reset across tasks.",
+        "locator": "Paper: method and small-scale experiments"
+      },
+      {
+        "id": "LP-ARCMEMO",
+        "title": "ArcMemo — abstraction and lifelong reusable memory",
+        "platform": "Zulearn",
+        "url": "https://arxiv.org/abs/2509.04439",
+        "scope": "Read method and memory ablations; distinguish raw trajectory memory, reusable concept memory, retrieval and invalidation. No full reproduction.",
+        "locator": "Paper: method, evaluation and memory ablations"
+      },
+      {
+        "id": "CP-04",
+        "title": "Cross-episode memory transfer without task leakage",
+        "platform": "Zulearn",
+        "url": "#problem-CP-04",
+        "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+        "locator": "Competition practice → CP-04"
+      },
+      {
+        "id": "LP-ARC2024",
+        "title": "ARC Prize 2024 winners — ARChitects and test-time adaptation",
+        "platform": "Zulearn",
+        "url": "https://arcprize.org/competitions/2024",
+        "scope": "Read top-score winner and paper-award sections; follow ARChitects paper/code to identify augmentation, adaptation and output selection; no full notebook rerun.",
+        "locator": "2024 High Score Winners → ARChitects; paper awards"
+      },
+      {
+        "id": "LP-BARC",
+        "title": "Combining Induction and Transduction for Abstract Reasoning",
+        "platform": "Zulearn",
+        "url": "https://arxiv.org/abs/2411.02272",
+        "scope": "Read induction versus transduction method and synthetic data/evaluation; describe when exact program verification and direct prediction complement one another.",
+        "locator": "Paper: method and ARC experiments"
+      },
+      {
+        "id": "LP-TTT",
+        "title": "The Surprising Effectiveness of Test-Time Training for Abstract Reasoning",
+        "platform": "Zulearn",
+        "url": "https://arxiv.org/abs/2411.07279",
+        "scope": "Read ARC adaptation, leave-one-out examples, augmentation and prediction aggregation; identify task reset and no test-label boundary.",
+        "locator": "Paper: ARC method and ablations"
+      },
+      {
+        "id": "LP-NVARC",
+        "title": "NVARC — 2025 first-place ARC-AGI-2 solution",
+        "platform": "Zulearn",
+        "url": "https://github.com/1ytic/NVARC",
+        "scope": "Read README and implementation entry points for synthetic data, test-time adaptation, candidate aggregation and time allocation; compare with official 2025 score results. Do not copy competition-specific shortcuts.",
+        "locator": "Repository README and inference/training pipeline; official https://arcprize.org/competitions/2025"
+      },
+      {
+        "id": "CP-05",
+        "title": "Leakage-safe task adaptation and matched-budget evaluation",
+        "platform": "Zulearn",
+        "url": "#problem-CP-05",
+        "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+        "locator": "Competition practice → CP-05"
+      },
+      {
+        "id": "LP-TRM",
+        "title": "Less is More — Tiny Recursive Models",
+        "platform": "Zulearn",
+        "url": "https://arxiv.org/abs/2510.04871",
+        "scope": "Read recurrent refinement, supervision, halting and ARC ablations; compare with existing recurrent-depth project, not another full implementation.",
+        "locator": "Paper: method and ARC results"
+      },
+      {
+        "id": "LP-SOAR",
+        "title": "SOAR — evolutionary program synthesis with execution feedback",
+        "platform": "Zulearn",
+        "url": "https://proceedings.mlr.press/v267/pourcel25a.html",
+        "scope": "Read sample/refine loop, search traces, model updates and evaluation; contrast with fixed DSL and single-shot generation.",
+        "locator": "ICML 2025 paper method and ARC evaluation"
+      },
+      {
+        "id": "CP-06",
+        "title": "Offline single-device policy budget and fallback",
+        "platform": "Zulearn",
+        "url": "#problem-CP-06",
+        "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+        "locator": "Competition practice → CP-06"
+      },
+      {
+        "id": "LP-GGA-PRACTICE",
+        "title": "GGA public practice — four games, one offline agent",
+        "platform": "Zulearn",
+        "url": "https://generalistgaming.org/competition/",
+        "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims.",
+        "locator": "Competition → Kaggle Data/Code and Rules; four public games"
+      },
+      {
+        "id": "LP-ARC2-PRACTICE",
+        "title": "ARC-AGI-2 public training — held-out families and exact outputs",
+        "platform": "Zulearn",
+        "url": "https://github.com/arcprize/ARC-AGI-2",
+        "scope": "Choose ten public training tasks deterministically by sorted ID after reserving them before design; hide test outputs, run synthesis and direct/adapted alternatives with same budget, report exact pass@1/pass@2 and failure taxonomy. Public development only, not independent leaderboard.",
+        "locator": "data/training; README task format"
+      },
+      {
+        "id": "LP-ARC3-PRACTICE",
+        "title": "ARC-AGI-3 public environments — exploration and action efficiency",
+        "platform": "Zulearn",
+        "url": "https://docs.arcprize.org/",
+        "scope": "On two public environments not used in initial toolkit exercise, run same bounded agent with and without memory/goal inference; log levels, action counts, failure traces, no privileged state. Public development only.",
+        "locator": "Quickstart → toolkit → local/offline public environments"
+      }
+    ],
+    "bank_adjudications": {
+      "CP-01": {
+        "title": "Typed grid-program search with held-out compositions",
+        "near": "D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
+        "anchor": "cp-01",
+        "after": "LP-ARC-0520fde7"
+      },
+      "CP-02": {
+        "title": "Deadline-aware perception–action loop",
+        "near": "Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
+        "anchor": "cp-02",
+        "after": "LP-LAB-CNN"
+      },
+      "CP-03": {
+        "title": "Unknown-goal exploration and belief-state planning",
+        "near": "D070/D074 cover known reward/MDP and Dyna, BALD pool-based labels, changing maze known goal. The distinct task is inferring an unannounced goal from irreversible probe outcomes and planning with partial observations.",
+        "anchor": "cp-03",
+        "after": "LP-ARC3-PREVIEW"
+      },
+      "CP-04": {
+        "title": "Cross-episode memory transfer without task leakage",
+        "near": "Matching Networks 1878 handles labeled support/query, ReAct state carries a trajectory, D061 covers continual learning. Distinct requirement: verified reusable rule memory across tasks, conflicting rule invalidation and bounded retrieval under novel composition.",
+        "anchor": "cp-04",
+        "after": "LP-ARCMEMO"
+      },
+      "CP-05": {
+        "title": "Leakage-safe task adaptation and matched-budget evaluation",
+        "near": "MAML 1877 is exact linear meta-gradient, D054 PEFT mechanics; NVARC/TTT give ARC-specific adaptation. Distinct task: run task-local support-only updates, inverse augmentation, two unique ranked guesses and reset on held-out families with equal time/candidate budgets.",
+        "anchor": "cp-05",
+        "after": "LP-NVARC"
+      },
+      "CP-06": {
+        "title": "Offline single-device policy budget and fallback",
+        "near": "D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
+        "anchor": "cp-06",
+        "after": "LP-D085"
+      }
+    },
+    "counts": {
+      "Deep-ML": 83,
+      "TensorTonic": 19,
+      "Zulearn": 64
+    },
+    "old_count": 146,
+    "new_count": 166,
+    "old_bank_count": 30,
+    "new_bank_count": 36,
+    "limitations": [
+      "No empirical improvement in competition scores tested; curriculum not proven optimal.",
+      "Individual authenticated task bodies and project step memberships are unresolved. Native selected activities already accepted in Deep-Path count once. ReAct database failure disclosed.",
+      "Paper selections based on official reports, primary abstracts and public repos; full line-by-line manuscript review/reproduction not performed.",
+      "New bank gaps are based on inspected bounded provider demands, not a global absence proof. No protected test data accessed."
+    ]
+  }
 }

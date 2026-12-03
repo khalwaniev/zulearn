@@ -1,11 +1,41 @@
 {
   "schema_version": 1,
-  "authority": "Owner-approved integrated competition path. Study the numbered resources in vertical order; platform is a location, not a separate learning lane.",
+  "authority": "Competition-directed learning path revision, 2026-12-03; one vertical sequence, preserve canonical IDs and historical sources.",
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
-      "title": "01 · Arithmetic and algebra",
+      "title": "01 · Competition orientation, arithmetic and algebra",
       "children": [
+        {
+          "id": "LP-GGA-RULES",
+          "title": "GGA orientation — offline rules, screen/actions, scoring and practice games",
+          "platform": "Zulearn",
+          "url": "https://generalistgaming.org/competition/",
+          "kind": "selected resource",
+          "scope": "Read competition details and follow official Kaggle Rules; benchmark and FAQ explain continuous time, 32 games, four public practice games, memory across games, single GPU/offline. Orientation only; practice later.",
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Competition → Rules (Kaggle), Benchmark and FAQ"
+        },
+        {
+          "id": "LP-ARC-GUIDE",
+          "title": "ARC-AGI-1/2 orientation — exact grid output and two attempts",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/guide/1",
+          "kind": "selected resource",
+          "scope": "Read task format, evaluation, examples and approach overview; no need to implement yet.",
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Official ARC-AGI-1 & ARC-AGI-2 Guide"
+        },
+        {
+          "id": "LP-ARC3-ORIENT",
+          "title": "ARC-AGI-3 orientation — exploration, goal acquisition, action efficiency",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/arc-agi/3",
+          "scope": "Read benchmark overview and scoring; distinguish implicit goals and turn-based actions from GGA's real-time control. ARC-AGI-4 format remains unknown.",
+          "locator": "ARC-AGI-3 benchmark overview",
+          "evidence": "Official 2026 benchmark; full contest results announced Dec 4, not available Dec 3.",
+          "kind": "competition resource"
+        },
         {
           "id": "LP-FRA-01",
           "title": "Understand what a fraction means",
@@ -13,7 +43,8 @@
           "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/learning/NOW.md",
           "kind": "selected resource",
           "scope": "Learn fraction meaning; independently demonstrate LC-01.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Understand what a fraction means"
         },
         {
           "id": "OS-PA2-TI-4.29",
@@ -24,7 +55,8 @@
           "source_id": "OS-PA2-TI-4.29",
           "committed_id": "OS-PA2-TI-4.29",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Construct an equivalent fraction. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Construct an equivalent fraction. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.29 · Construct an equivalent fraction"
         },
         {
           "id": "OS-PA2-TI-4.11",
@@ -35,7 +67,8 @@
           "source_id": "OS-PA2-TI-4.11",
           "committed_id": "OS-PA2-TI-4.11",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Represent an improper fraction. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Represent an improper fraction. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.11 · Represent an improper fraction"
         },
         {
           "id": "OS-PA2-TI-4.31",
@@ -46,7 +79,8 @@
           "source_id": "OS-PA2-TI-4.31",
           "committed_id": "OS-PA2-TI-4.31",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Transfer fractions onto a number line. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Transfer fractions onto a number line. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.31 · Transfer fractions onto a number line"
         },
         {
           "id": "OS-PA2-TI-4.125",
@@ -57,7 +91,8 @@
           "source_id": "OS-PA2-TI-4.125",
           "committed_id": "OS-PA2-TI-4.125",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Find a least common denominator. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Find a least common denominator. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.125 · Find a least common denominator"
         },
         {
           "id": "OS-PA2-TI-4.133",
@@ -68,7 +103,8 @@
           "source_id": "OS-PA2-TI-4.133",
           "committed_id": "OS-PA2-TI-4.133",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Add fractions with different units. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Add fractions with different units. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.133 · Add fractions with different units"
         },
         {
           "id": "OS-PA2-TI-4.139",
@@ -79,7 +115,8 @@
           "source_id": "OS-PA2-TI-4.139",
           "committed_id": "OS-PA2-TI-4.139",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Subtract with a nontrivial common denominator. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Subtract with a nontrivial common denominator. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.139 · Subtract with a nontrivial common denominator"
         },
         {
           "id": "OS-PA2-TI-4.47",
@@ -90,7 +127,8 @@
           "source_id": "OS-PA2-TI-4.47",
           "committed_id": "OS-PA2-TI-4.47",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Model fraction multiplication. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Model fraction multiplication. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.47 · Model fraction multiplication"
         },
         {
           "id": "OS-PA2-TI-4.49",
@@ -101,7 +139,8 @@
           "source_id": "OS-PA2-TI-4.49",
           "committed_id": "OS-PA2-TI-4.49",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Multiply and simplify fractions. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Multiply and simplify fractions. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.49 · Multiply and simplify fractions"
         },
         {
           "id": "OS-PA2-TI-4.61",
@@ -112,7 +151,8 @@
           "source_id": "OS-PA2-TI-4.61",
           "committed_id": "OS-PA2-TI-4.61",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Model fraction division. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Model fraction division. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 4.61 · Model fraction division"
         },
         {
           "id": "OS-PA2-TI-5.5",
@@ -123,7 +163,8 @@
           "source_id": "OS-PA2-TI-5.5",
           "committed_id": "OS-PA2-TI-5.5",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Read thousandths. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Read thousandths. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.5 · Read thousandths"
         },
         {
           "id": "OS-PA2-TI-5.7",
@@ -134,7 +175,8 @@
           "source_id": "OS-PA2-TI-5.7",
           "committed_id": "OS-PA2-TI-5.7",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Connect decimals to exact fractions. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Connect decimals to exact fractions. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.7 · Connect decimals to exact fractions"
         },
         {
           "id": "OS-PA2-TI-5.17",
@@ -145,7 +187,8 @@
           "source_id": "OS-PA2-TI-5.17",
           "committed_id": "OS-PA2-TI-5.17",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Round using place value. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Round using place value. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.17 · Round using place value"
         },
         {
           "id": "OS-PA2-TI-5.21",
@@ -156,7 +199,8 @@
           "source_id": "OS-PA2-TI-5.21",
           "committed_id": "OS-PA2-TI-5.21",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Align decimal places for addition. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Align decimal places for addition. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.21 · Align decimal places for addition"
         },
         {
           "id": "OS-PA2-TI-5.33",
@@ -167,7 +211,8 @@
           "source_id": "OS-PA2-TI-5.33",
           "committed_id": "OS-PA2-TI-5.33",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Scale decimal products. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Scale decimal products. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.33 · Scale decimal products"
         },
         {
           "id": "OS-PA2-TI-5.45",
@@ -178,7 +223,8 @@
           "source_id": "OS-PA2-TI-5.45",
           "committed_id": "OS-PA2-TI-5.45",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Divide by a small decimal. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Divide by a small decimal. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.45 · Divide by a small decimal"
         },
         {
           "id": "OS-PA2-TI-5.115",
@@ -189,7 +235,8 @@
           "source_id": "OS-PA2-TI-5.115",
           "committed_id": "OS-PA2-TI-5.115",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Distinguish an ordered ratio. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Distinguish an ordered ratio. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 5.115 · Distinguish an ordered ratio"
         },
         {
           "id": "OS-PA2-TI-6.5",
@@ -200,7 +247,8 @@
           "source_id": "OS-PA2-TI-6.5",
           "committed_id": "OS-PA2-TI-6.5",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Convert percent to a fraction. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Convert percent to a fraction. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 6.5 · Convert percent to a fraction"
         },
         {
           "id": "OS-PA2-TI-3.1",
@@ -211,7 +259,8 @@
           "source_id": "OS-PA2-TI-3.1",
           "committed_id": "OS-PA2-TI-3.1",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Place signed quantities on a number line. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Place signed quantities on a number line. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.1 · Place signed quantities on a number line"
         },
         {
           "id": "OS-PA2-TI-3.31",
@@ -222,7 +271,8 @@
           "source_id": "OS-PA2-TI-3.31",
           "committed_id": "OS-PA2-TI-3.31",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Explain addition of a negative. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Explain addition of a negative. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.31 · Explain addition of a negative"
         },
         {
           "id": "OS-PA2-TI-3.65",
@@ -233,7 +283,8 @@
           "source_id": "OS-PA2-TI-3.65",
           "committed_id": "OS-PA2-TI-3.65",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Explain subtraction of a negative. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Explain subtraction of a negative. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.65 · Explain subtraction of a negative"
         },
         {
           "id": "OS-PA2-TI-3.93",
@@ -244,7 +295,8 @@
           "source_id": "OS-PA2-TI-3.93",
           "committed_id": "OS-PA2-TI-3.93",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Apply and explain signed multiplication. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Apply and explain signed multiplication. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.93 · Apply and explain signed multiplication"
         },
         {
           "id": "OS-PA2-TI-3.97",
@@ -255,7 +307,8 @@
           "source_id": "OS-PA2-TI-3.97",
           "committed_id": "OS-PA2-TI-3.97",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Apply signed division. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Apply signed division. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.97 · Apply signed division"
         },
         {
           "id": "OS-PA2-TI-2.13",
@@ -266,7 +319,8 @@
           "source_id": "OS-PA2-TI-2.13",
           "committed_id": "OS-PA2-TI-2.13",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Evaluate integer powers. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Evaluate integer powers. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.13 · Evaluate integer powers"
         },
         {
           "id": "OS-PA2-TI-2.15",
@@ -277,7 +331,8 @@
           "source_id": "OS-PA2-TI-2.15",
           "committed_id": "OS-PA2-TI-2.15",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Use parentheses and operation order. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Use parentheses and operation order. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.15 · Use parentheses and operation order"
         },
         {
           "id": "OS-PA2-TI-10.125",
@@ -288,7 +343,8 @@
           "source_id": "OS-PA2-TI-10.125",
           "committed_id": "OS-PA2-TI-10.125",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Interpret negative exponents. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Interpret negative exponents. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 10.125 · Interpret negative exponents"
         },
         {
           "id": "OS-PA2-TI-2.27",
@@ -299,7 +355,8 @@
           "source_id": "OS-PA2-TI-2.27",
           "committed_id": "OS-PA2-TI-2.27",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Substitute in an expression. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Substitute in an expression. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.27 · Substitute in an expression"
         },
         {
           "id": "OS-PA2-TI-2.41",
@@ -310,7 +367,8 @@
           "source_id": "OS-PA2-TI-2.41",
           "committed_id": "OS-PA2-TI-2.41",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Combine like terms. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Combine like terms. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.41 · Combine like terms"
         },
         {
           "id": "OS-PA2-TI-2.49",
@@ -321,7 +379,8 @@
           "source_id": "OS-PA2-TI-2.49",
           "committed_id": "OS-PA2-TI-2.49",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Translate grouping into algebra. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Translate grouping into algebra. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.49 · Translate grouping into algebra"
         },
         {
           "id": "OS-PA2-TI-2.55",
@@ -332,7 +391,8 @@
           "source_id": "OS-PA2-TI-2.55",
           "committed_id": "OS-PA2-TI-2.55",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Check a proposed solution. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Check a proposed solution. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.55 · Check a proposed solution"
         },
         {
           "id": "OS-PA2-TI-2.61",
@@ -343,7 +403,8 @@
           "source_id": "OS-PA2-TI-2.61",
           "committed_id": "OS-PA2-TI-2.61",
           "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Preserve equality while solving. No programming or prior mastery of this operation is assumed."
+          "evidence": "Elementary prerequisite bridge: Preserve equality while solving. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 2.61 · Preserve equality while solving"
         },
         {
           "id": "LP-MAT-LOG",
@@ -368,7 +429,8 @@
           "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/learning/LESSONS.md",
           "kind": "selected resource",
           "scope": "Six existing introductory lessons; test independently.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Python foundations · CODE-01–06"
         },
         {
           "title": "NumPy Sheet",
@@ -638,6 +700,16 @@
           "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
         },
         {
+          "id": "LP-ARC2020",
+          "title": "Icecuber — 2020 first-place DSL solver",
+          "platform": "Zulearn",
+          "url": "https://github.com/top-quarks/ARC-solution",
+          "scope": "Read README and linked solution documentation: grid/object primitives, composed programs, pruning and candidate ranking; explain why enumeration fails outside grammar. No full reproduction.",
+          "locator": "README → solution documentation; program search and selection",
+          "evidence": "Author repository; 2020 top score.",
+          "kind": "competition resource"
+        },
+        {
           "id": "LP-ALG-SYN",
           "title": "Typed DSL synthesis and constraint-guided search · ALG-SYN",
           "platform": "Zulearn",
@@ -649,15 +721,6 @@
           "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
         },
         {
-          "id": "LP-ARC-GUIDE",
-          "title": "ARC Prize · official guide",
-          "platform": "Zulearn",
-          "url": "https://arcprize.org/guide",
-          "kind": "selected resource",
-          "scope": "Review released tasks and rules; do not infer ARC-AGI-4 details.",
-          "evidence": "Public source locator; login access not tested."
-        },
-        {
           "title": "ARC-AGI public training tasks",
           "children": [
             {
@@ -667,7 +730,8 @@
               "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/007bbfb7.json",
               "kind": "selected resource",
               "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
-              "evidence": "Public source locator; login access not tested."
+              "evidence": "Public source locator; login access not tested.",
+              "locator": "ARC-AGI training task 007bbfb7"
             },
             {
               "id": "LP-ARC-00d62c1b",
@@ -676,7 +740,8 @@
               "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/00d62c1b.json",
               "kind": "selected resource",
               "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
-              "evidence": "Public source locator; login access not tested."
+              "evidence": "Public source locator; login access not tested.",
+              "locator": "ARC-AGI training task 00d62c1b"
             },
             {
               "id": "LP-ARC-025d127b",
@@ -685,7 +750,8 @@
               "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/025d127b.json",
               "kind": "selected resource",
               "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
-              "evidence": "Public source locator; login access not tested."
+              "evidence": "Public source locator; login access not tested.",
+              "locator": "ARC-AGI training task 025d127b"
             },
             {
               "id": "LP-ARC-0520fde7",
@@ -694,7 +760,18 @@
               "url": "https://github.com/fchollet/ARC-AGI/blob/master/data/training/0520fde7.json",
               "kind": "selected resource",
               "scope": "Hide test output; infer rule from examples, implement, then check. Public practice only.",
-              "evidence": "Public source locator; login access not tested."
+              "evidence": "Public source locator; login access not tested.",
+              "locator": "ARC-AGI training task 0520fde7"
+            },
+            {
+              "id": "CP-01",
+              "title": "Typed grid-program search with held-out compositions",
+              "platform": "Zulearn",
+              "url": "#problem-CP-01",
+              "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+              "locator": "Competition practice → CP-01",
+              "evidence": "Bounded complementary allocation; D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
+              "kind": "complementary problem"
             }
           ]
         }
@@ -721,7 +798,8 @@
           "url": "https://www.tensortonic.com/ml-design/leakage",
           "kind": "selected resource",
           "scope": "Entity/time splits, near duplicates and fitting boundaries.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Data splits and leakage"
         },
         {
           "id": "LP-D002",
@@ -812,6 +890,16 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-DML-BELIEF",
+          "title": "Sufficient Statistics and Belief States — worked math and practice",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/math-problems/124",
+          "scope": "Complete the named worked example and all practice problems; identify when observations alone are insufficient.",
+          "locator": "Probabilistic Machine Learning §6.3 → Sufficient Statistics and Belief States",
+          "evidence": "Exact collection link inspected.",
+          "kind": "native math"
+        },
+        {
           "id": "LP-D019",
           "title": "Part 01 · Clustering and Mixture Models — clustering and mixture models (math and problems)",
           "platform": "Deep-ML",
@@ -820,17 +908,6 @@
           "kind": "concept",
           "scope": "clustering and mixture models (math and problems)",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 19. Clustering and Mixture Models",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-D020",
-          "title": "Part 01 · PCA and Dimensionality Reduction — math, intuition and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D020",
-          "kind": "concept",
-          "scope": "math, intuition and coding problems",
-          "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 20. PCA and Dimensionality Reduction",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         }
       ]
@@ -988,7 +1065,18 @@
           "url": "https://www.deep-ml.com/labs/91c76ab2-7d3a-43a7-98ce-385aab6f1691",
           "kind": "selected resource",
           "scope": "Implement model/training contract; one run and held-out pattern changes.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Train a Tiny CNN Image Classifier"
+        },
+        {
+          "id": "CP-02",
+          "title": "Deadline-aware perception–action loop",
+          "platform": "Zulearn",
+          "url": "#problem-CP-02",
+          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "locator": "Competition practice → CP-02",
+          "evidence": "Bounded complementary allocation; Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
+          "kind": "complementary problem"
         },
         {
           "id": "LP-D035",
@@ -1022,6 +1110,26 @@
           "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 40. Learning with Fewer Labels",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+        },
+        {
+          "id": "LP-DML-1876",
+          "title": "Active-learning acquisition scores — entropy, BALD and greedy batch selection",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/problems/1876",
+          "scope": "Implement all functions and pass native grader; distinguish epistemic uncertainty from noise.",
+          "locator": "Probabilistic Machine Learning §19.4 → problem 1876",
+          "evidence": "Public exact native problem contract inspected; PML collection §19.4–19.6. Complete on provider once; if already accepted in Deep-Path do not repeat.",
+          "kind": "native problem"
+        },
+        {
+          "id": "LP-DML-1877",
+          "title": "MAML for linear-regression tasks — exact meta-gradient",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/problems/1877",
+          "scope": "Implement inner adaptation and exact outer gradient; pass native grader.",
+          "locator": "Probabilistic Machine Learning §19.5 → problem 1877",
+          "evidence": "Public exact native problem contract inspected; PML collection §19.4–19.6. Complete on provider once; if already accepted in Deep-Path do not repeat.",
+          "kind": "native problem"
         }
       ]
     },
@@ -1167,7 +1275,28 @@
           "url": "https://www.tensortonic.com/projects/rl-environment-from-scratch",
           "kind": "selected resource",
           "scope": "Reward/termination, progress reward, summarize seeds.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Build an RL Environment — steps 2, 4, 5"
+        },
+        {
+          "id": "LP-ARC3-PREVIEW",
+          "title": "ARC-AGI-3 preview winners — StochasticGoose and Blind Squirrel",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/blog/arc-agi-3-preview-30-day-learnings",
+          "scope": "Read Agent Preview competition: compare change-predicting action policy with observed-state graph and loop pruning; note preview limitations, not full 2026 results.",
+          "locator": "Agent Preview competition → winners and replay comparisons",
+          "evidence": "Official Aug 19 2025 analysis; preview winners, not ARC-AGI-3 2026.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "CP-03",
+          "title": "Unknown-goal exploration and belief-state planning",
+          "platform": "Zulearn",
+          "url": "#problem-CP-03",
+          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "locator": "Competition practice → CP-03",
+          "evidence": "Bounded complementary allocation; D070/D074 cover known reward/MDP and Dyna, BALD pool-based labels, changing maze known goal. The distinct task is inferring an unannounced goal from irreversible probe outcomes and planning with partial observations.",
+          "kind": "complementary problem"
         },
         {
           "id": "LP-D076",
@@ -1193,13 +1322,13 @@
         },
         {
           "id": "LP-UNIT-TT-PROJECTS-76D9187577A6",
-          "title": "Train an Agent with PPO — advantage/GAE, clipping, integrated PPO training",
+          "title": "Train an Agent with PPO — steps 1–5 and CartPole training",
           "platform": "TensorTonic",
           "url": "https://www.tensortonic.com/projects/ppo-agent-from-scratch",
           "source_id": "UNIT-TT-PROJECTS-76D9187577A6",
           "kind": "Projects",
-          "scope": "advantage/GAE, clipping, integrated PPO training",
-          "locator": "Projects → Train an Agent with PPO",
+          "scope": "Complete steps 1–5 and training experiment; compare REINFORCE and PPO and clipping ablation.",
+          "locator": "Project → steps 1–5 (returns, GAE, clipped objective, KL/clip fraction, full loss) → Train PPO on CartPole",
           "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
         },
         {
@@ -1231,7 +1360,8 @@
           "url": "https://www.tensortonic.com/problems/alphago-l05-neural-guided-mcts?studyPlan=alphago-from-scratch",
           "kind": "selected resource",
           "scope": "Deterministic player-perspective backup and visit counts.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Build AlphaGo from Scratch · Run Deterministic Neural-Guided MCTS"
         },
         {
           "id": "LP-TT-SYMMETRY",
@@ -1240,7 +1370,18 @@
           "url": "https://www.tensortonic.com/problems/alphago-l05-dihedral-symmetry?studyPlan=alphago-from-scratch",
           "kind": "selected resource",
           "scope": "Joint state and action transform with pass fixed.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Build AlphaGo from Scratch · Apply a Dihedral Go Symmetry"
+        },
+        {
+          "id": "LP-ARC3-TOOLKIT",
+          "title": "ARC-AGI-3 toolkit — local public environment interaction",
+          "platform": "Zulearn",
+          "url": "https://docs.arcprize.org/",
+          "scope": "Follow Quickstart and local/offline mode; run sample agent on two available public environments; log observation, valid action, level progress and action count. No hidden environment access.",
+          "locator": "Quickstart → local/offline toolkit and sample agent",
+          "evidence": "Official docs; exact public environment availability may vary.",
+          "kind": "competition resource"
         }
       ]
     },
@@ -1270,6 +1411,16 @@
           "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
         },
         {
+          "id": "LP-RL2",
+          "title": "RL² — learned fast adaptation across episodes",
+          "platform": "Zulearn",
+          "url": "https://arxiv.org/abs/1611.02779",
+          "scope": "Read abstract, method and finite bandit/MDP experiment discussion; explain recurrent state retention within task versus reset across tasks.",
+          "locator": "Paper: method and small-scale experiments",
+          "evidence": "Primary paper abstract; no full paper reproduction assigned.",
+          "kind": "competition resource"
+        },
+        {
           "id": "LP-D037",
           "title": "Part 02 · Attention — math, intuition and coding problems",
           "platform": "Deep-ML",
@@ -1279,6 +1430,16 @@
           "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 37. Attention",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+        },
+        {
+          "id": "LP-DML-1878",
+          "title": "Matching Networks — episodic support/query attention",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/problems/1878",
+          "scope": "Implement episode sampling, matching prediction and query loss; pass native grader.",
+          "locator": "Probabilistic Machine Learning §19.6 → problem 1878",
+          "evidence": "Public exact native problem contract inspected; PML collection §19.4–19.6. Complete on provider once; if already accepted in Deep-Path do not repeat.",
+          "kind": "native problem"
         },
         {
           "id": "LP-D038",
@@ -1323,17 +1484,6 @@
           "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 45. First language models: bigram, MLP and perplexity",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-UNIT-DML-PROJECTS-621B6B22818F",
-          "title": "Attention Is All You Need: Build the Transformer From Scratch — attention, encoder/decoder blocks and decoding; omit repeated tokenization drills",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/projects",
-          "source_id": "UNIT-DML-PROJECTS-621B6B22818F",
-          "kind": "Projects",
-          "scope": "attention, encoder/decoder blocks and decoding; omit repeated tokenization drills",
-          "locator": "Projects → Attention Is All You Need: Build the Transformer From Scratch",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
         },
         {
           "id": "LP-D046",
@@ -1408,7 +1558,8 @@
           "url": "https://www.tensortonic.com/projects/react-agent-from-scratch",
           "kind": "selected resource",
           "scope": "Advance agent state, control loop, authorize action, evaluate trajectory.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested. Public project currently reports database curriculum unavailable; retained scope is not independently verified. Guide describes state/control/authorization/evaluation.",
+          "locator": "Project steps 3–6: carry observations in state, control loop, authorization, trajectory evaluation (see official guide https://www.tensortonic.com/guides/build-an-ai-agent-from-scratch if project unavailable)."
         }
       ]
     },
@@ -1438,17 +1589,6 @@
           "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
         },
         {
-          "id": "LP-UNIT-DML-PROJECTS-5FE7E2270FA5",
-          "title": "NextLat from Scratch: Next-Latent Prediction in PyTorch",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/projects",
-          "source_id": "UNIT-DML-PROJECTS-5FE7E2270FA5",
-          "kind": "Projects",
-          "scope": "Complete the named resource on provider.",
-          "locator": "Projects → NextLat from Scratch: Next-Latent Prediction in PyTorch",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
-        },
-        {
           "id": "LP-UNIT-TT-PROJECTS-F299B0D4CF4A",
           "title": "Plan with a Learned World Model — steps 2, 4, 5: rollout errors, CEM and ensemble planning",
           "platform": "TensorTonic",
@@ -1471,6 +1611,56 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-ARC2024",
+          "title": "ARC Prize 2024 winners — ARChitects and test-time adaptation",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/competitions/2024",
+          "scope": "Read top-score winner and paper-award sections; follow ARChitects paper/code to identify augmentation, adaptation and output selection; no full notebook rerun.",
+          "locator": "2024 High Score Winners → ARChitects; paper awards",
+          "evidence": "Official 53.5% private ARC-AGI-1 score; distinct from public eval.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-BARC",
+          "title": "Combining Induction and Transduction for Abstract Reasoning",
+          "platform": "Zulearn",
+          "url": "https://arxiv.org/abs/2411.02272",
+          "scope": "Read induction versus transduction method and synthetic data/evaluation; describe when exact program verification and direct prediction complement one another.",
+          "locator": "Paper: method and ARC experiments",
+          "evidence": "2024 paper award winner; primary abstract.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-TTT",
+          "title": "The Surprising Effectiveness of Test-Time Training for Abstract Reasoning",
+          "platform": "Zulearn",
+          "url": "https://arxiv.org/abs/2411.07279",
+          "scope": "Read ARC adaptation, leave-one-out examples, augmentation and prediction aggregation; identify task reset and no test-label boundary.",
+          "locator": "Paper: ARC method and ablations",
+          "evidence": "2024 second paper award; primary abstract and published paper landing page.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-NVARC",
+          "title": "NVARC — 2025 first-place ARC-AGI-2 solution",
+          "platform": "Zulearn",
+          "url": "https://github.com/1ytic/NVARC",
+          "scope": "Read README and implementation entry points for synthetic data, test-time adaptation, candidate aggregation and time allocation; compare with official 2025 score results. Do not copy competition-specific shortcuts.",
+          "locator": "Repository README and inference/training pipeline; official https://arcprize.org/competitions/2025",
+          "evidence": "Official 24% private top score; primary author repo.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "CP-05",
+          "title": "Leakage-safe task adaptation and matched-budget evaluation",
+          "platform": "Zulearn",
+          "url": "#problem-CP-05",
+          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "locator": "Competition practice → CP-05",
+          "evidence": "Bounded complementary allocation; MAML 1877 is exact linear meta-gradient, D054 PEFT mechanics; NVARC/TTT give ARC-specific adaptation. Distinct task: run task-local support-only updates, inverse augmentation, two unique ranked guesses and reset on held-out families with equal time/candidate budgets.",
+          "kind": "complementary problem"
+        },
+        {
           "id": "LP-D061",
           "title": "Part 03 · Continual learning — math, intuition and coding problems",
           "platform": "Deep-ML",
@@ -1482,13 +1672,34 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-ARCMEMO",
+          "title": "ArcMemo — abstraction and lifelong reusable memory",
+          "platform": "Zulearn",
+          "url": "https://arxiv.org/abs/2509.04439",
+          "scope": "Read method and memory ablations; distinguish raw trajectory memory, reusable concept memory, retrieval and invalidation. No full reproduction.",
+          "locator": "Paper: method, evaluation and memory ablations",
+          "evidence": "2025 paper award runner-up; primary abstract and official competition listing.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "CP-04",
+          "title": "Cross-episode memory transfer without task leakage",
+          "platform": "Zulearn",
+          "url": "#problem-CP-04",
+          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "locator": "Competition practice → CP-04",
+          "evidence": "Bounded complementary allocation; Matching Networks 1878 handles labeled support/query, ReAct state carries a trajectory, D061 covers continual learning. Distinct requirement: verified reusable rule memory across tasks, conflicting rule invalidation and bounded retrieval under novel composition.",
+          "kind": "complementary problem"
+        },
+        {
           "id": "LP-LAB-MAZE",
           "title": "Most Goals in a Changing Maze",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/labs/dc348c53-6b06-4fbb-a8ca-57bc562b68d6",
           "kind": "selected resource",
           "scope": "One bounded attempt after planning; changing environment, finite interactions.",
-          "evidence": "Public source locator; login access not tested."
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Most Goals in a Changing Maze"
         }
       ]
     },
@@ -1504,17 +1715,6 @@
           "kind": "concept",
           "scope": "math and coding problems",
           "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 79. Graphs as matrices",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-D080",
-          "title": "Part 06 · Message passing and its limits — math and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D080",
-          "kind": "concept",
-          "scope": "math and coding problems",
-          "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 80. Message passing and its limits",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
@@ -1540,6 +1740,16 @@
           "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
         },
         {
+          "id": "LP-TRM",
+          "title": "Less is More — Tiny Recursive Models",
+          "platform": "Zulearn",
+          "url": "https://arxiv.org/abs/2510.04871",
+          "scope": "Read recurrent refinement, supervision, halting and ARC ablations; compare with existing recurrent-depth project, not another full implementation.",
+          "locator": "Paper: method and ARC results",
+          "evidence": "2025 paper award first place; primary abstract.",
+          "kind": "competition resource"
+        },
+        {
           "id": "LP-D063",
           "title": "Part 03 · Lattice deduction transformers — math and coding problems",
           "platform": "Deep-ML",
@@ -1560,6 +1770,16 @@
           "scope": "Complete the named resource on provider.",
           "locator": "Projects → Lattice Deduction Transformer from Scratch",
           "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+        },
+        {
+          "id": "LP-SOAR",
+          "title": "SOAR — evolutionary program synthesis with execution feedback",
+          "platform": "Zulearn",
+          "url": "https://proceedings.mlr.press/v267/pourcel25a.html",
+          "scope": "Read sample/refine loop, search traces, model updates and evaluation; contrast with fixed DSL and single-shot generation.",
+          "locator": "ICML 2025 paper method and ARC evaluation",
+          "evidence": "2025 paper award second place; primary publication.",
+          "kind": "competition resource"
         },
         {
           "id": "LP-D057",
@@ -1617,17 +1837,6 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
-          "id": "LP-D084",
-          "title": "Part 07 · Speculative decoding — math and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D084",
-          "kind": "concept",
-          "scope": "math and coding problems",
-          "locator": "Deep-Path Everything → Part 7 Inference Engineering → 84. Speculative decoding",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
           "id": "LP-D085",
           "title": "Part 07 · Quantization — quantization error and memory/latency trade-offs (math and problems)",
           "platform": "Deep-ML",
@@ -1637,6 +1846,16 @@
           "scope": "quantization error and memory/latency trade-offs (math and problems)",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 85. Quantization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+        },
+        {
+          "id": "CP-06",
+          "title": "Offline single-device policy budget and fallback",
+          "platform": "Zulearn",
+          "url": "#problem-CP-06",
+          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "locator": "Competition practice → CP-06",
+          "evidence": "Bounded complementary allocation; D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
+          "kind": "complementary problem"
         }
       ]
     },
@@ -1644,13 +1863,34 @@
       "title": "10 · Competition-specific transfer",
       "children": [
         {
-          "id": "LP-GGA-RULES",
-          "title": "Generalist Gaming Agent · official competition and practice interface",
+          "id": "LP-GGA-PRACTICE",
+          "title": "GGA public practice — four games, one offline agent",
           "platform": "Zulearn",
           "url": "https://generalistgaming.org/competition/",
-          "kind": "selected resource",
-          "scope": "Read official rules and execute permitted public practice; check action validity, runtime and state reset.",
-          "evidence": "Public source locator; login access not tested."
+          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims.",
+          "locator": "Competition → Kaggle Data/Code and Rules; four public games",
+          "evidence": "Official competition: one notebook, single GPU, 28 hidden games.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-ARC2-PRACTICE",
+          "title": "ARC-AGI-2 public training — held-out families and exact outputs",
+          "platform": "Zulearn",
+          "url": "https://github.com/arcprize/ARC-AGI-2",
+          "scope": "Choose ten public training tasks deterministically by sorted ID after reserving them before design; hide test outputs, run synthesis and direct/adapted alternatives with same budget, report exact pass@1/pass@2 and failure taxonomy. Public development only, not independent leaderboard.",
+          "locator": "data/training; README task format",
+          "evidence": "Official released benchmark archive.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-ARC3-PRACTICE",
+          "title": "ARC-AGI-3 public environments — exploration and action efficiency",
+          "platform": "Zulearn",
+          "url": "https://docs.arcprize.org/",
+          "scope": "On two public environments not used in initial toolkit exercise, run same bounded agent with and without memory/goal inference; log levels, action counts, failure traces, no privileged state. Public development only.",
+          "locator": "Quickstart → toolkit → local/offline public environments",
+          "evidence": "Official toolkit and benchmark; no ARC-AGI-4 assumptions.",
+          "kind": "competition resource"
         }
       ]
     }
@@ -1955,12 +2195,73 @@
       "purpose": "Preserve equality while solving",
       "evidence": "Bounded prerequisite allocation, not global exclusivity. Deep-ML Math inner bodies and some paid provider content remain unresolved; replace this assignment if an adequate native beginner task is inspected.",
       "source_id": "SRC-6216de4b1ce5"
+    },
+    {
+      "id": "CP-01",
+      "title": "Typed grid-program search with held-out compositions",
+      "platform": "Zulearn",
+      "source_url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_PRACTICE.md#cp-01",
+      "locator": "COMPETITION_PRACTICE.md → CP-01",
+      "purpose": "Typed grid-program search with held-out compositions",
+      "evidence": "D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
+      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+    },
+    {
+      "id": "CP-02",
+      "title": "Deadline-aware perception–action loop",
+      "platform": "Zulearn",
+      "source_url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_PRACTICE.md#cp-02",
+      "locator": "COMPETITION_PRACTICE.md → CP-02",
+      "purpose": "Deadline-aware perception–action loop",
+      "evidence": "Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
+      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+    },
+    {
+      "id": "CP-03",
+      "title": "Unknown-goal exploration and belief-state planning",
+      "platform": "Zulearn",
+      "source_url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_PRACTICE.md#cp-03",
+      "locator": "COMPETITION_PRACTICE.md → CP-03",
+      "purpose": "Unknown-goal exploration and belief-state planning",
+      "evidence": "D070/D074 cover known reward/MDP and Dyna, BALD pool-based labels, changing maze known goal. The distinct task is inferring an unannounced goal from irreversible probe outcomes and planning with partial observations.",
+      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+    },
+    {
+      "id": "CP-05",
+      "title": "Leakage-safe task adaptation and matched-budget evaluation",
+      "platform": "Zulearn",
+      "source_url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_PRACTICE.md#cp-05",
+      "locator": "COMPETITION_PRACTICE.md → CP-05",
+      "purpose": "Leakage-safe task adaptation and matched-budget evaluation",
+      "evidence": "MAML 1877 is exact linear meta-gradient, D054 PEFT mechanics; NVARC/TTT give ARC-specific adaptation. Distinct task: run task-local support-only updates, inverse augmentation, two unique ranked guesses and reset on held-out families with equal time/candidate budgets.",
+      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+    },
+    {
+      "id": "CP-04",
+      "title": "Cross-episode memory transfer without task leakage",
+      "platform": "Zulearn",
+      "source_url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_PRACTICE.md#cp-04",
+      "locator": "COMPETITION_PRACTICE.md → CP-04",
+      "purpose": "Cross-episode memory transfer without task leakage",
+      "evidence": "Matching Networks 1878 handles labeled support/query, ReAct state carries a trajectory, D061 covers continual learning. Distinct requirement: verified reusable rule memory across tasks, conflicting rule invalidation and bounded retrieval under novel composition.",
+      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+    },
+    {
+      "id": "CP-06",
+      "title": "Offline single-device policy budget and fallback",
+      "platform": "Zulearn",
+      "source_url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_PRACTICE.md#cp-06",
+      "locator": "COMPETITION_PRACTICE.md → CP-06",
+      "purpose": "Offline single-device policy budget and fallback",
+      "evidence": "D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
+      "source_id": "COMPETITION-PRACTICE-2026-12-03"
     }
   ],
   "limits": [
     "Full Deep-Path item membership and paid task bodies unavailable: concept scopes use exact navigation; actual duplicate provider activities count once.",
     "No arbitrary target resource count. Project implementations are separated from Deep-Path math/puzzles/coding to avoid repeating entire projects; common underlying tasks still count once on provider.",
     "Bank uses only prior confirmed complementary elementary source activities; advanced worksheet and official ARC practice are path references, not falsely certified exclusive bank gaps.",
-    "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed."
+    "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed.",
+    "New complementary problems are bounded competition-specific integrations after inspected provider contracts; no claim of exhaustive provider absence. Full ARC-AGI-3 2026 results announced Dec 4; ARC-AGI-4 rules unknown."
   ]
 }
