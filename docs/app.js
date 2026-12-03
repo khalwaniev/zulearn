@@ -61,14 +61,29 @@ function category(c) {
     (rows.length ? rows.map(branchRow).join('') : '<p class="empty">No matching resources in this category.</p>') +
     (optional.length > limit ? '<button type="button" class="link-button show-more" data-more="' + c.id + '">Show all ' + optional.length + ' optional resources</button>' : '') + '</div></details>';
 }
+function priorityHTML() {
+  const v=data.priority;
+  if (!v) return '<p class="notice">Priority map unavailable; use the preserved catalogue below.</p>';
+  const phaseRows=v.priorities.map(p=>{
+    const cs=v.competencies.filter(c=>c.primary_priority===p.id), ds=v.concepts.filter(c=>c.primary_priority===p.id);
+    const groups=v.groups.filter(g=>g.priority===p.id).map(g=>{
+      const rows=cs.filter(c=>c.group===g.label);
+      return '<details class="branch-details"><summary>'+esc(g.label)+' · '+rows.length+'</summary><p class="fine">'+esc(g.criterion)+'</p><ul class="content-list">'+rows.map(c=>'<li><strong>'+esc(c.id+' · '+c.title)+'</strong><br><small>'+esc('Entry P'+c.earliest_entry+' · depth '+c.required_depth+' · '+c.primary_resource)+'</small><br><small>'+esc('Local prerequisites: '+(c.entry_prerequisites.join(', ')||'none')+' · Evidence: '+c.independent_mastery_evidence)+'</small></li>').join('')+'</ul></details>';
+    }).join('');
+    const concepts='<details class="branch-details"><summary>Deep-Path concepts · '+ds.length+'</summary><ul class="content-list">'+ds.map(c=>'<li>'+link(c.primary_resource,c.id+' · '+c.title)+' · '+link('#'+c.canonical_branch_id,'Existing tracked part')+'<br><small>'+esc('Entry P'+c.earliest_entry+' · '+c.competency_ids.join(', '))+'</small></li>').join('')+'</ul></details>';
+    const reading=v.literature.filter(x=>x.primary_priority===p.id);
+    return '<details class="category" id="priority-'+p.id+'"'+(p.id===1?' open':'')+'><summary><span class="category-title">Priority '+p.id+' · '+esc(p.title)+'</span><span class="category-count">'+cs.length+' competencies · '+ds.length+' concepts</span></summary><div class="category-body"><p>'+esc(p.description)+'</p>'+groups+concepts+(reading.length?'<details class="branch-details"><summary>Literature for this priority</summary><ul class="content-list">'+reading.map(x=>'<li>'+link('#'+x.id,x.title)+' · '+esc(x.task)+'</li>').join('')+'</ul></details>':'')+'</div></details>';
+  }).join('');
+  return '<section class="platform" aria-label="Research priorities"><div class="platform-heading"><div><h2>Research priorities</h2><p>Scheduling, not new completion obligations. Competitions and research run alongside learning.</p></div></div><p>'+link(REPO+'/blob/main/V2_RESEARCH_PRIORITY.md','Operational policy and literature sequence')+' · '+link('#UNIT-OPEN-F','Start with the existing first learning task')+' · '+link('#UNIT-OPEN-C','Parallel Python')+'</p><div class="category-stack">'+phaseRows+'</div></section>';
+}
 function resourcesHTML() {
   const stats = M.checklistStats(data, progress);
-  return '<section id="resources" aria-labelledby="resourcesTitle"><div class="page-intro"><div><p class="eyebrow">A considered learning library</p><h1 id="resourcesTitle">Learning Resources</h1><p class="description">Choose a resource. Learn on the platform.<br>Keep track of the meaningful things you finish.</p></div><div class="intro-note"><strong>' + stats.done + '<span class="fine"> / ' + stats.total + '</span></strong>selected branches complete<br>Completion is self-reported.</div></div>' +
-    '<div class="toolbar">' + fieldSearch('resourceSearch', search, 'Find a resource…') + '<div class="toolbar-right"><label class="visually-hidden" for="resourceFilter">Show resources</label><select id="resourceFilter"><option value="all">All resources</option><option value="selected"' + (selectedOnly ? ' selected' : '') + '>Selected learning</option></select><button type="button" class="review-button" data-review data-pending="' + !!Object.keys(edits).length + '">Review changes' + (Object.keys(edits).length ? ' (' + Object.keys(edits).length + ')' : '') + '</button></div></div>' +
+  return '<section id="resources" aria-labelledby="resourcesTitle"><div class="page-intro"><div><p class="eyebrow">Research-prioritized learning</p><h1 id="resourcesTitle">Learning Resources</h1><p class="description">Learn for active research first.<br>Use canonical resources to track meaningful work.</p></div><div class="intro-note"><strong>' + stats.done + '<span class="fine"> / ' + stats.total + '</span></strong>selected branches complete<br>Completion is self-reported.</div></div>' +
+    priorityHTML() + '<details class="category" id="platformCatalogue"' + (search || selectedOnly ? ' open' : '') + '><summary>Complete platform catalogue & canonical checklist</summary><div class="category-body"><div class="toolbar">' + fieldSearch('resourceSearch', search, 'Find a resource…') + '<div class="toolbar-right"><label class="visually-hidden" for="resourceFilter">Show resources</label><select id="resourceFilter"><option value="all">All resources</option><option value="selected"' + (selectedOnly ? ' selected' : '') + '>Selected learning</option></select><button type="button" class="review-button" data-review data-pending="' + !!Object.keys(edits).length + '">Review changes' + (Object.keys(edits).length ? ' (' + Object.keys(edits).length + ')' : '') + '</button></div></div>' +
     '<div id="legacyNotice" class="notice" hidden></div><div class="platforms">' + data.resources.platforms.map(p => {
       const ids = p.categories.flatMap(c => c.branches.map(b => b.id)), s = M.checklistStats(data, progress, ids);
       return '<section class="platform" data-platform="' + esc(p.name) + '" aria-label="' + esc(p.name) + '"><div class="platform-heading"><div class="platform-logo" aria-hidden="true">' + (p.name === 'Deep-ML' ? 'D' : p.name === 'TensorTonic' ? 'T' : 'z') + '</div><div><h2>' + esc(p.name) + '</h2><p>' + esc(p.note) + '</p></div><span class="platform-progress">' + (s.total ? s.done + ' / ' + s.total + ' selected branches' : 'Optional discovery') + '</span></div><div class="category-stack">' + p.categories.map(category).join('') + '</div></section>';
-    }).join('') + '</div><p class="resource-footnote">One checkbox per selected branch. Concepts and problems stay on the provider. ' + link(REPO + '/blob/main/docs/README.md', 'Inventory & tracking notes') + '</p>' + savePanel() + '</section>';
+    }).join('') + '</div></div></details><p class="resource-footnote">One checkbox per selected branch. Concepts and problems stay on the provider. ' + link(REPO + '/blob/main/docs/README.md', 'Inventory & tracking notes') + '</p>' + savePanel() + '</section>';
 }
 function savePanel() {
   const keys = Object.keys(edits);
@@ -259,8 +274,8 @@ function themeSetup() {
 async function start() {
   themeSetup();
   try {
-    const [s, extras, resources, audit, committed] = await Promise.all(['syllabus.json','activities.json','resources.json','complementary-audit.json','progress.json'].map(readJSON));
-    data = {curr:s.value.files['data/curriculum.json'],deep:s.value.files['data/deep_path.json'],lessons:s.value.files['data/lessons.json'],checks:s.value.files['data/checkpoints.json'],subs:s.value.files['data/subcompetencies.json'],extras:extras.value,resources:resources.value,audit:audit.value};
+    const [s, extras, resources, audit, committed, priority] = await Promise.all([...['syllabus.json','activities.json','resources.json','complementary-audit.json','progress.json'].map(readJSON),readJSON('priority-map.json').catch(()=>null)]);
+    data = {curr:s.value.files['data/curriculum.json'],deep:s.value.files['data/deep_path.json'],lessons:s.value.files['data/lessons.json'],checks:s.value.files['data/checkpoints.json'],subs:s.value.files['data/subcompetencies.json'],extras:extras.value,resources:resources.value,audit:audit.value,priority:priority?.value};
     progress = committed.value; progressDigest=await digest(committed.text);
     if (!M.validateRegistry(data) || !M.validProgress(data,progress)) throw Error('The learning inventory or progress file failed validation.');
     const route = M.routeView(location.hash,data); if (route.target.startsWith('branch-')) {const b=branchMap().get(route.target.slice(7));if(b)expandedCategories.add(b.category_id);}

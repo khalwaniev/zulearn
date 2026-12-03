@@ -1,6 +1,10 @@
-# Curriculum state — approved and frozen
+# Curriculum state — approved V1 and candidate V2 scheduling
 
 The human has approved V1 for learning and made the final architectural decision: **GitHub + ChatGPT Web + Deep-ML + TensorTonic + selective LeetCode + Anki.** LearnHarness installation, integration, forking, plugin development and all related application engineering are discontinued for the current phase. No replacement application framework is authorized or required.
+
+## V2 scheduling overlay
+
+The proposed [research-prioritized V2 operational policy](V2_RESEARCH_PRIORITY.md) and [complete priority map](docs/priority-map.json) govern learning order once validated and adopted. They supersede only scheduling, not the immutable V1 scientific records, local entry semantics or progress rules. Until browser and regression validation pass, treat the V2 interface as a candidate.
 
 ## Authority order
 
