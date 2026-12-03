@@ -667,11 +667,11 @@
         },
         {
           "id": "LP-OS-ROOTS",
-          "title": "OpenStax — square roots and inequalities",
+          "title": "OpenStax — square roots and estimates",
           "platform": "Zulearn",
           "url": "https://openstax.org/books/prealgebra-2e/pages/5-7-simplify-and-use-square-roots",
           "locator": "Prealgebra 2e §5.7; square root and estimate sections",
-          "scope": "Use principal square roots, compare quantities using inequalities, bound a nonsquare root between integers; explain order reversal when multiplying an inequality by a negative.",
+          "scope": "Use principal square roots, compare quantities, and bound a nonsquare root between integers.",
           "kind": "selected resource",
           "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
         },
@@ -730,10 +730,20 @@
           "title": "Harvard Stat 110 — conditional probability and indicator reasoning",
           "platform": "Zulearn",
           "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
-          "locator": "Strategic Practice 2: conditional probability section; Strategic Practice 4: Indicator Random Variables and Linearity of Expectation, problems 1–3",
-          "scope": "Work the conditional-probability section and indicator problems before solutions; derive expected collision count and expected explored states; use Bayes updates for unknown-goal exploration. Skip equivalent drills after transfer is demonstrated.",
+          "locator": "Strategic Practice 2 §3 (Thinking Conditionally), problems 1–3 and 5; Strategic Practice 4 §2 (Indicator Random Variables and Linearity of Expectation), problems 1, 3, 4.",
+          "scope": "Solve the named conditional and indicator problems before opening solutions. Derive expected hash-bucket occupancy and collision counts and explain Bayesian belief updates for unknown-goal exploration. Accelerate equivalent drills after independent transfer.",
           "kind": "selected resource",
           "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-OS-INEQUALITIES",
+          "title": "OpenStax — elementary linear inequalities",
+          "platform": "Zulearn",
+          "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities",
+          "locator": "Elementary Algebra 2e §2.7; addition, subtraction, division and multiplication properties",
+          "scope": "Solve simple linear inequalities, graph solution sets and explain order reversal under multiplication/division by a negative. Transfer to a valid lower-bound test.",
+          "kind": "selected resource",
+          "evidence": "Historical algebra bridge; exact section inspected; not a full algebra course."
         }
       ],
       "reordered": [
@@ -796,6 +806,21 @@
           "id": "LP-D057",
           "anchor": "LP-D059",
           "where": "before"
+        },
+        {
+          "id": "LP-MCS-GRAPH",
+          "anchor": "D105",
+          "where": "after"
+        },
+        {
+          "id": "LP-MAT-PROOF",
+          "anchor": "LP-MCS-GRAPH",
+          "where": "after"
+        },
+        {
+          "id": "LP-STAT110-STRATEGIC",
+          "anchor": "LP-MCS-COUNT",
+          "where": "after"
         }
       ],
       "deferred": [
@@ -883,7 +908,7 @@
       "counts": {
         "Deep-ML": 78,
         "TensorTonic": 19,
-        "Zulearn": 77
+        "Zulearn": 78
       },
       "bank_count": 36,
       "limitations": [
