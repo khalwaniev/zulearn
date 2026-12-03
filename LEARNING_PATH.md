@@ -11,3 +11,7 @@ Owner requested targeted optimization without redesign. 166 resource scopes ({"D
 ## Final follow-up
 
 172 resource scopes ({"Zulearn":69,"TensorTonic":19,"Deep-ML":84}), 36 bank problems. All 166 prior active IDs retained. Six additions target the official benchmark, early GGA baseline, systematic ARC1 practice, 2026 ARC3 milestone winners, native few-shot lab and learned program libraries. Navigation and scope appear in the path; the six original competition exercises appear directly in the bank with collapsed hints and reference solutions/checks. Canonical OpenStax activities remain external. No progress keys changed. Public practice can start before completion of the entire path.
+
+## Evidence-based refinement (2026-12-04)
+
+174 active leaves (78 Deep-ML, 19 TensorTonic, 77 Zulearn), 36 bank entries. Eight additions and six deferred specialist resources; 12 targeted reorders. Scope changes use revision-specific completion keys while preserving the stable resource IDs and old browser keys. CP-01–06 corrected; no checkmark is a mastery certificate. Adaptive completion applies to concepts; the original providers retain native activities. Historical definitions and committed progress remain unchanged. The tutoring protocol is intentionally updated for the competition-focused authority. See refinement evidence for exact decisions.
