@@ -256,14 +256,22 @@
       "https://www.deep-ml.com/problems/1878",
       "https://www.deep-ml.com/math-problems/124",
       "https://www.tensortonic.com/projects/ppo-agent-from-scratch",
-      "https://www.tensortonic.com/guides/build-an-ai-agent-from-scratch"
+      "https://www.tensortonic.com/guides/build-an-ai-agent-from-scratch",
+      "https://generalistgaming.org/benchmark/",
+      "https://github.com/fchollet/ARC-AGI",
+      "https://generalistgaming.org/competition/",
+      "https://www.deep-ml.com/labs",
+      "https://arcprize.org/blog/arc-prize-2026-milestone-1",
+      "https://arxiv.org/abs/2006.08381",
+      "https://www.deep-ml.com/labs/28"
     ],
     "findings": [
       "GGA: offline single GPU, 32 real-time games with four public practice, goal/key description and screen, normalized mean score, memory across games. Deadline 2027-03-01 per official site. No winner yet.",
       "ARC1/2: exact output induction, efficient candidate search, task adaptation. Official 2024 ARChitects 53.5% private, 2025 NVARC ~24% private, not comparable across versions.",
       "ARC3: turn-based unknown goal, action efficiency, exploration, learned dynamics, carry experience. 2025 preview winner StochasticGoose predicts frame changes; Blind Squirrel uses graph/pruning/value. Full 2026 results officially scheduled Dec 4; ARC4 unknown.",
       "Prior repository inventories: 1,853 observations and 112 concepts, 561 branch observations; targeted public collection §§6.3,19.4–19.6 reveals native active learning/MAML/matching instead of new generic exercises. Provider interiors remain partly inaccessible.",
-      "Preserve existing fundamentals and native RL/world model/vision depth; defer five lower marginal breadth/overlapping items, preserve old definitions here and prior Git history. Native source contracts only where inspected; no exhaustive membership equivalence. New task work is deliberately distinct competition integration, not generic clone."
+      "Preserve existing fundamentals and native RL/world model/vision depth; defer five lower marginal breadth/overlapping items, preserve old definitions here and prior Git history. Native source contracts only where inspected; no exhaustive membership equivalence. New task work is deliberately distinct competition integration, not generic clone.",
+      "Final follow-up retains all 166 current IDs; six new scopes: GGA benchmark and early one-game baseline, ARC1 systematic practice, ARC3 milestone 1, native few-shot lab, DreamCoder. GGA experiments begin after CP-02, not after the entire curriculum. Original CP prompts inline with collapsed hints and solution checks; external OpenStax exercises retained at canonical sources."
     ],
     "deferred": [
       {
@@ -527,6 +535,66 @@
         "url": "https://docs.arcprize.org/",
         "scope": "On two public environments not used in initial toolkit exercise, run same bounded agent with and without memory/goal inference; log levels, action counts, failure traces, no privileged state. Public development only.",
         "locator": "Quickstart → toolkit → local/offline public environments"
+      },
+      {
+        "id": "LP-GGA-BENCHMARK",
+        "title": "GGA benchmark — decision models, scoring and real-time evaluation",
+        "platform": "Zulearn",
+        "url": "https://generalistgaming.org/benchmark/",
+        "scope": "Read the input/action interface, decision model comparison and scoring; calculate how 10-minute per-game rewards contribute to the mean. Identify where slow inference loses observations. No coding yet.",
+        "locator": "Benchmark → Evaluation, scoring, decision models; compare the official leaderboard.",
+        "evidence": "Official benchmark and FAQ, inspected 2026-12-03.",
+        "kind": "competition resource"
+      },
+      {
+        "id": "LP-ARC1-TRANSFER",
+        "title": "ARC-AGI-1 public training — object abstraction and synthesis transfer",
+        "platform": "Zulearn",
+        "url": "https://github.com/fchollet/ARC-AGI",
+        "scope": "Reserve 12 public training IDs in sorted order before design (exclude the four already assigned); group failures by connected objects, symmetry, counting, relational rules and composition. Hide query outputs, implement an object extractor with 4/8-connectivity, compare pixel and object DSLs on the same budget and log exact pass@1/pass@2. Public development only.",
+        "locator": "data/training → selected task JSON files; use the README format.",
+        "evidence": "Extends four isolated tasks into systematic, budget-matched practice; no protected data.",
+        "kind": "competition resource"
+      },
+      {
+        "id": "LP-GGA-EARLY-BASELINE",
+        "title": "GGA public practice — minimal perception-action baseline",
+        "platform": "Zulearn",
+        "url": "https://generalistgaming.org/competition/",
+        "scope": "Start competition experiments now, in parallel with remaining learning. Follow the actual Kaggle permitted interface; on one public game run legal random/default and simple pixel-feature policy, logging score, observation age and action latency. No network in inference. If the harness is inaccessible, record the blocker and do CP-02 locally; do not mark public replay completed until executed.",
+        "locator": "Competition → Kaggle Data / Code / Rules; public practice harness.",
+        "evidence": "Official real-time specification; early low-cost baseline, distinct from final four-game integration.",
+        "kind": "competition resource"
+      },
+      {
+        "id": "LP-DML-FEWSHOT-LAB",
+        "title": "Few-Shot Classification with Cluster-Based Label Propagation",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/labs/28",
+        "scope": "Complete the named lab once; compare a labeled-only classifier with cluster-based propagation and explain when cluster assumptions fail. Do not use held-out labels for selecting clusters. This is semi-supervised adaptation, not proof of ARC transfer.",
+        "locator": "Labs → Few-Shot Classification with Cluster-Based Label Propagation",
+        "evidence": "Exact direct lab link and public description verified; authenticated execution not tested.",
+        "kind": "competition resource"
+      },
+      {
+        "id": "LP-ARC3-MILESTONE1",
+        "title": "ARC-AGI-3 2026 Milestone 1 — documented leading agents",
+        "platform": "Zulearn",
+        "url": "https://arcprize.org/blog/arc-prize-2026-milestone-1",
+        "scope": "Compare The Duck's live Python REPL, alternative visual/grid views and context eviction with Reki's structured action queue, reflection and dead-signature exploration, and forge's optional candidate arbitration. Identify reusable mechanisms; distinguish milestone scores from final hidden scores. Do not reproduce game-specific shortcuts.",
+        "locator": "Official milestone report → winner descriptions and linked materials.",
+        "evidence": "Official July 2026 milestone report; final results not yet announced as of Dec 3.",
+        "kind": "competition resource"
+      },
+      {
+        "id": "LP-DREAMCODER",
+        "title": "DreamCoder — learned program libraries and search priors",
+        "platform": "Zulearn",
+        "url": "https://arxiv.org/abs/2006.08381",
+        "scope": "Read the wake/sleep algorithm, library abstraction/compression objective and recognition-guided search. Derive why a reusable primitive can reduce description length/search depth; compare against fixed DSL and ArcMemo. Apply one reusable macro idea to CP-04; no full reproduction.",
+        "locator": "Paper → wake/sleep algorithm, library learning, recognition model and ablations.",
+        "evidence": "Primary paper abstract and open article; supplies learned symbolic abstraction absent from fixed DSL and raw retrieval.",
+        "kind": "competition resource"
       }
     ],
     "bank_adjudications": {
@@ -568,19 +636,20 @@
       }
     },
     "counts": {
-      "Deep-ML": 83,
+      "Zulearn": 69,
       "TensorTonic": 19,
-      "Zulearn": 64
+      "Deep-ML": 84
     },
     "old_count": 146,
-    "new_count": 166,
+    "new_count": 172,
     "old_bank_count": 30,
     "new_bank_count": 36,
     "limitations": [
       "No empirical improvement in competition scores tested; curriculum not proven optimal.",
       "Individual authenticated task bodies and project step memberships are unresolved. Native selected activities already accepted in Deep-Path count once. ReAct database failure disclosed.",
       "Paper selections based on official reports, primary abstracts and public repos; full line-by-line manuscript review/reproduction not performed.",
-      "New bank gaps are based on inspected bounded provider demands, not a global absence proof. No protected test data accessed."
+      "New bank gaps are based on inspected bounded provider demands, not a global absence proof. No protected test data accessed.",
+      "New follow-up: full provider bodies not authenticated; final ARC 2026 winners unavailable Dec 3. OpenStax exact source activities remain external rather than transcribed. Solutions for coding exercises are reference reasoning/checks, not full executable implementations."
     ]
   }
 }

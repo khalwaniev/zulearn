@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "authority": "Competition-directed learning path revision, 2026-12-03; one vertical sequence, preserve canonical IDs and historical sources.",
+  "authority": "Competition-directed learning path, 2026-12-03; one vertical sequence, preserve canonical IDs and historical sources.",
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
@@ -34,6 +34,16 @@
           "scope": "Read benchmark overview and scoring; distinguish implicit goals and turn-based actions from GGA's real-time control. ARC-AGI-4 format remains unknown.",
           "locator": "ARC-AGI-3 benchmark overview",
           "evidence": "Official 2026 benchmark; full contest results announced Dec 4, not available Dec 3.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-GGA-BENCHMARK",
+          "title": "GGA benchmark — decision models, scoring and real-time evaluation",
+          "platform": "Zulearn",
+          "url": "https://generalistgaming.org/benchmark/",
+          "scope": "Read the input/action interface, decision model comparison and scoring; calculate how 10-minute per-game rewards contribute to the mean. Identify where slow inference loses observations. No coding yet.",
+          "locator": "Benchmark → Evaluation, scoring, decision models; compare the official leaderboard.",
+          "evidence": "Official benchmark and FAQ, inspected 2026-12-03.",
           "kind": "competition resource"
         },
         {
@@ -768,10 +778,20 @@
               "title": "Typed grid-program search with held-out compositions",
               "platform": "Zulearn",
               "url": "#problem-CP-01",
-              "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+              "scope": "Complete only this exercise's specified deliverables and deterministic checks. Treat support agreement as insufficient evidence of identical query behavior; no query labels for ranking.",
               "locator": "Competition practice → CP-01",
               "evidence": "Bounded complementary allocation; D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
               "kind": "complementary problem"
+            },
+            {
+              "id": "LP-ARC1-TRANSFER",
+              "title": "ARC-AGI-1 public training — object abstraction and synthesis transfer",
+              "platform": "Zulearn",
+              "url": "https://github.com/fchollet/ARC-AGI",
+              "scope": "Reserve 12 public training IDs in sorted order before design (exclude the four already assigned); group failures by connected objects, symmetry, counting, relational rules and composition. Hide query outputs, implement an object extractor with 4/8-connectivity, compare pixel and object DSLs on the same budget and log exact pass@1/pass@2. Public development only.",
+              "locator": "data/training → selected task JSON files; use the README format.",
+              "evidence": "Extends four isolated tasks into systematic, budget-matched practice; no protected data.",
+              "kind": "competition resource"
             }
           ]
         }
@@ -1079,6 +1099,16 @@
           "kind": "complementary problem"
         },
         {
+          "id": "LP-GGA-EARLY-BASELINE",
+          "title": "GGA public practice — minimal perception-action baseline",
+          "platform": "Zulearn",
+          "url": "https://generalistgaming.org/competition/",
+          "scope": "Start competition experiments now, in parallel with remaining learning. Follow the actual Kaggle permitted interface; on one public game run legal random/default and simple pixel-feature policy, logging score, observation age and action latency. No network in inference. If the harness is inaccessible, record the blocker and do CP-02 locally; do not mark public replay completed until executed.",
+          "locator": "Competition → Kaggle Data / Code / Rules; public practice harness.",
+          "evidence": "Official real-time specification; early low-cost baseline, distinct from final four-game integration.",
+          "kind": "competition resource"
+        },
+        {
           "id": "LP-D035",
           "title": "Part 02 · Object Detection and Segmentation — math, intuition and coding problems",
           "platform": "Deep-ML",
@@ -1289,6 +1319,16 @@
           "kind": "competition resource"
         },
         {
+          "id": "LP-ARC3-MILESTONE1",
+          "title": "ARC-AGI-3 2026 Milestone 1 — documented leading agents",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/blog/arc-prize-2026-milestone-1",
+          "scope": "Compare The Duck's live Python REPL, alternative visual/grid views and context eviction with Reki's structured action queue, reflection and dead-signature exploration, and forge's optional candidate arbitration. Identify reusable mechanisms; distinguish milestone scores from final hidden scores. Do not reproduce game-specific shortcuts.",
+          "locator": "Official milestone report → winner descriptions and linked materials.",
+          "evidence": "Official July 2026 milestone report; final results not yet announced as of Dec 3.",
+          "kind": "competition resource"
+        },
+        {
           "id": "CP-03",
           "title": "Unknown-goal exploration and belief-state planning",
           "platform": "Zulearn",
@@ -1440,6 +1480,16 @@
           "locator": "Probabilistic Machine Learning §19.6 → problem 1878",
           "evidence": "Public exact native problem contract inspected; PML collection §19.4–19.6. Complete on provider once; if already accepted in Deep-Path do not repeat.",
           "kind": "native problem"
+        },
+        {
+          "id": "LP-DML-FEWSHOT-LAB",
+          "title": "Few-Shot Classification with Cluster-Based Label Propagation",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/labs/28",
+          "scope": "Complete the named lab once; compare a labeled-only classifier with cluster-based propagation and explain when cluster assumptions fail. Do not use held-out labels for selecting clusters. This is semi-supervised adaptation, not proof of ARC transfer.",
+          "locator": "Labs → Few-Shot Classification with Cluster-Based Label Propagation",
+          "evidence": "Exact direct lab link and public description verified; authenticated execution not tested.",
+          "kind": "competition resource"
         },
         {
           "id": "LP-D038",
@@ -1682,6 +1732,16 @@
           "kind": "competition resource"
         },
         {
+          "id": "LP-DREAMCODER",
+          "title": "DreamCoder — learned program libraries and search priors",
+          "platform": "Zulearn",
+          "url": "https://arxiv.org/abs/2006.08381",
+          "scope": "Read the wake/sleep algorithm, library abstraction/compression objective and recognition-guided search. Derive why a reusable primitive can reduce description length/search depth; compare against fixed DSL and ArcMemo. Apply one reusable macro idea to CP-04; no full reproduction.",
+          "locator": "Paper → wake/sleep algorithm, library learning, recognition model and ablations.",
+          "evidence": "Primary paper abstract and open article; supplies learned symbolic abstraction absent from fixed DSL and raw retrieval.",
+          "kind": "competition resource"
+        },
+        {
           "id": "CP-04",
           "title": "Cross-episode memory transfer without task leakage",
           "platform": "Zulearn",
@@ -1867,7 +1927,7 @@
           "title": "GGA public practice — four games, one offline agent",
           "platform": "Zulearn",
           "url": "https://generalistgaming.org/competition/",
-          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims.",
+          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims. Extend the earlier one-game baseline; use the same permitted action interface and actual rule-defined timing, rather than treating the synthetic 50-ms exercise as a competition requirement.",
           "locator": "Competition → Kaggle Data/Code and Rules; four public games",
           "evidence": "Official competition: one notebook, single GPU, 28 hidden games.",
           "kind": "competition resource"
@@ -2204,7 +2264,10 @@
       "locator": "COMPETITION_PRACTICE.md → CP-01",
       "purpose": "Typed grid-program search with held-out compositions",
       "evidence": "D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
-      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+      "source_id": "COMPETITION-PRACTICE-2026-12-03",
+      "problem": "Implement grid transformations on rectangular integer arrays: rotate90 (clockwise), reflect_horizontal (reverse columns), recolor(1→2), crop_nonzero (minimal bounding box, empty input stays unchanged). Define a typed grammar of at most 3 primitives, lexicographic order, identity included. Enumerate breadth-first and heuristic priority (training-cell mismatch then length), cache signatures across *all* support inputs, but retain distinct candidates if they agree only on support and disagree on query. Freeze a 50-execution budget per method, including cache-miss executions; never use query outputs to rank. Fit two support pairs generated by applying rotate90 then recolor to [[1,0,0],[0,1,0]] and [[0,1],[1,1],[0,0]]; query [[1,0],[0,0],[1,1]]. Use a separate family with reflect_horizontal then crop_nonzero, not included when tuning heuristics. Its support inputs are [[0,0,0],[0,1,0],[0,0,0]] and [[0,0,1],[0,1,1],[0,0,0]], and query is [[0,0,0,0],[0,0,1,1],[0,0,1,0]]; generate support outputs from that composition and keep query output hidden until ranking. Report exact support consistency, unique query outputs, elapsed time and rank of truth after revealing query output. Compare equal budgets; if signature pruning loses a valid query candidate, document the counterexample. Do not assume heuristic completeness or perfect generalization.",
+      "hint": "Use a priority queue and distinguish syntactic programs from observational equivalence; count actual executions.",
+      "solution": "The first query gives [[2,0,2],[2,0,0]]. A support-only cache is unsound for distinct query predictions; retain query-output distinctions without using labels. BFS is complete only within its finite grammar if the budget permits; heuristic search is not guaranteed to rank truth first."
     },
     {
       "id": "CP-02",
@@ -2214,7 +2277,10 @@
       "locator": "COMPETITION_PRACTICE.md → CP-02",
       "purpose": "Deadline-aware perception–action loop",
       "evidence": "Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
-      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+      "source_id": "COMPETITION-PRACTICE-2026-12-03",
+      "problem": "Simulate an environment that advances at fixed times independently of inference. Frames arrive at t=0, 50, 100, 150 ms; frame IDs 0–3, actions RIGHT, LEFT, RIGHT, LEFT are correct respectively. Inference durations are 80, 10, 80, 10 ms; one inference worker; result is valid only while its original frame is current, deadline next frame (final deadline 200 ms). Compare FIFO to newest-frame-only scheduling; at idle process latest arrived frame, dropping queued obsolete frames. On a missed deadline, use a separate fixed NOOP fallback; never dispatch a stale action. Simulate timestamps without sleep; record all dispatch times, stale rejects, NOOPs and correct actions per frame. Add a burst of 5 frames while worker busy and show newest-frame selection drops queued older frames. Then measure real wall-clock p50/p95 on your permitted practice harness; distinguish simulation from hardware timing.",
+      "hint": "Draw a timeline of worker completion and frame arrival events before writing the event loop.",
+      "solution": "Completions at 80 and 180 ms are stale; 90 and 190 ms are timely. FIFO and newest-only match on the first four frames; the burst exposes queue differences. NOOP at missed deadlines."
     },
     {
       "id": "CP-03",
@@ -2224,7 +2290,10 @@
       "locator": "COMPETITION_PRACTICE.md → CP-03",
       "purpose": "Unknown-goal exploration and belief-state planning",
       "evidence": "D070/D074 cover known reward/MDP and Dyna, BALD pool-based labels, changing maze known goal. The distinct task is inferring an unannounced goal from irreversible probe outcomes and planning with partial observations.",
-      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+      "source_id": "COMPETITION-PRACTICE-2026-12-03",
+      "problem": "Four hidden worlds equiprobable: (rule R or S, goal red or blue). Observation starts identical. Action probe_rule returns R/S; probe_goal returns red/blue, each costs one action; press_red/blue succeeds only if color equals hidden goal AND the rule-specific switch was set; set_R/S sets that switch, wrong switch has no effect. All actions consume one step, wrong press terminates failure, no privileged state. Construct posterior over four worlds, use entropy reduction and a belief-conditioned planner; compare random valid actions at the same four-action budget (all four worlds and fixed seeds 0–99). Now swap observation symbols on a held-out variant; learn mapping by allowed observations rather than hard-code hidden state. Record action counts, success, loops and failures. This is a toy goal-inference fixture, not evidence of ARC leaderboard performance.",
+      "hint": "Represent hidden hypotheses as a four-element distribution; condition on probe observations.",
+      "solution": "Entropy starts at 2 bits, then 1 and 0 after the two probes. Probe rule, probe goal, set the indicated switch, press the inferred color: four actions solve every world."
     },
     {
       "id": "CP-05",
@@ -2234,7 +2303,10 @@
       "locator": "COMPETITION_PRACTICE.md → CP-05",
       "purpose": "Leakage-safe task adaptation and matched-budget evaluation",
       "evidence": "MAML 1877 is exact linear meta-gradient, D054 PEFT mechanics; NVARC/TTT give ARC-specific adaptation. Distinct task: run task-local support-only updates, inverse augmentation, two unique ranked guesses and reset on held-out families with equal time/candidate budgets.",
-      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+      "source_id": "COMPETITION-PRACTICE-2026-12-03",
+      "problem": "Make 12 deterministic synthetic grid tasks on 3×3 grids with color permutations and rotations; reserve a disjoint composition family for evaluation before tuning. Train a small PyTorch classifier to predict one of the known transformation programs from demonstrations; compare frozen inference, task-local support-only fine-tuning (leave one support pair out per update), and augmentation with inverse transform of predictions. Use the same wall-clock cap and max candidate count; report training and inference costs separately. Each task starts from the same frozen checkpoint; only its own support labels may update weights; store a checkpoint hash before/after reset. Select at most two distinct predicted output grids by support-consistency and fixed tie rule, never query correctness. Unit checks: rotation270(rotation90(grid)) must equal grid; duplicate predicted grids count as one attempt; changing hidden query labels cannot change candidates; reset restores exact base parameters. Record held-out pass@1/pass@2 and paired errors; disclose synthetic task limitations. No mandated gain.",
+      "hint": "Define the task split and checkpoint reset before training; inverse-map augmented predictions.",
+      "solution": "Check inverse rotation identity, distinct output counting, invariance to hidden labels and exact reset hash. Compare held-out pass@1/pass@2 at equal budgets; improvement is an empirical outcome."
     },
     {
       "id": "CP-04",
@@ -2244,7 +2316,10 @@
       "locator": "COMPETITION_PRACTICE.md → CP-04",
       "purpose": "Cross-episode memory transfer without task leakage",
       "evidence": "Matching Networks 1878 handles labeled support/query, ReAct state carries a trajectory, D061 covers continual learning. Distinct requirement: verified reusable rule memory across tasks, conflicting rule invalidation and bounded retrieval under novel composition.",
-      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+      "source_id": "COMPETITION-PRACTICE-2026-12-03",
+      "problem": "Use the CP-01 primitives. Build a memory of at most 4 verified reusable rules, storing typed rule, provenance task ID, support-consistency evidence and contradictions. Train on independently generated rotate/recolor/reflect single-rule and two-rule tasks; withhold combinations rotate→reflect and reflect→recolor until evaluation. Candidate budget 30 executions per task, same seeds and support/query for cold search, raw trajectory retrieval and abstraction retrieval. Reset per-task temporary state; keep only verified rule records across task boundaries. Inject a false recolor rule (1→3) and show contradiction against support invalidates it before ranking. Test two different query grids with identical training signatures to avoid treating support agreement as query proof. Report held-out exact outputs, budget and incorrect retrievals; no query-label feedback before scoring. Completion is implementation plus paired results, not a required positive gain.",
+      "hint": "Separate persistent verified rules from per-task state; log contradictory support examples.",
+      "solution": "Reject recolor(1→3) on a support pair that requires color 2. A support signature alone does not certify query equivalence; record both distinct query predictions. No fixed empirical gain is required."
     },
     {
       "id": "CP-06",
@@ -2254,7 +2329,10 @@
       "locator": "COMPETITION_PRACTICE.md → CP-06",
       "purpose": "Offline single-device policy budget and fallback",
       "evidence": "D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
-      "source_id": "COMPETITION-PRACTICE-2026-12-03"
+      "source_id": "COMPETITION-PRACTICE-2026-12-03",
+      "problem": "Replay one fixed timestamped observation trace from your synthetic loop or permitted GGA practice. Compare a fast policy, a slower planning policy and a two-tier scheduler that calls the slow policy only with sufficient deadline slack; identical observations and permitted actions, no network, one GPU at most. Use CP-02 stale-result rejection and bounded memory; run at least 3 repeats with fixed seeds. Measure p50/p95 latency, misses, dropped/stale actions, normalized task reward, peak allocated/reserved GPU memory (or CPU RSS if CPU-only). For a deterministic simulated test, determine the schedule for slack [20, 80, 10] ms and predicted slow cost 50 ms + 5 ms margin. If no timely decision, fallback is legal NOOP or explicitly allowed default; do not dispatch stale action. Report actual device and offline evidence, compare reward/latency under equal wall time, and document failures; no forced use of speculative decoding or new framework.",
+      "hint": "Estimate cost before scheduling; reserve a deadline margin and reject stale results.",
+      "solution": "Given slack [20,80,10] ms and required 55 ms, choose [fast,slow,fast]. Reject late actions, record fallback and report measured hardware latency separately from simulation."
     }
   ],
   "limits": [
