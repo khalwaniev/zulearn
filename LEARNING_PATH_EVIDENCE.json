@@ -333,6 +333,78 @@
         "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 20. PCA and Dimensionality Reduction",
         "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
         "reason": "PCA survey is lower priority than exact grid/object abstraction; retain linear algebra/eigendecomposition and representation learning."
+      },
+      {
+        "id": "LP-D042",
+        "title": "Part 02 · Softmax in finite precision: collapse, cancellation and grokking — math, intuition and coding problems",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D042",
+        "kind": "concept",
+        "scope": "math, intuition and coding problems",
+        "locator": "Deep-Path Everything → Part 2 Deep Learning → 42. Softmax in finite precision: collapse, cancellation and grokking",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "Specialized softmax collapse/grokking is not an active baseline bottleneck; basic stable softmax remains in native neural-network work."
+      },
+      {
+        "id": "LP-D049",
+        "title": "Part 03 · Efficient attention and hybrid architectures — efficient attention and bounded context (math and coding problems)",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D049",
+        "kind": "concept",
+        "scope": "efficient attention and bounded context (math and coding problems)",
+        "locator": "Deep-Path Everything → Part 3 Large Language Models → 49. Efficient attention and hybrid architectures",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "Hybrid architecture specialization deferred; D048 and inference engineering retain context and memory basics."
+      },
+      {
+        "id": "LP-D063",
+        "title": "Part 03 · Lattice deduction transformers — math and coding problems",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D063",
+        "kind": "concept",
+        "scope": "math and coding problems",
+        "locator": "Deep-Path Everything → Part 3 Large Language Models → 63. Lattice deduction transformers",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "Specialized lattice deduction architecture lacks demonstrated current bottleneck."
+      },
+      {
+        "id": "LP-UNIT-DML-PROJECTS-99F7428ED762",
+        "title": "Lattice Deduction Transformer from Scratch",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/projects",
+        "source_id": "UNIT-DML-PROJECTS-99F7428ED762",
+        "kind": "Projects",
+        "scope": "Complete the named resource on provider.",
+        "locator": "Projects → Lattice Deduction Transformer from Scratch",
+        "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
+        "reason": "Full lattice architecture project deferred with D063."
+      },
+      {
+        "id": "LP-D056",
+        "title": "Part 03 · RL for LLMs: PPO, GRPO and beyond — GRPO, verifier-based rewards and credit assignment only",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/deep-path",
+        "source_id": "D056",
+        "kind": "concept",
+        "scope": "GRPO, verifier-based rewards and credit assignment only",
+        "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
+        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+        "reason": "Verifier-based LLM RL/GRPO deferred until evidence that the competitive agent needs learned verifier rewards."
+      },
+      {
+        "id": "LP-UNIT-DML-PROJECTS-2C18D3690405",
+        "title": "RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
+        "platform": "Deep-ML",
+        "url": "https://www.deep-ml.com/projects",
+        "source_id": "UNIT-DML-PROJECTS-2C18D3690405",
+        "kind": "Projects",
+        "scope": "Complete the named resource on provider.",
+        "locator": "Projects → RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
+        "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
+        "reason": "Crafting World architecture/project deferred; unknown-goal and world model practice remain active."
       }
     ],
     "added": [
@@ -636,12 +708,12 @@
       }
     },
     "counts": {
-      "Zulearn": 69,
+      "Deep-ML": 78,
       "TensorTonic": 19,
-      "Deep-ML": 84
+      "Zulearn": 77
     },
     "old_count": 146,
-    "new_count": 172,
+    "new_count": 174,
     "old_bank_count": 30,
     "new_bank_count": 36,
     "limitations": [
@@ -650,6 +722,247 @@
       "Paper selections based on official reports, primary abstracts and public repos; full line-by-line manuscript review/reproduction not performed.",
       "New bank gaps are based on inspected bounded provider demands, not a global absence proof. No protected test data accessed.",
       "New follow-up: full provider bodies not authenticated; final ARC 2026 winners unavailable Dec 3. OpenStax exact source activities remain external rather than transcribed. Solutions for coding exercises are reference reasoning/checks, not full executable implementations."
-    ]
+    ],
+    "refinement": {
+      "date": "2026-12-04",
+      "baseline": "364d402bbf58505a0cafbfe47a3b6e96ad0e4e35",
+      "added": [
+        {
+          "id": "LP-OS-EQUATIONS",
+          "title": "OpenStax — multiply and divide both sides",
+          "platform": "Zulearn",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/8-2-solve-equations-using-the-division-and-multiplication-properties-of-equality",
+          "locator": "Prealgebra 2e §8.2; examples and Try It",
+          "scope": "Solve equations with nonzero multipliers/divisors, check by substitution, and explain why division by zero is excluded.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-OS-ROOTS",
+          "title": "OpenStax — square roots and inequalities",
+          "platform": "Zulearn",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/5-7-simplify-and-use-square-roots",
+          "locator": "Prealgebra 2e §5.7; square root and estimate sections",
+          "scope": "Use principal square roots, compare quantities using inequalities, bound a nonsquare root between integers; explain order reversal when multiplying an inequality by a negative.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-MCS-PROOF",
+          "title": "MIT 6.1200J — proof and state invariants",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 01–04; Warm Up 01–04 via course menu",
+          "scope": "Logic, contradiction, induction, strong induction, casework, state machines and invariant preservation; solve warm-ups with written reasoning, then prove termination and a sound pruning invariant.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-MCS-REC",
+          "title": "MIT 6.1200J — sums, asymptotics and recurrences",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 05–07; Warm Up 05–07; historical MAT-REC and ALG-AMORT",
+          "scope": "Derive geometric sums, compare growth and solve recurrences; complete MAT-REC (1–3) and ALG-AMORT (1–4), connecting branching and amortized hashing costs.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-MCS-GRAPH",
+          "title": "MIT 6.1200J — graph reasoning",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 11, 13, 14; Lecture 12 matching definition and augmenting-path idea only",
+          "scope": "Prove a connectivity/tree claim, derive DAG topological order, explain coloring and matching as constraint models; test a disconnected graph and cycle.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-MCS-COUNT",
+          "title": "MIT 6.1200J — combinatorial reasoning",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 15–17",
+          "scope": "Use product/sum rules, bijections, pigeonhole, inclusion-exclusion and symmetry; derive counts of bounded grid programs and distinguish raw sequences from equivalence classes.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-ALG-SEARCH",
+          "title": "Search algorithms and sound pruning · ALG-SEARCH / ALG-VERIFY",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/364d402bbf58505a0cafbfe47a3b6e96ad0e4e35/curriculum/v1/curriculum/ALGORITHMS_TCS.md",
+          "locator": "ALG-SEARCH (1–4); ALG-VERIFY; MIT 6.006 notes BFS, DFS, Dijkstra as support",
+          "scope": "Implement BFS, DFS, uniform-cost, greedy best-first, A*, beam search and branch-and-bound on a finite weighted grid; compare to exhaustive oracle, state hashing and expansion counts. Prove a lower-bound pruning rule and give counterexamples for inadmissible heuristic, beam incompleteness and unsound state merging. Explain A* reopening; derive time/space in terms of branching/depth.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-STAT110-STRATEGIC",
+          "title": "Harvard Stat 110 — conditional probability and indicator reasoning",
+          "platform": "Zulearn",
+          "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+          "locator": "Strategic Practice 2: conditional probability section; Strategic Practice 4: Indicator Random Variables and Linearity of Expectation, problems 1–3",
+          "scope": "Work the conditional-probability section and indicator problems before solutions; derive expected collision count and expected explored states; use Bayes updates for unknown-goal exploration. Skip equivalent drills after transfer is demonstrated.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        }
+      ],
+      "reordered": [
+        {
+          "id": "OS-PA2-TI-3.1",
+          "anchor": "OS-PA2-TI-5.5",
+          "where": "after"
+        },
+        {
+          "id": "OS-PA2-TI-3.31",
+          "anchor": "OS-PA2-TI-3.1",
+          "where": "after"
+        },
+        {
+          "id": "OS-PA2-TI-3.65",
+          "anchor": "OS-PA2-TI-3.31",
+          "where": "after"
+        },
+        {
+          "id": "OS-PA2-TI-3.93",
+          "anchor": "OS-PA2-TI-3.65",
+          "where": "after"
+        },
+        {
+          "id": "OS-PA2-TI-3.97",
+          "anchor": "OS-PA2-TI-3.93",
+          "where": "after"
+        },
+        {
+          "id": "LP-D003",
+          "anchor": "LP-UNIT-TT-PLAN-NUMPY-SECTION-4",
+          "where": "after"
+        },
+        {
+          "id": "LP-TT-LEAKAGE",
+          "anchor": "LP-D003",
+          "where": "after"
+        },
+        {
+          "id": "LP-D082",
+          "anchor": "LP-TT-LEAKAGE",
+          "where": "after"
+        },
+        {
+          "id": "LP-GGA-EARLY-BASELINE",
+          "anchor": "LP-D082",
+          "where": "after"
+        },
+        {
+          "id": "CP-02",
+          "anchor": "LP-GGA-EARLY-BASELINE",
+          "where": "after"
+        },
+        {
+          "id": "LP-ARC3-TOOLKIT",
+          "anchor": "CP-02",
+          "where": "after"
+        },
+        {
+          "id": "LP-D057",
+          "anchor": "LP-D059",
+          "where": "before"
+        }
+      ],
+      "deferred": [
+        {
+          "id": "LP-D042",
+          "title": "Part 02 · Softmax in finite precision: collapse, cancellation and grokking — math, intuition and coding problems",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D042",
+          "kind": "concept",
+          "scope": "math, intuition and coding problems",
+          "locator": "Deep-Path Everything → Part 2 Deep Learning → 42. Softmax in finite precision: collapse, cancellation and grokking",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "reason": "Specialized softmax collapse/grokking is not an active baseline bottleneck; basic stable softmax remains in native neural-network work."
+        },
+        {
+          "id": "LP-D049",
+          "title": "Part 03 · Efficient attention and hybrid architectures — efficient attention and bounded context (math and coding problems)",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D049",
+          "kind": "concept",
+          "scope": "efficient attention and bounded context (math and coding problems)",
+          "locator": "Deep-Path Everything → Part 3 Large Language Models → 49. Efficient attention and hybrid architectures",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "reason": "Hybrid architecture specialization deferred; D048 and inference engineering retain context and memory basics."
+        },
+        {
+          "id": "LP-D063",
+          "title": "Part 03 · Lattice deduction transformers — math and coding problems",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D063",
+          "kind": "concept",
+          "scope": "math and coding problems",
+          "locator": "Deep-Path Everything → Part 3 Large Language Models → 63. Lattice deduction transformers",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "reason": "Specialized lattice deduction architecture lacks demonstrated current bottleneck."
+        },
+        {
+          "id": "LP-UNIT-DML-PROJECTS-99F7428ED762",
+          "title": "Lattice Deduction Transformer from Scratch",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/projects",
+          "source_id": "UNIT-DML-PROJECTS-99F7428ED762",
+          "kind": "Projects",
+          "scope": "Complete the named resource on provider.",
+          "locator": "Projects → Lattice Deduction Transformer from Scratch",
+          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
+          "reason": "Full lattice architecture project deferred with D063."
+        },
+        {
+          "id": "LP-D056",
+          "title": "Part 03 · RL for LLMs: PPO, GRPO and beyond — GRPO, verifier-based rewards and credit assignment only",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D056",
+          "kind": "concept",
+          "scope": "GRPO, verifier-based rewards and credit assignment only",
+          "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "reason": "Verifier-based LLM RL/GRPO deferred until evidence that the competitive agent needs learned verifier rewards."
+        },
+        {
+          "id": "LP-UNIT-DML-PROJECTS-2C18D3690405",
+          "title": "RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/projects",
+          "source_id": "UNIT-DML-PROJECTS-2C18D3690405",
+          "kind": "Projects",
+          "scope": "Complete the named resource on provider.",
+          "locator": "Projects → RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
+          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
+          "reason": "Crafting World architecture/project deferred; unknown-goal and world model practice remain active."
+        }
+      ],
+      "corrected": [
+        "CP-01",
+        "CP-02",
+        "CP-03",
+        "CP-04",
+        "CP-05",
+        "CP-06"
+      ],
+      "counts": {
+        "Deep-ML": 78,
+        "TensorTonic": 19,
+        "Zulearn": 77
+      },
+      "bank_count": 36,
+      "limitations": [
+        "Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+        "No ARC Prize 2026 final winners verified at inspection; ARC-AGI-4 specifications unknown.",
+        "AoPS introductory §§2.2–2.5, 3.4 and intermediate §§4.4–4.6, 5.2–5.4, 10.2–10.3 inspected at contents level; defer as duplicate/paid alternatives to active MIT and original search exercises. MathNet exact accessible problem not verified; no whole archive assigned."
+      ]
+    }
   }
 }
