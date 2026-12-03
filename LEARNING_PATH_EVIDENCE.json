@@ -2,8 +2,8 @@
   "schema_version": 1,
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "selection_counts": {
-    "Deep-ML": 85,
-    "TensorTonic": 10,
+    "Deep-ML": 84,
+    "TensorTonic": 19,
     "Zulearn": 43
   },
   "selected_concepts": [
@@ -93,7 +93,6 @@
     "UNIT-DML-PROJECTS-8EE647C33F25",
     "UNIT-DML-PROJECTS-5FE7E2270FA5",
     "UNIT-TT-PROJECTS-F299B0D4CF4A",
-    "UNIT-DML-PATHS-A2286F2C9D1D",
     "UNIT-DML-PROJECTS-99F7428ED762",
     "UNIT-DML-PROJECTS-DBEB752B3F54",
     "UNIT-DML-PROJECTS-2C18D3690405"
@@ -226,7 +225,8 @@
     "Use Deep-Path's natural concept structure for broad native math, intuition and coding. Do not assign entire overlapping learning paths, collections, courses or duplicate research tracks. Select named integrative projects when application depth is materially distinct. Provider accepted activity counts once; no unsupported canonical identity merge.",
     "TensorTonic NumPy selected for explicit API/indexing/vectorization tasks, not duplicate broadcasting; Calculus and Probability sections provide a prerequisite bridge with public section contracts. PPO integration, deterministic tree/symmetry, reward integrity, CEM/ensemble transfer complement Deep-ML project mechanisms. ReAct direct route exists but current public curriculum retrieval failed; previously retained step scope is used, inner access unresolved.",
     "Existing Zulearn worksheets retained as scoped lessons/transfer references rather than placed in confirmed gap bank. Only confirmed complementary audit records populate bank. No new problem text copied or invented.",
-    "No claims of full provider-task access, exhaustive deduplication or mathematically proven minimum."
+    "No claims of full provider-task access, exhaustive deduplication or mathematically proven minimum.",
+    "Exact public NumPy, calculus and probability study plan sections are nested as independently checkable chapters; the parent is not a completion obligation. The duplicate standalone continual-learning path is not assigned in addition to D061. ARC official guide precedes its practice tasks."
   ],
   "limits": [
     "Full Deep-Path item membership and paid task bodies unavailable: concept scopes use exact navigation; actual duplicate provider activities count once.",

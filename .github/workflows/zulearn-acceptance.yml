@@ -40,7 +40,7 @@ jobs:
               await page.waitForFunction(()=>!!window.ZulearnPath);
               assert.equal(await page.locator('nav a').count(),2);
               assert.equal(await page.locator('#resources h1').textContent(),'Learning Path');
-              assert.equal(await page.locator('#resources input[data-unit]').count(),138);
+              assert.equal(await page.locator('#resources input[data-unit]').count(),146);
               assert.equal(await page.locator('#bank input[data-unit]').count(),30);
               assert.ok(await page.locator('#next').textContent().then(t=>t.includes('Understand what a fraction means')));
               await page.locator('#resources [data-unit="LP-FRA-01"]').check();

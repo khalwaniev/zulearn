@@ -376,15 +376,53 @@
       "title": "02 · Arrays, algorithms and mathematical foundations",
       "children": [
         {
-          "id": "LP-UNIT-TT-PLAN-NUMPY",
-          "title": "NumPy Sheet — Array Creation, Indexing & Slicing, Vectorized Operations, Array Utilities",
-          "platform": "TensorTonic",
-          "url": "https://www.tensortonic.com/study-plans/numpy-basics",
-          "source_id": "UNIT-TT-PLAN-NUMPY",
-          "kind": "Study Plans & Roadmap",
-          "scope": "Array Creation, Indexing & Slicing, Vectorized Operations, Array Utilities",
-          "locator": "Study Plans & Roadmap → NumPy Sheet",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+          "title": "TensorTonic · NumPy Sheet",
+          "children": [
+            {
+              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-1",
+              "title": "Array Creation",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+              "source_id": "UNIT-TT-PLAN-NUMPY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
+              "locator": "NumPy Sheet → Array Creation",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-2",
+              "title": "Indexing & Slicing",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+              "source_id": "UNIT-TT-PLAN-NUMPY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
+              "locator": "NumPy Sheet → Indexing & Slicing",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-3",
+              "title": "Vectorized Operations",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+              "source_id": "UNIT-TT-PLAN-NUMPY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
+              "locator": "NumPy Sheet → Vectorized Operations",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-4",
+              "title": "Array Utilities",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+              "source_id": "UNIT-TT-PLAN-NUMPY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
+              "locator": "NumPy Sheet → Array Utilities",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            }
+          ]
         },
         {
           "title": "Deep-Path · Toolbox: Algorithms and Data Structures",
@@ -501,26 +539,102 @@
           "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
         },
         {
-          "id": "LP-UNIT-TT-PLAN-CALCULUS",
-          "title": "Calculus for ML — Foundations, Single-Variable Differentiation, Integration & Probability Calculus, Multivariable & Matrix Calculus",
-          "platform": "TensorTonic",
-          "url": "https://www.tensortonic.com/study-plans/math-calculus",
-          "source_id": "UNIT-TT-PLAN-CALCULUS",
-          "kind": "Study Plans & Roadmap",
-          "scope": "Foundations, Single-Variable Differentiation, Integration & Probability Calculus, Multivariable & Matrix Calculus",
-          "locator": "Study Plans & Roadmap → Calculus for ML",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+          "title": "TensorTonic · Calculus for ML",
+          "children": [
+            {
+              "id": "LP-UNIT-TT-PLAN-CALCULUS-SECTION-1",
+              "title": "Foundations",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-calculus",
+              "source_id": "UNIT-TT-PLAN-CALCULUS",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Calculus for ML.",
+              "locator": "Calculus for ML → Foundations",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-CALCULUS-SECTION-2",
+              "title": "Single-Variable Differentiation",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-calculus",
+              "source_id": "UNIT-TT-PLAN-CALCULUS",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Calculus for ML.",
+              "locator": "Calculus for ML → Single-Variable Differentiation",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-CALCULUS-SECTION-3",
+              "title": "Integration & Probability Calculus",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-calculus",
+              "source_id": "UNIT-TT-PLAN-CALCULUS",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Calculus for ML.",
+              "locator": "Calculus for ML → Integration & Probability Calculus",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-CALCULUS-SECTION-4",
+              "title": "Multivariable & Matrix Calculus",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-calculus",
+              "source_id": "UNIT-TT-PLAN-CALCULUS",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Calculus for ML.",
+              "locator": "Calculus for ML → Multivariable & Matrix Calculus",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            }
+          ]
         },
         {
-          "id": "LP-UNIT-TT-PLAN-PROBABILITY",
-          "title": "Probability & Statistics — Descriptive Statistics, Probability Fundamentals, Distributions, Sampling & CLT",
-          "platform": "TensorTonic",
-          "url": "https://www.tensortonic.com/study-plans/math-probability",
-          "source_id": "UNIT-TT-PLAN-PROBABILITY",
-          "kind": "Study Plans & Roadmap",
-          "scope": "Descriptive Statistics, Probability Fundamentals, Distributions, Sampling & CLT",
-          "locator": "Study Plans & Roadmap → Probability & Statistics",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
+          "title": "TensorTonic · Probability & Statistics",
+          "children": [
+            {
+              "id": "LP-UNIT-TT-PLAN-PROBABILITY-SECTION-1",
+              "title": "Descriptive Statistics",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-probability",
+              "source_id": "UNIT-TT-PLAN-PROBABILITY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Probability & Statistics.",
+              "locator": "Probability & Statistics → Descriptive Statistics",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-PROBABILITY-SECTION-2",
+              "title": "Probability Fundamentals",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-probability",
+              "source_id": "UNIT-TT-PLAN-PROBABILITY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Probability & Statistics.",
+              "locator": "Probability & Statistics → Probability Fundamentals",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-PROBABILITY-SECTION-3",
+              "title": "Distributions",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-probability",
+              "source_id": "UNIT-TT-PLAN-PROBABILITY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Probability & Statistics.",
+              "locator": "Probability & Statistics → Distributions",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-PROBABILITY-SECTION-4",
+              "title": "Sampling & CLT",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/math-probability",
+              "source_id": "UNIT-TT-PLAN-PROBABILITY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in Probability & Statistics.",
+              "locator": "Probability & Statistics → Sampling & CLT",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            }
+          ]
         }
       ]
     },
@@ -888,6 +1002,15 @@
           "scope": "Bounded typed enumeration, semantic equivalence, consistency and ambiguity; existing task, not a new original problem.",
           "locator": "Search ALG-SYN in linked file.",
           "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
+        },
+        {
+          "id": "LP-ARC-GUIDE",
+          "title": "ARC Prize · official guide",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/guide",
+          "kind": "selected resource",
+          "scope": "Review released tasks and rules; do not infer ARC-AGI-4 details.",
+          "evidence": "Public source locator; login access not tested."
         },
         {
           "title": "ARC-AGI · public training tasks",
@@ -1419,17 +1542,6 @@
               "kind": "selected resource",
               "scope": "One bounded attempt after planning; changing environment, finite interactions.",
               "evidence": "Public source locator; login access not tested."
-            },
-            {
-              "id": "LP-UNIT-DML-PATHS-A2286F2C9D1D",
-              "title": "Continual Learning: From Catastrophic Forgetting to Continual Pretraining — replay, regularization and sequential-task evaluation",
-              "platform": "Deep-ML",
-              "url": "https://www.deep-ml.com/paths",
-              "source_id": "UNIT-DML-PATHS-A2286F2C9D1D",
-              "kind": "Learning Paths",
-              "scope": "replay, regularization and sequential-task evaluation",
-              "locator": "Learning Paths → Continual Learning: From Catastrophic Forgetting to Continual Pretraining",
-              "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
             }
           ]
         }
@@ -1603,15 +1715,6 @@
           "url": "https://generalistgaming.org/competition/",
           "kind": "selected resource",
           "scope": "Read official rules and execute permitted public practice; check action validity, runtime and state reset.",
-          "evidence": "Public source locator; login access not tested."
-        },
-        {
-          "id": "LP-ARC-GUIDE",
-          "title": "ARC Prize · official guide",
-          "platform": "Zulearn",
-          "url": "https://arcprize.org/guide",
-          "kind": "selected resource",
-          "scope": "Review released tasks and rules; do not infer ARC-AGI-4 details.",
           "evidence": "Public source locator; login access not tested."
         }
       ]
