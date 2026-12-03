@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "authority": "Competition-directed learning path, 2026-12-03; one vertical sequence, preserve canonical IDs and historical sources.",
+  "authority": "Competition-directed learning path, 2026-12-04; one vertical sequence for GGA and ARC-AGI-4.",
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
@@ -177,6 +177,66 @@
           "locator": "Problem Bank → OpenStax 5.5 · Read thousandths"
         },
         {
+          "id": "OS-PA2-TI-3.1",
+          "title": "OpenStax 3.1 · Place signed quantities on a number line",
+          "platform": "Zulearn",
+          "url": "#problem-OS-PA2-TI-3.1",
+          "kind": "complementary problem",
+          "source_id": "OS-PA2-TI-3.1",
+          "committed_id": "OS-PA2-TI-3.1",
+          "scope": "Complete exact source activity.",
+          "evidence": "Elementary prerequisite bridge: Place signed quantities on a number line. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.1 · Place signed quantities on a number line"
+        },
+        {
+          "id": "OS-PA2-TI-3.31",
+          "title": "OpenStax 3.31 · Explain addition of a negative",
+          "platform": "Zulearn",
+          "url": "#problem-OS-PA2-TI-3.31",
+          "kind": "complementary problem",
+          "source_id": "OS-PA2-TI-3.31",
+          "committed_id": "OS-PA2-TI-3.31",
+          "scope": "Complete exact source activity.",
+          "evidence": "Elementary prerequisite bridge: Explain addition of a negative. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.31 · Explain addition of a negative"
+        },
+        {
+          "id": "OS-PA2-TI-3.65",
+          "title": "OpenStax 3.65 · Explain subtraction of a negative",
+          "platform": "Zulearn",
+          "url": "#problem-OS-PA2-TI-3.65",
+          "kind": "complementary problem",
+          "source_id": "OS-PA2-TI-3.65",
+          "committed_id": "OS-PA2-TI-3.65",
+          "scope": "Complete exact source activity.",
+          "evidence": "Elementary prerequisite bridge: Explain subtraction of a negative. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.65 · Explain subtraction of a negative"
+        },
+        {
+          "id": "OS-PA2-TI-3.93",
+          "title": "OpenStax 3.93 · Apply and explain signed multiplication",
+          "platform": "Zulearn",
+          "url": "#problem-OS-PA2-TI-3.93",
+          "kind": "complementary problem",
+          "source_id": "OS-PA2-TI-3.93",
+          "committed_id": "OS-PA2-TI-3.93",
+          "scope": "Complete exact source activity.",
+          "evidence": "Elementary prerequisite bridge: Apply and explain signed multiplication. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.93 · Apply and explain signed multiplication"
+        },
+        {
+          "id": "OS-PA2-TI-3.97",
+          "title": "OpenStax 3.97 · Apply signed division",
+          "platform": "Zulearn",
+          "url": "#problem-OS-PA2-TI-3.97",
+          "kind": "complementary problem",
+          "source_id": "OS-PA2-TI-3.97",
+          "committed_id": "OS-PA2-TI-3.97",
+          "scope": "Complete exact source activity.",
+          "evidence": "Elementary prerequisite bridge: Apply signed division. No programming or prior mastery of this operation is assumed.",
+          "locator": "Problem Bank → OpenStax 3.97 · Apply signed division"
+        },
+        {
           "id": "OS-PA2-TI-5.7",
           "title": "OpenStax 5.7 · Connect decimals to exact fractions",
           "platform": "Zulearn",
@@ -259,66 +319,6 @@
           "scope": "Complete exact source activity.",
           "evidence": "Elementary prerequisite bridge: Convert percent to a fraction. No programming or prior mastery of this operation is assumed.",
           "locator": "Problem Bank → OpenStax 6.5 · Convert percent to a fraction"
-        },
-        {
-          "id": "OS-PA2-TI-3.1",
-          "title": "OpenStax 3.1 · Place signed quantities on a number line",
-          "platform": "Zulearn",
-          "url": "#problem-OS-PA2-TI-3.1",
-          "kind": "complementary problem",
-          "source_id": "OS-PA2-TI-3.1",
-          "committed_id": "OS-PA2-TI-3.1",
-          "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Place signed quantities on a number line. No programming or prior mastery of this operation is assumed.",
-          "locator": "Problem Bank → OpenStax 3.1 · Place signed quantities on a number line"
-        },
-        {
-          "id": "OS-PA2-TI-3.31",
-          "title": "OpenStax 3.31 · Explain addition of a negative",
-          "platform": "Zulearn",
-          "url": "#problem-OS-PA2-TI-3.31",
-          "kind": "complementary problem",
-          "source_id": "OS-PA2-TI-3.31",
-          "committed_id": "OS-PA2-TI-3.31",
-          "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Explain addition of a negative. No programming or prior mastery of this operation is assumed.",
-          "locator": "Problem Bank → OpenStax 3.31 · Explain addition of a negative"
-        },
-        {
-          "id": "OS-PA2-TI-3.65",
-          "title": "OpenStax 3.65 · Explain subtraction of a negative",
-          "platform": "Zulearn",
-          "url": "#problem-OS-PA2-TI-3.65",
-          "kind": "complementary problem",
-          "source_id": "OS-PA2-TI-3.65",
-          "committed_id": "OS-PA2-TI-3.65",
-          "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Explain subtraction of a negative. No programming or prior mastery of this operation is assumed.",
-          "locator": "Problem Bank → OpenStax 3.65 · Explain subtraction of a negative"
-        },
-        {
-          "id": "OS-PA2-TI-3.93",
-          "title": "OpenStax 3.93 · Apply and explain signed multiplication",
-          "platform": "Zulearn",
-          "url": "#problem-OS-PA2-TI-3.93",
-          "kind": "complementary problem",
-          "source_id": "OS-PA2-TI-3.93",
-          "committed_id": "OS-PA2-TI-3.93",
-          "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Apply and explain signed multiplication. No programming or prior mastery of this operation is assumed.",
-          "locator": "Problem Bank → OpenStax 3.93 · Apply and explain signed multiplication"
-        },
-        {
-          "id": "OS-PA2-TI-3.97",
-          "title": "OpenStax 3.97 · Apply signed division",
-          "platform": "Zulearn",
-          "url": "#problem-OS-PA2-TI-3.97",
-          "kind": "complementary problem",
-          "source_id": "OS-PA2-TI-3.97",
-          "committed_id": "OS-PA2-TI-3.97",
-          "scope": "Complete exact source activity.",
-          "evidence": "Elementary prerequisite bridge: Apply signed division. No programming or prior mastery of this operation is assumed.",
-          "locator": "Problem Bank → OpenStax 3.97 · Apply signed division"
         },
         {
           "id": "OS-PA2-TI-2.13",
@@ -417,6 +417,26 @@
           "locator": "Problem Bank → OpenStax 2.61 · Preserve equality while solving"
         },
         {
+          "id": "LP-OS-EQUATIONS",
+          "title": "OpenStax — multiply and divide both sides",
+          "platform": "Zulearn",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/8-2-solve-equations-using-the-division-and-multiplication-properties-of-equality",
+          "locator": "Prealgebra 2e §8.2; examples and Try It",
+          "scope": "Solve equations with nonzero multipliers/divisors, check by substitution, and explain why division by zero is excluded.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-OS-ROOTS",
+          "title": "OpenStax — square roots and inequalities",
+          "platform": "Zulearn",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/5-7-simplify-and-use-square-roots",
+          "locator": "Prealgebra 2e §5.7; square root and estimate sections",
+          "scope": "Use principal square roots, compare quantities using inequalities, bound a nonsquare root between integers; explain order reversal when multiplying an inequality by a negative.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
           "id": "LP-MAT-LOG",
           "title": "Functions, exponentials and logarithms · MAT-LOG",
           "platform": "Zulearn",
@@ -492,13 +512,79 @@
           ]
         },
         {
+          "id": "LP-D003",
+          "title": "Part 01 · Data, Splits and Baselines — math, intuition and coding problems",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D003",
+          "kind": "concept",
+          "scope": "Begin with held-out splits, simple baselines, metric definitions and fit-only-on-training boundaries; complete the relevant native math, intuition and implementations as familiarity requires. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 3. Data, Splits and Baselines",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "completion_key": "LP-D003@2026-12-04"
+        },
+        {
+          "id": "LP-TT-LEAKAGE",
+          "title": "Data splits and leakage",
+          "platform": "TensorTonic",
+          "url": "https://www.tensortonic.com/ml-design/leakage",
+          "kind": "selected resource",
+          "scope": "Entity/time splits, near duplicates and fitting boundaries.",
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Data splits and leakage"
+        },
+        {
+          "id": "LP-D082",
+          "title": "Part 07 · Latency, throughput and the roofline — math and coding problems",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D082",
+          "kind": "concept",
+          "scope": "Start with elapsed latency, throughput, units, deadline slack and timing a Python/NumPy policy. Return to roofline and memory/compute bottlenecks when measuring the learned agent; complete the scoped native activities before checking. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "locator": "Deep-Path Everything → Part 7 Inference Engineering → 82. Latency, throughput and the roofline",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
+          "completion_key": "LP-D082@2026-12-04"
+        },
+        {
+          "id": "LP-GGA-EARLY-BASELINE",
+          "title": "GGA public practice — minimal perception-action baseline",
+          "platform": "Zulearn",
+          "url": "https://generalistgaming.org/competition/",
+          "scope": "Begin public experiments now: verify current permitted interface and legal actions; run a random/default policy, then a simple NumPy pixel-feature policy on one public game. Log scores, observation age and action latency. Keep a fixed development/evaluation split; no network in inference. If inaccessible, do CP-02 locally and leave this public entry unchecked until run. Continue experiments alongside learning; CNN upgrades belong later.",
+          "locator": "Competition → Kaggle Data / Code / Rules; public practice harness.",
+          "evidence": "Official real-time specification; early low-cost baseline, distinct from final four-game integration.",
+          "kind": "competition resource",
+          "completion_key": "LP-GGA-EARLY-BASELINE@2026-12-04"
+        },
+        {
+          "id": "CP-02",
+          "title": "Deadline-aware perception–action loop",
+          "platform": "Zulearn",
+          "url": "#problem-CP-02",
+          "scope": "Complete the corrected exercise using its stated learning deliverables; use fresh variants before viewing solutions.",
+          "locator": "Competition practice → CP-02",
+          "evidence": "Bounded complementary allocation; Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
+          "kind": "complementary problem",
+          "completion_key": "CP-02@2026-12-04"
+        },
+        {
+          "id": "LP-ARC3-TOOLKIT",
+          "title": "ARC-AGI-3 toolkit — local public environment interaction",
+          "platform": "Zulearn",
+          "url": "https://docs.arcprize.org/",
+          "scope": "Follow Quickstart and local/offline mode; run sample agent on two available public environments; log observation, valid action, level progress and action count. No hidden environment access.",
+          "locator": "Quickstart → local/offline toolkit and sample agent",
+          "evidence": "Official docs; exact public environment availability may vary.",
+          "kind": "competition resource"
+        },
+        {
           "id": "LP-D001",
           "title": "Part 01 · Vectors and Matrices — math, intuition and coding problems",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D001",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 1. Vectors and Matrices",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -509,7 +595,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D024",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 24. Tensor Puzzles: broadcasting fluency",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D024"
@@ -521,7 +607,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D110",
           "kind": "concept",
-          "scope": "rank, eigenvectors, orthogonality and decompositions (math and coding)",
+          "scope": "rank, eigenvectors, orthogonality and decompositions (math and coding) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 14 Toolbox: Math Drills → 110. Linear algebra drills",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -571,6 +657,16 @@
               "scope": "Complete the named section's practice and quiz in Probability & Statistics.",
               "locator": "Probability & Statistics → Distributions",
               "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-STAT110-STRATEGIC",
+              "title": "Harvard Stat 110 — conditional probability and indicator reasoning",
+              "platform": "Zulearn",
+              "url": "https://stat110.hsites.harvard.edu/strategic-practice-problems",
+              "locator": "Strategic Practice 2: conditional probability section; Strategic Practice 4: Indicator Random Variables and Linearity of Expectation, problems 1–3",
+              "scope": "Work the conditional-probability section and indicator problems before solutions; derive expected collision count and expected explored states; use Bayes updates for unknown-goal exploration. Skip equivalent drills after transfer is demonstrated.",
+              "kind": "selected resource",
+              "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
             },
             {
               "id": "LP-UNIT-TT-PLAN-PROBABILITY-SECTION-4",
@@ -640,6 +736,16 @@
       "title": "03 · Algorithms, discrete reasoning and grid abstraction",
       "children": [
         {
+          "id": "LP-MCS-PROOF",
+          "title": "MIT 6.1200J — proof and state invariants",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 01–04; Warm Up 01–04 via course menu",
+          "scope": "Logic, contradiction, induction, strong induction, casework, state machines and invariant preservation; solve warm-ups with written reasoning, then prove termination and a sound pruning invariant.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
           "id": "LP-MAT-PROOF",
           "title": "Proof, induction and counterexamples · MAT-PROOF (1, 3, 4)",
           "platform": "Zulearn",
@@ -657,10 +763,20 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D104",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 104. Arrays, strings and two pointers",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D104"
+        },
+        {
+          "id": "LP-MCS-REC",
+          "title": "MIT 6.1200J — sums, asymptotics and recurrences",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 05–07; Warm Up 05–07; historical MAT-REC and ALG-AMORT",
+          "scope": "Derive geometric sums, compare growth and solve recurrences; complete MAT-REC (1–3) and ALG-AMORT (1–4), connecting branching and amortized hashing costs.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
         },
         {
           "id": "D105",
@@ -669,7 +785,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D105",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 105. Hashing, heaps, stacks and queues",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D105"
@@ -681,7 +797,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D106",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 106. Linked lists, trees and tries",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D106"
@@ -693,10 +809,40 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D107",
           "kind": "concept",
-          "scope": "Complete this concept on provider, counting previously accepted native activities once.",
+          "scope": "Complete this concept on provider, counting previously accepted native activities once. Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 12 Toolbox: Algorithms and Data Structures → 107. Graphs, grids and dynamic programming",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
           "committed_id": "D107"
+        },
+        {
+          "id": "LP-MCS-GRAPH",
+          "title": "MIT 6.1200J — graph reasoning",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 11, 13, 14; Lecture 12 matching definition and augmenting-path idea only",
+          "scope": "Prove a connectivity/tree claim, derive DAG topological order, explain coloring and matching as constraint models; test a disconnected graph and cycle.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-MCS-COUNT",
+          "title": "MIT 6.1200J — combinatorial reasoning",
+          "platform": "Zulearn",
+          "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/lists/lecture-notes/",
+          "locator": "Lectures 15–17",
+          "scope": "Use product/sum rules, bijections, pigeonhole, inclusion-exclusion and symmetry; derive counts of bounded grid programs and distinguish raw sequences from equivalence classes.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
+        },
+        {
+          "id": "LP-ALG-SEARCH",
+          "title": "Search algorithms and sound pruning · ALG-SEARCH / ALG-VERIFY",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/364d402bbf58505a0cafbfe47a3b6e96ad0e4e35/curriculum/v1/curriculum/ALGORITHMS_TCS.md",
+          "locator": "ALG-SEARCH (1–4); ALG-VERIFY; MIT 6.006 notes BFS, DFS, Dijkstra as support",
+          "scope": "Implement BFS, DFS, uniform-cost, greedy best-first, A*, beam search and branch-and-bound on a finite weighted grid; compare to exhaustive oracle, state hashing and expansion counts. Prove a lower-bound pruning rule and give counterexamples for inadmissible heuristic, beam incompleteness and unsound state merging. Explain A* reopening; derive time/space in terms of branching/depth.",
+          "kind": "selected resource",
+          "evidence": "Bounded complementary selection; source locator and historical worksheet reviewed; no claim of exhaustive provider absence."
         },
         {
           "id": "LP-ALG-LANG",
@@ -778,10 +924,11 @@
               "title": "Typed grid-program search with held-out compositions",
               "platform": "Zulearn",
               "url": "#problem-CP-01",
-              "scope": "Complete only this exercise's specified deliverables and deterministic checks. Treat support agreement as insufficient evidence of identical query behavior; no query labels for ranking.",
+              "scope": "Complete the corrected exercise using its stated learning deliverables; use fresh variants before viewing solutions.",
               "locator": "Competition practice → CP-01",
               "evidence": "Bounded complementary allocation; D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
-              "kind": "complementary problem"
+              "kind": "complementary problem",
+              "completion_key": "CP-01@2026-12-04"
             },
             {
               "id": "LP-ARC1-TRANSFER",
@@ -801,34 +948,13 @@
       "title": "04 · Statistical learning and evaluation",
       "children": [
         {
-          "id": "LP-D003",
-          "title": "Part 01 · Data, Splits and Baselines — math, intuition and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D003",
-          "kind": "concept",
-          "scope": "math, intuition and coding problems",
-          "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 3. Data, Splits and Baselines",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-TT-LEAKAGE",
-          "title": "Data splits and leakage",
-          "platform": "TensorTonic",
-          "url": "https://www.tensortonic.com/ml-design/leakage",
-          "kind": "selected resource",
-          "scope": "Entity/time splits, near duplicates and fitting boundaries.",
-          "evidence": "Public source locator; login access not tested.",
-          "locator": "Data splits and leakage"
-        },
-        {
           "id": "LP-D002",
           "title": "Part 01 · Linear Regression — math, intuition and coding problems",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D002",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 2. Linear Regression",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -839,7 +965,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D004",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 4. Regression Metrics and Diagnosis",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -850,7 +976,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D005",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 5. Regularization and Generalization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -861,7 +987,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D007",
           "kind": "concept",
-          "scope": "paired comparisons, uncertainty and experiment design (math and problems)",
+          "scope": "paired comparisons, uncertainty and experiment design (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 7. Hypothesis Testing and Experiments",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -872,7 +998,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D008",
           "kind": "concept",
-          "scope": "posterior inference and predictive uncertainty (math and problems)",
+          "scope": "posterior inference and predictive uncertainty (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 8. Bayesian Inference",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -883,7 +1009,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D010",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 10. Logistic Regression",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -894,7 +1020,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D011",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 11. Classification Metrics: thresholds, imbalance and calibration",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -905,7 +1031,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D015",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 15. Information Theory",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -926,7 +1052,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D019",
           "kind": "concept",
-          "scope": "clustering and mixture models (math and problems)",
+          "scope": "clustering and mixture models (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 19. Clustering and Mixture Models",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         }
@@ -942,7 +1068,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D025",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 25. Neurons, Activations and Backprop",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -953,7 +1079,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D026",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 26. Training an MLP: initialization, parameters and convergence",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -975,7 +1101,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D027",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 27. PyTorch: tensors, autograd and modules",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -986,7 +1112,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D029",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 29. Optimizers and Learning-Rate Schedules",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -997,7 +1123,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D030",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 30. Normalization Layers",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1008,7 +1134,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D031",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 31. Regularization and Losses for Deep Nets",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1019,19 +1145,8 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D032",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 32. Training Mechanics: precision, checkpointing, data loading",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-D042",
-          "title": "Part 02 · Softmax in finite precision: collapse, cancellation and grokking — math, intuition and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D042",
-          "kind": "concept",
-          "scope": "math, intuition and coding problems",
-          "locator": "Deep-Path Everything → Part 2 Deep Learning → 42. Softmax in finite precision: collapse, cancellation and grokking",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
@@ -1041,7 +1156,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D034",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 34. Classical Computer Vision: filters, features and geometry",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1063,7 +1178,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D033",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 33. Convolutional Networks and Computer Vision",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1089,33 +1204,13 @@
           "locator": "Train a Tiny CNN Image Classifier"
         },
         {
-          "id": "CP-02",
-          "title": "Deadline-aware perception–action loop",
-          "platform": "Zulearn",
-          "url": "#problem-CP-02",
-          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
-          "locator": "Competition practice → CP-02",
-          "evidence": "Bounded complementary allocation; Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
-          "kind": "complementary problem"
-        },
-        {
-          "id": "LP-GGA-EARLY-BASELINE",
-          "title": "GGA public practice — minimal perception-action baseline",
-          "platform": "Zulearn",
-          "url": "https://generalistgaming.org/competition/",
-          "scope": "Start competition experiments now, in parallel with remaining learning. Follow the actual Kaggle permitted interface; on one public game run legal random/default and simple pixel-feature policy, logging score, observation age and action latency. No network in inference. If the harness is inaccessible, record the blocker and do CP-02 locally; do not mark public replay completed until executed.",
-          "locator": "Competition → Kaggle Data / Code / Rules; public practice harness.",
-          "evidence": "Official real-time specification; early low-cost baseline, distinct from final four-game integration.",
-          "kind": "competition resource"
-        },
-        {
           "id": "LP-D035",
           "title": "Part 02 · Object Detection and Segmentation — math, intuition and coding problems",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D035",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 35. Object Detection and Segmentation",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1126,7 +1221,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D039",
           "kind": "concept",
-          "scope": "autoencoders and contrastive representation learning only",
+          "scope": "autoencoders and contrastive representation learning only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 39. Autoencoders, GANs and Contrastive Learning",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1137,7 +1232,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D040",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 40. Learning with Fewer Labels",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1173,7 +1268,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D069",
           "kind": "concept",
-          "scope": "math, intuition and coding problems; non-gambling examples only",
+          "scope": "math, intuition and coding problems; non-gambling examples only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 69. Bandits",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1184,7 +1279,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D070",
           "kind": "concept",
-          "scope": "math, intuition and coding problems; non-gambling examples only",
+          "scope": "math, intuition and coding problems; non-gambling examples only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 70. MDPs and dynamic programming",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1206,7 +1301,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D071",
           "kind": "concept",
-          "scope": "math, intuition and coding problems; non-gambling examples only",
+          "scope": "math, intuition and coding problems; non-gambling examples only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 71. Monte Carlo and temporal-difference learning",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1228,7 +1323,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D072",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 72. n-step Methods and Eligibility Traces",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1239,7 +1334,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D073",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 73. Function Approximation: semi-gradient TD, tile coding, the deadly triad",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1261,7 +1356,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D074",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 74. Planning and Dyna",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1272,7 +1367,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D075",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 75. Policy Gradients and Actor-Critic",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1294,7 +1389,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D078",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 78. RL systems, environments and sim-to-real",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1333,10 +1428,11 @@
           "title": "Unknown-goal exploration and belief-state planning",
           "platform": "Zulearn",
           "url": "#problem-CP-03",
-          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "scope": "Complete the corrected exercise using its stated learning deliverables; use fresh variants before viewing solutions.",
           "locator": "Competition practice → CP-03",
           "evidence": "Bounded complementary allocation; D070/D074 cover known reward/MDP and Dyna, BALD pool-based labels, changing maze known goal. The distinct task is inferring an unannounced goal from irreversible probe outcomes and planning with partial observations.",
-          "kind": "complementary problem"
+          "kind": "complementary problem",
+          "completion_key": "CP-03@2026-12-04"
         },
         {
           "id": "LP-D076",
@@ -1345,7 +1441,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D076",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 76. Deep RL: DQN, replay, options and beyond",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1378,7 +1474,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D077",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 5 Reinforcement Learning (Sutton and Barto) → 77. Games, search and self-play",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1412,16 +1508,6 @@
           "scope": "Joint state and action transform with pass fixed.",
           "evidence": "Public source locator; login access not tested.",
           "locator": "Build AlphaGo from Scratch · Apply a Dihedral Go Symmetry"
-        },
-        {
-          "id": "LP-ARC3-TOOLKIT",
-          "title": "ARC-AGI-3 toolkit — local public environment interaction",
-          "platform": "Zulearn",
-          "url": "https://docs.arcprize.org/",
-          "scope": "Follow Quickstart and local/offline mode; run sample agent on two available public environments; log observation, valid action, level progress and action count. No hidden environment access.",
-          "locator": "Quickstart → local/offline toolkit and sample agent",
-          "evidence": "Official docs; exact public environment availability may vary.",
-          "kind": "competition resource"
         }
       ]
     },
@@ -1435,7 +1521,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D036",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 36. Recurrent Networks and Sequences",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1467,7 +1553,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D037",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 37. Attention",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1498,7 +1584,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D038",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 38. The Transformer Block: positions, feed-forward, residuals",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1509,7 +1595,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D043",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 43. Tokenization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1520,7 +1606,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D044",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 44. Token embeddings and next-token data",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1531,7 +1617,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D045",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 45. First language models: bigram, MLP and perplexity",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1542,7 +1628,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D046",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 46. Build a GPT",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1553,7 +1639,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D047",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 47. Decoding and sampling",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1564,19 +1650,8 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D048",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 48. Positions and long context",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-D049",
-          "title": "Part 03 · Efficient attention and hybrid architectures — efficient attention and bounded context (math and coding problems)",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D049",
-          "kind": "concept",
-          "scope": "efficient attention and bounded context (math and coding problems)",
-          "locator": "Deep-Path Everything → Part 3 Large Language Models → 49. Efficient attention and hybrid architectures",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
@@ -1586,8 +1661,19 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D066",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 66. Vision-language and multimodal models",
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+        },
+        {
+          "id": "LP-D057",
+          "title": "Part 03 · Evaluating LLMs — held-out evaluation and exact-output scoring only",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D057",
+          "kind": "concept",
+          "scope": "held-out evaluation and exact-output scoring only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+          "locator": "Deep-Path Everything → Part 3 Large Language Models → 57. Evaluating LLMs",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
@@ -1597,7 +1683,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D059",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 59. LLM Agents and Tool Use",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1623,7 +1709,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D068",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 4 Generative Modeling: Diffusion and World Models → 68. Video, world models and latent actions",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1656,7 +1742,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D054",
           "kind": "concept",
-          "scope": "parameter-efficient adaptation only",
+          "scope": "parameter-efficient adaptation only Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 54. Supervised fine-tuning and PEFT",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1705,10 +1791,11 @@
           "title": "Leakage-safe task adaptation and matched-budget evaluation",
           "platform": "Zulearn",
           "url": "#problem-CP-05",
-          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "scope": "Complete the corrected exercise using its stated learning deliverables; use fresh variants before viewing solutions.",
           "locator": "Competition practice → CP-05",
           "evidence": "Bounded complementary allocation; MAML 1877 is exact linear meta-gradient, D054 PEFT mechanics; NVARC/TTT give ARC-specific adaptation. Distinct task: run task-local support-only updates, inverse augmentation, two unique ranked guesses and reset on held-out families with equal time/candidate budgets.",
-          "kind": "complementary problem"
+          "kind": "complementary problem",
+          "completion_key": "CP-05@2026-12-04"
         },
         {
           "id": "LP-D061",
@@ -1717,7 +1804,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D061",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 61. Continual learning",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1746,10 +1833,11 @@
           "title": "Cross-episode memory transfer without task leakage",
           "platform": "Zulearn",
           "url": "#problem-CP-04",
-          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "scope": "Complete the corrected exercise using its stated learning deliverables; use fresh variants before viewing solutions.",
           "locator": "Competition practice → CP-04",
           "evidence": "Bounded complementary allocation; Matching Networks 1878 handles labeled support/query, ReAct state carries a trajectory, D061 covers continual learning. Distinct requirement: verified reusable rule memory across tasks, conflicting rule invalidation and bounded retrieval under novel composition.",
-          "kind": "complementary problem"
+          "kind": "complementary problem",
+          "completion_key": "CP-04@2026-12-04"
         },
         {
           "id": "LP-LAB-MAZE",
@@ -1773,7 +1861,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D079",
           "kind": "concept",
-          "scope": "math and coding problems",
+          "scope": "math and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 6 Graph Neural Networks → 79. Graphs as matrices",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1784,7 +1872,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D062",
           "kind": "concept",
-          "scope": "math and coding problems",
+          "scope": "math and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 62. Research architectures: looped, latent and recurrent-depth transformers",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1810,28 +1898,6 @@
           "kind": "competition resource"
         },
         {
-          "id": "LP-D063",
-          "title": "Part 03 · Lattice deduction transformers — math and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D063",
-          "kind": "concept",
-          "scope": "math and coding problems",
-          "locator": "Deep-Path Everything → Part 3 Large Language Models → 63. Lattice deduction transformers",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-UNIT-DML-PROJECTS-99F7428ED762",
-          "title": "Lattice Deduction Transformer from Scratch",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/projects",
-          "source_id": "UNIT-DML-PROJECTS-99F7428ED762",
-          "kind": "Projects",
-          "scope": "Complete the named resource on provider.",
-          "locator": "Projects → Lattice Deduction Transformer from Scratch",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
-        },
-        {
           "id": "LP-SOAR",
           "title": "SOAR — evolutionary program synthesis with execution feedback",
           "platform": "Zulearn",
@@ -1842,57 +1908,13 @@
           "kind": "competition resource"
         },
         {
-          "id": "LP-D057",
-          "title": "Part 03 · Evaluating LLMs — held-out evaluation and exact-output scoring only",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D057",
-          "kind": "concept",
-          "scope": "held-out evaluation and exact-output scoring only",
-          "locator": "Deep-Path Everything → Part 3 Large Language Models → 57. Evaluating LLMs",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-D056",
-          "title": "Part 03 · RL for LLMs: PPO, GRPO and beyond — GRPO, verifier-based rewards and credit assignment only",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D056",
-          "kind": "concept",
-          "scope": "GRPO, verifier-based rewards and credit assignment only",
-          "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
-          "id": "LP-UNIT-DML-PROJECTS-2C18D3690405",
-          "title": "RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/projects",
-          "source_id": "UNIT-DML-PROJECTS-2C18D3690405",
-          "kind": "Projects",
-          "scope": "Complete the named resource on provider.",
-          "locator": "Projects → RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
-          "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable."
-        },
-        {
-          "id": "LP-D082",
-          "title": "Part 07 · Latency, throughput and the roofline — math and coding problems",
-          "platform": "Deep-ML",
-          "url": "https://www.deep-ml.com/deep-path",
-          "source_id": "D082",
-          "kind": "concept",
-          "scope": "math and coding problems",
-          "locator": "Deep-Path Everything → Part 7 Inference Engineering → 82. Latency, throughput and the roofline",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
-        },
-        {
           "id": "LP-D083",
           "title": "Part 07 · KV cache, paging, batching and scheduling — math and coding problems",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D083",
           "kind": "concept",
-          "scope": "math and coding problems",
+          "scope": "math and coding problems Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 83. KV cache, paging, batching and scheduling",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1903,7 +1925,7 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D085",
           "kind": "concept",
-          "scope": "quantization error and memory/latency trade-offs (math and problems)",
+          "scope": "quantization error and memory/latency trade-offs (math and problems) Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 85. Quantization",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
@@ -1912,10 +1934,11 @@
           "title": "Offline single-device policy budget and fallback",
           "platform": "Zulearn",
           "url": "#problem-CP-06",
-          "scope": "Complete only this exercise's specified deliverables and deterministic checks.",
+          "scope": "Complete the corrected exercise using its stated learning deliverables; use fresh variants before viewing solutions.",
           "locator": "Competition practice → CP-06",
           "evidence": "Bounded complementary allocation; D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
-          "kind": "complementary problem"
+          "kind": "complementary problem",
+          "completion_key": "CP-06@2026-12-04"
         }
       ]
     },
@@ -2265,9 +2288,9 @@
       "purpose": "Typed grid-program search with held-out compositions",
       "evidence": "D107 covers graphs/DP; ALG-SYN covers bounded typed expression search; Icecuber covers grid DSL. The new demand is grid-object execution, signature deduplication and held-out composed transformation under identical execution budgets, not another BFS/AST exercise.",
       "source_id": "COMPETITION-PRACTICE-2026-12-03",
-      "problem": "Implement grid transformations on rectangular integer arrays: rotate90 (clockwise), reflect_horizontal (reverse columns), recolor(1→2), crop_nonzero (minimal bounding box, empty input stays unchanged). Define a typed grammar of at most 3 primitives, lexicographic order, identity included. Enumerate breadth-first and heuristic priority (training-cell mismatch then length), cache signatures across *all* support inputs, but retain distinct candidates if they agree only on support and disagree on query. Freeze a 50-execution budget per method, including cache-miss executions; never use query outputs to rank. Fit two support pairs generated by applying rotate90 then recolor to [[1,0,0],[0,1,0]] and [[0,1],[1,1],[0,0]]; query [[1,0],[0,0],[1,1]]. Use a separate family with reflect_horizontal then crop_nonzero, not included when tuning heuristics. Its support inputs are [[0,0,0],[0,1,0],[0,0,0]] and [[0,0,1],[0,1,1],[0,0,0]], and query is [[0,0,0,0],[0,0,1,1],[0,0,1,0]]; generate support outputs from that composition and keep query output hidden until ranking. Report exact support consistency, unique query outputs, elapsed time and rank of truth after revealing query output. Compare equal budgets; if signature pruning loses a valid query candidate, document the counterexample. Do not assume heuristic completeness or perfect generalization.",
-      "hint": "Use a priority queue and distinguish syntactic programs from observational equivalence; count actual executions.",
-      "solution": "The first query gives [[2,0,2],[2,0,0]]. A support-only cache is unsound for distinct query predictions; retain query-output distinctions without using labels. BFS is complete only within its finite grammar if the budget permits; heuristic search is not guaranteed to rank truth first."
+      "problem": "Implement deterministic typed Grid→Grid primitives rotate90 clockwise, reflect_horizontal (reverse columns), recolor(1→2), crop_nonzero (empty unchanged). Enumerate identity and sequences up to length 3, fixed lexicographic primitive order. Compare BFS and mismatch-priority search; mismatch = Hamming distance for equal shapes, otherwise max(target cells, actual cells)+1. Count one budget unit for every attempted primitive application to one concrete input on a cache miss, including shape mismatches or failed applications; identity, cache hits and pure comparisons cost zero units but log all hits, misses and comparisons. Budget 50 support/query primitive misses total per method; reserve query execution capacity before admitting a candidate; stop before exceeding budget, report incomplete candidates. Cache keyed by primitive, typed input shape/content and parameters. Support-compatible does not mean semantically equivalent: merge continuation nodes only if type, full intermediate outputs on all visible support AND query inputs, remaining depth and any grammar/history constraints match; retain deterministic representative and preserve distinct query predictions. Never inspect query labels until predictions and ranking frozen. Worked fixture: support inputs [[1,0,0],[0,1,0]]→[[0,2],[2,0],[0,0]] and [[0,1],[1,1],[0,0]]→[[0,2,0],[0,2,2]]; query [[1,0],[0,0],[1,1]]. Rank support-consistent candidates by fixed length/lexicographic order. Report support coverage, unique query outputs, rank after reveal, runtime and budget. Fresh assessment: have a separate tutor create a new bounded grammar task and retain its generating program/query label privately; receive only support pairs and query input, freeze candidate log before requesting reveal. Do not use the worked generating rule as a held-out test. Extend by inventing one safe pruning invariant and falsifying it on exhaustive tiny instances.",
+      "hint": "Cache primitive transitions, not support agreement. Include remaining depth in a continuation-state equivalence key.",
+      "solution": "Worked target is rotate90 then recolor; first query output [[2,0,2],[2,0,0]]. All support outputs above follow that composition. A continuation merge is valid for this deterministic grammar only when every continuation allowed in either state is allowed in the other and receives identical inputs; this does not imply equivalence on arbitrary grids. A mismatched shape still consumes a primitive miss. No fixed rank is promised under a finite budget."
     },
     {
       "id": "CP-02",
@@ -2278,9 +2301,9 @@
       "purpose": "Deadline-aware perception–action loop",
       "evidence": "Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
       "source_id": "COMPETITION-PRACTICE-2026-12-03",
-      "problem": "Simulate an environment that advances at fixed times independently of inference. Frames arrive at t=0, 50, 100, 150 ms; frame IDs 0–3, actions RIGHT, LEFT, RIGHT, LEFT are correct respectively. Inference durations are 80, 10, 80, 10 ms; one inference worker; result is valid only while its original frame is current, deadline next frame (final deadline 200 ms). Compare FIFO to newest-frame-only scheduling; at idle process latest arrived frame, dropping queued obsolete frames. On a missed deadline, use a separate fixed NOOP fallback; never dispatch a stale action. Simulate timestamps without sleep; record all dispatch times, stale rejects, NOOPs and correct actions per frame. Add a burst of 5 frames while worker busy and show newest-frame selection drops queued older frames. Then measure real wall-clock p50/p95 on your permitted practice harness; distinguish simulation from hardware timing.",
-      "hint": "Draw a timeline of worker completion and frame arrival events before writing the event loop.",
-      "solution": "Completions at 80 and 180 ms are stale; 90 and 190 ms are timely. FIFO and newest-only match on the first four frames; the burst exposes queue differences. NOOP at missed deadlines."
+      "problem": "Simulate one nonpreemptive worker; frame arrivals [0,50,100,150] ms, durations [80,10,80,10], correct actions [RIGHT,LEFT,RIGHT,LEFT]; final deadline 200. At each timestamp process old-frame deadlines (dispatch legal NOOP once if no timely action), then arrivals, then completions, then start next job. A result must finish strictly before its frame's next arrival/final deadline and dispatch at completion only once; a completion exactly at deadline is stale. Compare FIFO vs newest-frame-only (replace queued frames on arrivals, never cancel running work). Record dispatch times, stale rejects and discarded queued frames. Burst fixture arrivals [0,10,20,30,40], durations [35,5,5,5,5], final deadline 50; same event ordering, correct action RIGHT for every frame. Compare scheduler traces and timely counts. Synthetic parameters are not official GGA requirements. After running a legal default/random public policy, measure wall-clock latency p50/p95 on the actual permitted harness, logging frame age and deadline misses separately.",
+      "hint": "At 35 ms in the burst the active frame is 3; FIFO starts frame 1 while newest-only starts frame 3.",
+      "solution": "First trace: stale completions at 80,180; timely at 90,190; fallback at 50,150. Burst FIFO starts 0,1,2,3,4; completions 35,40,45,50,55, all stale, 5 fallbacks. Newest-only starts 0,3,4; completions 35,40,45; frame 3 completion ties its deadline and is stale, frame 4 timely at 45; 4 fallbacks. Frame 1 and 2 are dropped. Count stale completions even after final deadline, but dispatch no action then."
     },
     {
       "id": "CP-03",
@@ -2291,9 +2314,9 @@
       "purpose": "Unknown-goal exploration and belief-state planning",
       "evidence": "D070/D074 cover known reward/MDP and Dyna, BALD pool-based labels, changing maze known goal. The distinct task is inferring an unannounced goal from irreversible probe outcomes and planning with partial observations.",
       "source_id": "COMPETITION-PRACTICE-2026-12-03",
-      "problem": "Four hidden worlds equiprobable: (rule R or S, goal red or blue). Observation starts identical. Action probe_rule returns R/S; probe_goal returns red/blue, each costs one action; press_red/blue succeeds only if color equals hidden goal AND the rule-specific switch was set; set_R/S sets that switch, wrong switch has no effect. All actions consume one step, wrong press terminates failure, no privileged state. Construct posterior over four worlds, use entropy reduction and a belief-conditioned planner; compare random valid actions at the same four-action budget (all four worlds and fixed seeds 0–99). Now swap observation symbols on a held-out variant; learn mapping by allowed observations rather than hard-code hidden state. Record action counts, success, loops and failures. This is a toy goal-inference fixture, not evidence of ARC leaderboard performance.",
-      "hint": "Represent hidden hypotheses as a four-element distribution; condition on probe observations.",
-      "solution": "Entropy starts at 2 bits, then 1 and 0 after the two probes. Probe rule, probe goal, set the indicated switch, press the inferred color: four actions solve every world."
+      "problem": "Four equiprobable hidden worlds (rule R/S, goal red/blue). probe_rule and probe_goal reveal one hidden bit each, set_R/S sets the correct switch only, press_red/blue succeeds only with correct switch and goal; wrong press terminates, all actions cost one. No privileged state. Derive Bayesian belief, entropy reduction and information gained per action; compare random legal policy over all worlds and seeds 0–99 with budget 4. Unknown-symbol variant: two independent unknown binary permutations map actual rule/goal to observation symbols. Without calibration, prove observational non-identifiability for probe-only histories. Add calibrate_rule_R and calibrate_goal_red actions that return encoded symbols for known reference R/red without setting switch or revealing hidden world; each costs one. Budget 6, compare calibrated policy to random at same budget over all 16 joint worlds/mappings. Explain why probing a known bit twice adds zero information and when combining calibration and probe is useful.",
+      "hint": "Track hypotheses over world AND mappings. Calibration plus a probe resolves one true bit; either alone leaves it ambiguous.",
+      "solution": "Original entropy 2→1→0; two probes, correct set, correct press succeed in 4. Unknown mappings add two bits (16 equiprobable hypotheses). Rule calibration, rule probe, goal calibration, goal probe reduce entropy by one bit each; set then press succeeds in 6. With probe-only histories flipping a hidden bit and its mapping leaves observations unchanged; identification is impossible without another informative observation/action."
     },
     {
       "id": "CP-05",
@@ -2304,9 +2327,9 @@
       "purpose": "Leakage-safe task adaptation and matched-budget evaluation",
       "evidence": "MAML 1877 is exact linear meta-gradient, D054 PEFT mechanics; NVARC/TTT give ARC-specific adaptation. Distinct task: run task-local support-only updates, inverse augmentation, two unique ranked guesses and reset on held-out families with equal time/candidate budgets.",
       "source_id": "COMPETITION-PRACTICE-2026-12-03",
-      "problem": "Make 12 deterministic synthetic grid tasks on 3×3 grids with color permutations and rotations; reserve a disjoint composition family for evaluation before tuning. Train a small PyTorch classifier to predict one of the known transformation programs from demonstrations; compare frozen inference, task-local support-only fine-tuning (leave one support pair out per update), and augmentation with inverse transform of predictions. Use the same wall-clock cap and max candidate count; report training and inference costs separately. Each task starts from the same frozen checkpoint; only its own support labels may update weights; store a checkpoint hash before/after reset. Select at most two distinct predicted output grids by support-consistency and fixed tie rule, never query correctness. Unit checks: rotation270(rotation90(grid)) must equal grid; duplicate predicted grids count as one attempt; changing hidden query labels cannot change candidates; reset restores exact base parameters. Record held-out pass@1/pass@2 and paired errors; disclose synthetic task limitations. No mandated gain.",
-      "hint": "Define the task split and checkpoint reset before training; inverse-map augmented predictions.",
-      "solution": "Check inverse rotation identity, distinct output counting, invariance to hidden labels and exact reset hash. Compare held-out pass@1/pass@2 at equal budgets; improvement is an empirical outcome."
+      "problem": "Generate synthetic 3×3 grid tasks, with primitive tokens for rotations and color permutations, a bounded compositional decoder that can emit novel sequences, and fixed predeclared train/dev/evaluation families. Include known-program and held-out novel-composition cohorts; first verify oracle representability separately by enumerating allowed sequences. Compare frozen model, support-only local adaptation, and support-only adaptation with inverse-mapped augmentation; supervise only observable support input/output consistency (e.g. differentiable output loss or enumerated consistent-program marginal likelihood), never hidden generating program IDs or query labels. Training prior may use labeled synthetic training tasks, but evaluation adaptation must not. Leave one support pair out for local selection if sufficient support; freeze tie order, output up to two distinct grids, use identical candidate limits, wall-clock caps and accounting for augmentation/update costs. Restore base state_dict (parameters AND buffers), optimizer state, Python/NumPy/PyTorch CPU/CUDA RNG states when used, and train/eval mode before each arm/task; record exact reset equality, isolate task-specific randomness by seed. Use independent fresh families from a separate evaluator after tuning; log pass@1/pass@2 by cohort, oracle coverage, paired differences and costs. No forced gain.",
+      "hint": "A classifier over known whole programs cannot establish novel-composition adaptation; a token decoder can represent unseen compositions, but oracle coverage must still be checked.",
+      "solution": "Verify inverse rotation round-trip, unique guesses, hidden-label invariance of generation/selection, and exact equality of restored model buffers/parameters, optimizer and relevant RNG/mode. Report expressivity failures separately from adaptation failures. Empirical accuracy is not predetermined."
     },
     {
       "id": "CP-04",
@@ -2317,9 +2340,9 @@
       "purpose": "Cross-episode memory transfer without task leakage",
       "evidence": "Matching Networks 1878 handles labeled support/query, ReAct state carries a trajectory, D061 covers continual learning. Distinct requirement: verified reusable rule memory across tasks, conflicting rule invalidation and bounded retrieval under novel composition.",
       "source_id": "COMPETITION-PRACTICE-2026-12-03",
-      "problem": "Use the CP-01 primitives. Build a memory of at most 4 verified reusable rules, storing typed rule, provenance task ID, support-consistency evidence and contradictions. Train on independently generated rotate/recolor/reflect single-rule and two-rule tasks; withhold combinations rotate→reflect and reflect→recolor until evaluation. Candidate budget 30 executions per task, same seeds and support/query for cold search, raw trajectory retrieval and abstraction retrieval. Reset per-task temporary state; keep only verified rule records across task boundaries. Inject a false recolor rule (1→3) and show contradiction against support invalidates it before ranking. Test two different query grids with identical training signatures to avoid treating support agreement as query proof. Report held-out exact outputs, budget and incorrect retrievals; no query-label feedback before scoring. Completion is implementation plus paired results, not a required positive gain.",
-      "hint": "Separate persistent verified rules from per-task state; log contradictory support examples.",
-      "solution": "Reject recolor(1→3) on a support pair that requires color 2. A support signature alone does not certify query equivalence; record both distinct query predictions. No fixed empirical gain is required."
+      "problem": "Build memory capacity 4 typed reusable primitives or context-conditioned rules, provenance and evidence status; keep task-local candidate hypotheses separate. Use CP-01 primitives and accounting; compare cold, raw retrieval and abstraction retrieval with matched 30 primitive-miss budgets, fixed task order and seeds, held-out compositions rotate→reflect and reflect→recolor. Only prior training feedback explicitly allowed by the actual benchmark may update persistent memory; for synthetic training use revealed training labels after scoring; evaluation uses support only and freezes persistent writes unless official rules explicitly authorize observable feedback. Support agreement is task-local, not universal proof. On contradiction, reject current hypothesis locally; retain a valid primitive or context-dependent rule globally unless its stated applicability is falsified. Example: support input [[0,1,0]]→[[0,2,0]], programs recolor and reflect_horizontal→recolor agree; query input [[1,0,0]] gives distinct predictions. Inject recolor(1→3); reject for this task, not universally. Log retrieval, evidence, misses, exact outputs and transfer failures.",
+      "hint": "Separate primitive semantics, rule applicability, and task-local compatibility.",
+      "solution": "Example query outputs are [[2,0,0]] and [[0,0,2]]. Support signatures coincide, so merging them loses a possible query prediction. The 1→3 rule fails this support but may be valid in another context; global deletion requires evidence against the global claim. No empirical gain is required."
     },
     {
       "id": "CP-06",
@@ -2330,9 +2353,9 @@
       "purpose": "Offline single-device policy budget and fallback",
       "evidence": "D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
       "source_id": "COMPETITION-PRACTICE-2026-12-03",
-      "problem": "Replay one fixed timestamped observation trace from your synthetic loop or permitted GGA practice. Compare a fast policy, a slower planning policy and a two-tier scheduler that calls the slow policy only with sufficient deadline slack; identical observations and permitted actions, no network, one GPU at most. Use CP-02 stale-result rejection and bounded memory; run at least 3 repeats with fixed seeds. Measure p50/p95 latency, misses, dropped/stale actions, normalized task reward, peak allocated/reserved GPU memory (or CPU RSS if CPU-only). For a deterministic simulated test, determine the schedule for slack [20, 80, 10] ms and predicted slow cost 50 ms + 5 ms margin. If no timely decision, fallback is legal NOOP or explicitly allowed default; do not dispatch stale action. Report actual device and offline evidence, compare reward/latency under equal wall time, and document failures; no forced use of speculative decoding or new framework.",
-      "hint": "Estimate cost before scheduling; reserve a deadline margin and reject stale results.",
-      "solution": "Given slack [20,80,10] ms and required 55 ms, choose [fast,slow,fast]. Reject late actions, record fallback and report measured hardware latency separately from simulation."
+      "problem": "Separate open-loop fixed observation trace benchmarking (latency p50/p95, deadlines, stale rejects, memory RSS or peak allocated/reserved VRAM, no reward comparison) from closed-loop policy evaluation using actual synthetic or permitted public environment interaction with fixed seeds and equal episode limits. Compare fast, slow and two-tier policies; single device, offline, same legal actions. Use CP-02 strict deadline, dispatch once, legal fallback at deadline if none timely; never stale actions. Synthetic scheduling: at decision start remaining slack [20,80,10] ms, fast duration 12 ms, slow duration 50 ms, safety margin 5 ms. Choose slow only if slow duration + margin < slack; else fast only if fast duration + margin < slack; otherwise reserve fallback. If predicted slow overrun, no extra attempt unless actual remaining slack permits; define worker and dispatch accounting. Repeat fixed trace and closed-loop separately, report device and actual latency distributions; compare reward only from executed closed-loop actions, including fallback effects and state divergence.",
+      "hint": "Reserve budget for the fast policy too. A trace generated by another policy cannot supply counterfactual rewards.",
+      "solution": "Schedule fast, slow, fallback. Timely simulated dispatch at relative times 12 and 50; fallback at 10 for third decision. Strict slack comparison avoids equality tie. Trace metrics are valid open-loop; reward estimates require environment transitions from each policy's own executed actions."
     }
   ],
   "limits": [
@@ -2340,6 +2363,9 @@
     "No arbitrary target resource count. Project implementations are separated from Deep-Path math/puzzles/coding to avoid repeating entire projects; common underlying tasks still count once on provider.",
     "Bank uses only prior confirmed complementary elementary source activities; advanced worksheet and official ARC practice are path references, not falsely certified exclusive bank gaps.",
     "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed.",
-    "New complementary problems are bounded competition-specific integrations after inspected provider contracts; no claim of exhaustive provider absence. Full ARC-AGI-3 2026 results announced Dec 4; ARC-AGI-4 rules unknown."
+    "New complementary problems are bounded competition-specific integrations after inspected provider contracts; no claim of exhaustive provider absence. Full ARC-AGI-3 2026 results announced Dec 4; ARC-AGI-4 rules unknown.",
+    "Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
+    "No ARC Prize 2026 final winners verified at inspection; ARC-AGI-4 specifications unknown.",
+    "AoPS introductory §§2.2–2.5, 3.4 and intermediate §§4.4–4.6, 5.2–5.4, 10.2–10.3 inspected at contents level; defer as duplicate/paid alternatives to active MIT and original search exercises. MathNet exact accessible problem not verified; no whole archive assigned."
   ]
 }
