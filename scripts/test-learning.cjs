@@ -6,7 +6,7 @@ const crypto = require('node:crypto');
 const cp = require('node:child_process');
 const M = require('../docs/model.js');
 const {loadData} = require('./progress-batch.cjs');
-const d = loadData(), BASE = '0dd9efc2960ece62712b2df753663197ee7934ac';
+const d = loadData({historical:true}), BASE = '0dd9efc2960ece62712b2df753663197ee7934ac';
 const read = file => JSON.parse(fs.readFileSync(file,'utf8'));
 const baseline = file => cp.execFileSync('git',['show',BASE+':'+file],{maxBuffer:8*1024*1024});
 let assertions = 0;

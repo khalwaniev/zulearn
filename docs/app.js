@@ -37,7 +37,9 @@ function branchRow(b) {
   if (checked) metadata.push(pending ? 'Completion staged' : 'Completed · committed');
   else if (pending) metadata.push('Change staged');
   let controls = '';
-  if (b.trackable && s.selected) controls = '<label class="complete-control" title="' + esc('Stage self-reported completion: ' + b.title) + '"><span class="visually-hidden">Complete ' + esc(b.title) + '</span><input type="checkbox" data-unit="' + esc(b.id) + '" aria-label="' + esc('Complete ' + b.title) + '"' + (checked ? ' checked' : '') + '></label>';
+  const archived=!!data.priority?.competition && !b.id.startsWith('UNIT-COMP-');
+  if (archived) controls='<span class="fine">Archived scope</span>';
+  else if (b.trackable && s.selected) controls = '<label class="complete-control" title="' + esc('Stage self-reported completion: ' + b.title) + '"><span class="visually-hidden">Complete ' + esc(b.title) + '</span><input type="checkbox" data-unit="' + esc(b.id) + '" aria-label="' + esc('Complete ' + b.title) + '"' + (checked ? ' checked' : '') + '></label>';
   else if (b.trackable) controls = '<button type="button" class="link-button" data-select="' + esc(b.id) + '" aria-label="' + esc('Select ' + b.title) + '">Select</button>';
   else controls = link('#item-' + b.id, 'Review set', 'provider-link');
   return '<article class="branch" id="branch-' + esc(b.id) + '" data-branch="' + esc(b.id) + '"><div class="branch-top"><div class="branch-copy"><h3>' +
@@ -45,8 +47,8 @@ function branchRow(b) {
     '<details class="branch-details" id="scope-' + esc(b.id) + '"><summary>Scope & source</summary><div class="branch-detail-content"><p class="scope-label">' + esc(scopeLabel(s.scope_mode)) + '</p><p>' + esc(s.scope) + '</p>' + (b.note ? '<p>' + esc(b.note) + '</p>' : '') +
     '<p>' + link(b.url || b.source_url, b.url ? 'Open resource' : b.source_url.startsWith('#') ? 'Open Problem Bank' : 'Open provider category · individual URL unavailable') + '</p>' + contents(b) +
     (b.provider_sections ? '<p class="fine">Full provider plan: ' + b.provider_sections.length + ' chapters. Their individual tasks remain informational; this selection does not complete them.</p>' : '') +
-    (s.selected && b.selection !== 'primary' ? '<button type="button" class="link-button" data-remove="' + esc(b.id) + '">Remove from selected learning</button>' : '') +
-    (committed ? '<p class="fine">This records the branch’s reported scope. It does not mark any constituent activity complete or establish independent mastery.</p>' : '') + '</div></details>' + selectionForm(b) + '</article>';
+    (!archived && s.selected && b.selection !== 'primary' ? '<button type="button" class="link-button" data-remove="' + esc(b.id) + '">Remove from selected learning</button>' : '') +
+    (committed ? '<p class="fine">This records the branch’s reported scope. It does not mark any constituent activity complete or establish independent mastery.</p>' : '') + '</div></details>' + (archived?'':selectionForm(b)) + '</article>';
 }
 function category(c) {
   let matches = c.branches.filter(b => (!selectedOnly || staged(b).selected) && (!search || (b.title + ' ' + c.title + ' ' + b.platform + ' ' + b.note).toLowerCase().includes(search.toLowerCase())));
@@ -61,7 +63,7 @@ function category(c) {
     (rows.length ? rows.map(branchRow).join('') : '<p class="empty">No matching resources in this category.</p>') +
     (optional.length > limit ? '<button type="button" class="link-button show-more" data-more="' + c.id + '">Show all ' + optional.length + ' optional resources</button>' : '') + '</div></details>';
 }
-function priorityHTML() {
+function historicalPriorityHTML() {
   const v=data.priority;
   if (!v) return '<p class="notice">Priority map unavailable; use the preserved catalogue below.</p>';
   const phaseRows=v.priorities.map(p=>{
@@ -76,14 +78,27 @@ function priorityHTML() {
   }).join('');
   return '<section class="platform" aria-label="Research priorities"><div class="platform-heading"><div><h2>Research priorities</h2><p>Scheduling, not new completion obligations. Competitions and research run alongside learning.</p></div></div><p>'+link(REPO+'/blob/main/V2_RESEARCH_PRIORITY.md','Operational policy and literature sequence')+' · '+link('#UNIT-OPEN-F','Start with the existing first learning task')+' · '+link('#UNIT-OPEN-C','Parallel Python')+'</p><p class="fine">Initial competition references: '+v.first_task.competition_concepts.map(id=>{const c=v.concepts.find(x=>x.id===id);return c?link(c.primary_resource,id):esc(id)}).join(' · ')+'</p><div class="category-stack">'+phaseRows+'</div><details class="category" id="literatureSpine"><summary>One AI literature spine · historical, current and specialized</summary><div class="category-body"><p>Read by mechanism; enter active research papers early. Supplemental references add no checklist obligations.</p><ol class="content-list">'+v.literature_sequence.map(x=>'<li>'+link(x.canonical_id?'#'+x.canonical_id:x.url,x.title)+'<br><small>'+esc('P'+x.priority+' · '+x.mechanism+' Limit: '+x.limitation)+'</small></li>').join('')+'</ol></div></details></section>';
 }
+function competitionHTML() {
+  const c=data.priority.competition, units=M.activeBranches(data);
+  const next=units.find(u=>!M.done(stagedRecord(u.id)?.status));
+  const nextText=next?'<strong>Next learning scope: '+esc(next.order+' · '+next.title)+'</strong><p>'+link(next.items[0].url,next.items[0].title)+' — '+esc(next.items[0].scope)+'</p>':'<strong>All active scopes reported complete. Review independent mastery evidence separately.</strong>';
+  return '<section aria-label="Active competition curriculum"><div class="notice">'+nextText+'<p>Follow numbered scopes across platforms. Repair local prerequisites inline. Checkboxes report scope completion, not mastery. Candidate provider coverage remains incomplete.</p></div><div class="actions"><button type="button" class="review-button" data-review>Review staged changes</button></div>'+
+  ['Deep-ML','TensorTonic','Zulearn'].map(platform=>{
+    const rows=units.filter(u=>u.platform===platform),stats=M.checklistStats(data,progress,rows.map(u=>u.id));
+    return '<section class="platform" data-active-platform="'+esc(platform)+'"><div class="platform-heading"><div><h2>'+esc(platform)+'</h2><p>'+stats.done+' / '+stats.total+' active scopes reported complete</p></div></div><div class="category-stack">'+rows.map(u=>{
+      const checked=M.done(stagedRecord(u.id)?.status);
+      return '<article class="branch" id="branch-'+esc(u.id)+'"><div class="branch-top"><div class="branch-copy"><h3>'+esc(u.order+'. '+u.title)+'</h3><p>'+esc(u.objective)+'</p><small>'+esc('After: '+(u.requires.map(k=>units.find(x=>x.id===k).order).join(', ')||'none')+' · '+u.depth)+'</small></div><label class="complete-control"><input type="checkbox" data-unit="'+esc(u.id)+'" aria-label="Report completion of '+esc(u.title)+'"'+(checked?' checked':'')+'></label></div><ol class="content-list">'+u.items.map(x=>'<li><strong>'+link(x.url,x.title)+'</strong><br>'+esc(x.scope)+'<br><small>'+esc('Independent check: '+x.check)+'</small><br><small>'+esc(x.verification)+'</small></li>').join('')+'</ol></article>';
+    }).join('')+'</div></section>';
+  }).join('')+'</section>';
+}
 function resourcesHTML() {
   const stats = M.checklistStats(data, progress);
-  return '<section id="resources" aria-labelledby="resourcesTitle"><div class="page-intro"><div><p class="eyebrow">Research-prioritized learning</p><h1 id="resourcesTitle">Learning Resources</h1><p class="description">Learn for active research first.<br>Use canonical resources to track meaningful work.</p></div><div class="intro-note"><strong>' + stats.done + '<span class="fine"> / ' + stats.total + '</span></strong>selected branches complete<br>Completion is self-reported.</div></div>' +
-    priorityHTML() + '<details class="category" id="platformCatalogue"' + (search || selectedOnly ? ' open' : '') + '><summary>Complete platform catalogue & canonical checklist</summary><div class="category-body"><div class="toolbar">' + fieldSearch('resourceSearch', search, 'Find a resource…') + '<div class="toolbar-right"><label class="visually-hidden" for="resourceFilter">Show resources</label><select id="resourceFilter"><option value="all">All resources</option><option value="selected"' + (selectedOnly ? ' selected' : '') + '>Selected learning</option></select><button type="button" class="review-button" data-review data-pending="' + !!Object.keys(edits).length + '">Review changes' + (Object.keys(edits).length ? ' (' + Object.keys(edits).length + ')' : '') + '</button></div></div>' +
+  return '<section id="resources" aria-labelledby="resourcesTitle"><div class="page-intro"><div><p class="eyebrow">Competition-focused learning</p><h1 id="resourcesTitle">Learning Resources</h1><p class="description">Generalist Gaming Agent and ARC-AGI-4 preparation only.<br>Follow numbered bounded scopes.</p></div><div class="intro-note"><strong>' + stats.done + '<span class="fine"> / ' + stats.total + '</span></strong>active scopes reported complete<br>Completion is self-reported.</div></div>' +
+    competitionHTML() + '<details class="category" id="historicalPriorities"><summary>Deferred PhD, literature and frontier research curricula</summary>'+historicalPriorityHTML()+'</details><details class="category" id="platformCatalogue"' + (search || selectedOnly ? ' open' : '') + '><summary>Complete historical platform catalogue (read-only archive)</summary><div class="category-body"><div class="toolbar">' + fieldSearch('resourceSearch', search, 'Find a resource…') + '<div class="toolbar-right"><label class="visually-hidden" for="resourceFilter">Show resources</label><select id="resourceFilter"><option value="all">All resources</option><option value="selected"' + (selectedOnly ? ' selected' : '') + '>Selected learning</option></select><button type="button" class="review-button" data-review data-pending="' + !!Object.keys(edits).length + '">Review changes' + (Object.keys(edits).length ? ' (' + Object.keys(edits).length + ')' : '') + '</button></div></div>' +
     '<div id="legacyNotice" class="notice" hidden></div><div class="platforms">' + data.resources.platforms.map(p => {
       const ids = p.categories.flatMap(c => c.branches.map(b => b.id)), s = M.checklistStats(data, progress, ids);
       return '<section class="platform" data-platform="' + esc(p.name) + '" aria-label="' + esc(p.name) + '"><div class="platform-heading"><div class="platform-logo" aria-hidden="true">' + (p.name === 'Deep-ML' ? 'D' : p.name === 'TensorTonic' ? 'T' : 'z') + '</div><div><h2>' + esc(p.name) + '</h2><p>' + esc(p.note) + '</p></div><span class="platform-progress">' + (s.total ? s.done + ' / ' + s.total + ' selected branches' : 'Optional discovery') + '</span></div><div class="category-stack">' + p.categories.map(category).join('') + '</div></section>';
-    }).join('') + '</div></div></details><p class="resource-footnote">One checkbox per selected branch. Concepts and problems stay on the provider. ' + link(REPO + '/blob/main/docs/README.md', 'Inventory & tracking notes') + '</p>' + savePanel() + '</section>';
+    }).join('') + '</div></div></details><p class="resource-footnote">One checkbox per active bounded scope. No parent or individual task completion inferred. ' + link(REPO + '/blob/main/docs/README.md', 'Inventory & tracking notes') + '</p>' + savePanel() + '</section>';
 }
 function savePanel() {
   const keys = Object.keys(edits);
@@ -114,6 +129,7 @@ function statusLabel(status) {
 function bankHTML() {
   const themes = [['F','Foundations & mathematical creativity'],['C','Algorithms, programming & formal reasoning'],['M','Research mathematics & uncertainty'],['L','Machine learning & evaluation'],['S','Scientific reasoning & reproducibility'],['R','Frontier AI & interpretability'],['B','AI for Science & domain validity']];
   const counts = M.auditStats(data.audit);
+  const required = new Set(data.priority.competition.bank.required);
   const candidates = data.audit.entries.filter(x => !bankSearch || (x.title + ' ' + x.id + ' ' + x.url + ' ' + (x.locator || '') + ' ' + x.gap + ' ' + (Array.isArray(x.target) ? x.target.join(' ') : x.target) + ' ' + statusLabel(x.status)).toLowerCase().includes(bankSearch.toLowerCase()));
   const labels = {confirmed_complementary:'confirmed practice activities', independent_assessment:'optional independent assessments', native_referral:'conditional native referrals', deferred:'deferred activities', unresolved:'unresolved candidates'};
   function retained(rows, status, title, description) {
@@ -121,8 +137,8 @@ function bankHTML() {
     if (!items.length) return '';
     return '<details class="pending-disclosure" id="' + status + '-theme-' + rows[0].theme + '"><summary>' + esc(title) + ' · ' + items.length + '</summary><p class="fine">' + esc(description) + '</p>' + items.map(exercise).join('') + '</details>';
   }
-  return '<section id="bank" aria-labelledby="bankTitle" hidden><div class="page-intro"><div class="bank-intro"><p class="eyebrow">Practice with a purpose</p><h1 id="bankTitle">Problem Bank</h1><p class="description">Find a missing skill, then choose a meaningful problem.<br>Use existing provider practice before adding more work.</p></div></div><div class="bank-summary">' + M.auditStatuses.map(status => '<span data-audit-status="' + status + '"><strong>' + counts[status] + '</strong> ' + labels[status] + '</span>').join('') + '</div><div class="notice"><p>Begin with the existing fraction lesson, then OpenStax Try It 4.1. The confirmed bridge supplies elementary practice before Python. Advance by demonstrated understanding; the whole pool is not an entrance requirement. Provider comparisons are bounded by inspected content; complete coverage and global exclusivity remain unresolved.</p></div><div class="toolbar">' + fieldSearch('bankSearch', bankSearch, 'Find a theme or problem…') + '</div><div class="bank-themes">' + themes.map(([key, title]) => {
-    const rows = candidates.filter(x => x.theme === key), native = rows.filter(x => x.status === 'native_referral'), confirmed = rows.filter(x => x.status === 'confirmed_complementary');
+  return '<section id="bank" aria-labelledby="bankTitle" hidden><div class="page-intro"><div class="bank-intro"><p class="eyebrow">Practice with a purpose</p><h1 id="bankTitle">Problem Bank</h1><p class="description">Competition prerequisite gaps first. Assessments and deferred material remain separate.</p></div></div><div class="bank-summary">' + M.auditStatuses.map(status => '<span data-audit-status="' + status + '"><strong>' + counts[status] + '</strong> ' + labels[status] + '</span>').join('') + '</div><div class="notice"><p>Verified elementary bridge demands; use the 14 representative source tasks for repair only. No new advanced provider-exclusive gap is claimed.</p></div><details class="bank-theme" open id="activeBank"><summary>Competition prerequisite bridge · '+required.size+' selected source tasks</summary><div class="bank-theme-body">'+data.audit.entries.filter(x=>required.has(x.id)).map(exercise).join('')+'</div></details><details class="bank-theme" id="activeAssessments"><summary>Competition independent assessments</summary><ul class="content-list">'+data.priority.competition.bank.assessment.map(id=>{const a=data.audit.entries.find(x=>x.id===id);return '<li>'+link('#item-'+encodeURIComponent(id),a.title)+'</li>'}).join('')+'</ul></details><details class="category" id="bankArchive"><summary>Complete historical bank · optional, deferred and unresolved</summary><div class="category-body"><div class="toolbar">' + fieldSearch('bankSearch', bankSearch, 'Find a theme or problem…') + '</div><div class="bank-themes">' + themes.map(([key, title]) => {
+    const rows = candidates.filter(x => x.theme === key && !required.has(x.id)), native = rows.filter(x => x.status === 'native_referral'), confirmed = rows.filter(x => x.status === 'confirmed_complementary');
     if (!rows.length) return '';
     const n = M.auditStats({entries:rows});
     const summary = M.auditStatuses.filter(status => n[status]).map(status => n[status] + ' ' + labels[status]).join(' · ');
@@ -135,7 +151,7 @@ function bankHTML() {
       retained(rows, 'independent_assessment', 'Independent assessments', 'Optional unaided checks after instruction. They are separate from confirmed practice gaps and add no required branch. After viewing a solution, use a fresh task for unseen transfer.') +
       retained(rows, 'deferred', 'Deferred retained practice', 'Preserved historical material. Prefer the selected canonical or native resource; these items add no default workload and do not merge completion records.') +
       retained(rows, 'unresolved', 'Unresolved candidates', 'Evidence, source access or task specification is incomplete. These candidates are excluded from confirmed practice and cannot activate a checklist scope.') + '</div></details>';
-  }).join('') + (!candidates.length ? '<p class="empty">No matching problems. Try a broader term.</p>' : '') + '</div><p class="resource-footnote">External statements stay at their lawful source. Solutions and rubrics are checked specifications, not evidence of learner mastery. ' + link(REPO + '/tree/main/' + data.audit.evidence_directory, 'Scientific evidence & coverage matrix') + '</p></section>';
+  }).join('') + (!candidates.length ? '<p class="empty">No matching problems. Try a broader term.</p>' : '') + '</div><p class="resource-footnote">External statements stay at their lawful source. Solutions and rubrics are checked specifications, not evidence of learner mastery. ' + link(REPO + '/tree/main/' + data.audit.evidence_directory, 'Scientific evidence & coverage matrix') + '</p></div></details></section>';
 }
 
 function render() {
@@ -274,10 +290,10 @@ function themeSetup() {
 async function start() {
   themeSetup();
   try {
-    const [s, extras, resources, audit, committed, priority] = await Promise.all([...['syllabus.json','activities.json','resources.json','complementary-audit.json','progress.json'].map(readJSON),readJSON('priority-map.json').catch(()=>null)]);
+    const [s, extras, resources, audit, committed, priority] = await Promise.all([...['syllabus.json','activities.json','resources.json','complementary-audit.json','progress.json'].map(readJSON),readJSON('priority-map.json')]);
     data = {curr:s.value.files['data/curriculum.json'],deep:s.value.files['data/deep_path.json'],lessons:s.value.files['data/lessons.json'],checks:s.value.files['data/checkpoints.json'],subs:s.value.files['data/subcompetencies.json'],extras:extras.value,resources:resources.value,audit:audit.value,priority:priority?.value};
     progress = committed.value; progressDigest=await digest(committed.text);
-    if (!M.validateRegistry(data) || !M.validProgress(data,progress)) throw Error('The learning inventory or progress file failed validation.');
+    if (!data.priority?.competition || !M.validateRegistry(data) || !M.validProgress(data,progress)) throw Error('The learning inventory or progress file failed validation.');
     const route = M.routeView(location.hash,data); if (route.target.startsWith('branch-')) {const b=branchMap().get(route.target.slice(7));if(b)expandedCategories.add(b.category_id);}
     render();bind();reveal();
     // Read-only diagnostics use the same actual data and functions as the interface.
