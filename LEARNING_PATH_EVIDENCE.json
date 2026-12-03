@@ -333,78 +333,6 @@
         "locator": "Deep-Path Everything → Part 1 Classical Machine Learning → 20. PCA and Dimensionality Reduction",
         "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
         "reason": "PCA survey is lower priority than exact grid/object abstraction; retain linear algebra/eigendecomposition and representation learning."
-      },
-      {
-        "id": "LP-D042",
-        "title": "Part 02 · Softmax in finite precision: collapse, cancellation and grokking — math, intuition and coding problems",
-        "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/deep-path",
-        "source_id": "D042",
-        "kind": "concept",
-        "scope": "math, intuition and coding problems",
-        "locator": "Deep-Path Everything → Part 2 Deep Learning → 42. Softmax in finite precision: collapse, cancellation and grokking",
-        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
-        "reason": "Specialized softmax collapse/grokking is not an active baseline bottleneck; basic stable softmax remains in native neural-network work."
-      },
-      {
-        "id": "LP-D049",
-        "title": "Part 03 · Efficient attention and hybrid architectures — efficient attention and bounded context (math and coding problems)",
-        "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/deep-path",
-        "source_id": "D049",
-        "kind": "concept",
-        "scope": "efficient attention and bounded context (math and coding problems)",
-        "locator": "Deep-Path Everything → Part 3 Large Language Models → 49. Efficient attention and hybrid architectures",
-        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
-        "reason": "Hybrid architecture specialization deferred; D048 and inference engineering retain context and memory basics."
-      },
-      {
-        "id": "LP-D063",
-        "title": "Part 03 · Lattice deduction transformers — math and coding problems",
-        "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/deep-path",
-        "source_id": "D063",
-        "kind": "concept",
-        "scope": "math and coding problems",
-        "locator": "Deep-Path Everything → Part 3 Large Language Models → 63. Lattice deduction transformers",
-        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
-        "reason": "Specialized lattice deduction architecture lacks demonstrated current bottleneck."
-      },
-      {
-        "id": "LP-UNIT-DML-PROJECTS-99F7428ED762",
-        "title": "Lattice Deduction Transformer from Scratch",
-        "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/projects",
-        "source_id": "UNIT-DML-PROJECTS-99F7428ED762",
-        "kind": "Projects",
-        "scope": "Complete the named resource on provider.",
-        "locator": "Projects → Lattice Deduction Transformer from Scratch",
-        "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
-        "reason": "Full lattice architecture project deferred with D063."
-      },
-      {
-        "id": "LP-D056",
-        "title": "Part 03 · RL for LLMs: PPO, GRPO and beyond — GRPO, verifier-based rewards and credit assignment only",
-        "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/deep-path",
-        "source_id": "D056",
-        "kind": "concept",
-        "scope": "GRPO, verifier-based rewards and credit assignment only",
-        "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
-        "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available.",
-        "reason": "Verifier-based LLM RL/GRPO deferred until evidence that the competitive agent needs learned verifier rewards."
-      },
-      {
-        "id": "LP-UNIT-DML-PROJECTS-2C18D3690405",
-        "title": "RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
-        "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/projects",
-        "source_id": "UNIT-DML-PROJECTS-2C18D3690405",
-        "kind": "Projects",
-        "scope": "Complete the named resource on provider.",
-        "locator": "Projects → RLTL;DR in a Crafting World: Teach Yourself the Tech Tree",
-        "evidence": "Retained catalogue identity; public description or outline used. Inner membership or paid steps may remain unavailable.",
-        "reason": "Crafting World architecture/project deferred; unknown-goal and world model practice remain active."
       }
     ],
     "added": [
@@ -708,12 +636,12 @@
       }
     },
     "counts": {
-      "Deep-ML": 78,
+      "Zulearn": 69,
       "TensorTonic": 19,
-      "Zulearn": 77
+      "Deep-ML": 84
     },
     "old_count": 146,
-    "new_count": 174,
+    "new_count": 172,
     "old_bank_count": 30,
     "new_bank_count": 36,
     "limitations": [
