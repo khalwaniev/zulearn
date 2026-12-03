@@ -262,7 +262,8 @@
       "https://generalistgaming.org/competition/",
       "https://www.deep-ml.com/labs",
       "https://arcprize.org/blog/arc-prize-2026-milestone-1",
-      "https://arxiv.org/abs/2006.08381"
+      "https://arxiv.org/abs/2006.08381",
+      "https://www.deep-ml.com/labs/28"
     ],
     "findings": [
       "GGA: offline single GPU, 32 real-time games with four public practice, goal/key description and screen, normalized mean score, memory across games. Deadline 2027-03-01 per official site. No winner yet.",
@@ -569,10 +570,10 @@
         "id": "LP-DML-FEWSHOT-LAB",
         "title": "Few-Shot Classification with Cluster-Based Label Propagation",
         "platform": "Deep-ML",
-        "url": "https://www.deep-ml.com/labs",
+        "url": "https://www.deep-ml.com/labs/28",
         "scope": "Complete the named lab once; compare a labeled-only classifier with cluster-based propagation and explain when cluster assumptions fail. Do not use held-out labels for selecting clusters. This is semi-supervised adaptation, not proof of ARC transfer.",
         "locator": "Labs → Few-Shot Classification with Cluster-Based Label Propagation",
-        "evidence": "Exact inventory title and public Deep-ML Labs description inspected; authenticated inner steps not verified.",
+        "evidence": "Exact direct lab link and public description verified; authenticated execution not tested.",
         "kind": "competition resource"
       },
       {
@@ -580,7 +581,7 @@
         "title": "ARC-AGI-3 2026 Milestone 1 — documented leading agents",
         "platform": "Zulearn",
         "url": "https://arcprize.org/blog/arc-prize-2026-milestone-1",
-        "scope": "Study the three documented winning approaches; identify reusable mechanisms for exploration, state abstraction, transition prediction and action budgeting. Compare against preview winners and distinguish public milestone scores from final hidden scores. Do not reproduce game-specific shortcuts.",
+        "scope": "Compare The Duck's live Python REPL, alternative visual/grid views and context eviction with Reki's structured action queue, reflection and dead-signature exploration, and forge's optional candidate arbitration. Identify reusable mechanisms; distinguish milestone scores from final hidden scores. Do not reproduce game-specific shortcuts.",
         "locator": "Official milestone report → winner descriptions and linked materials.",
         "evidence": "Official July 2026 milestone report; final results not yet announced as of Dec 3.",
         "kind": "competition resource"
