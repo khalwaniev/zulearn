@@ -12,7 +12,9 @@
     if (object(a) && object(b)) return Object.keys(a).length === Object.keys(b).length && Object.keys(a).every(k => own(b, k) && equal(a[k], b[k]));
     return false;
   };
-  const branches = d => d.resources.platforms.flatMap(p => p.categories.flatMap(c => c.branches));
+  const catalogueBranches = d => d.resources.platforms.flatMap(p => p.categories.flatMap(c => c.branches));
+  const activeBranches = d => d.priority?.competition?.units || [];
+  const branches = d => [...catalogueBranches(d), ...activeBranches(d)];
   function legacyItems(d) {
     return [...d.curr.competencies, ...d.deep.concepts, ...d.lessons.lessons, ...d.checks.checkpoints, ...d.subs.subcompetencies,
       ...['bank', 'sheets', 'papers', 'tt', 'opening', 'assignments', 'registered', 'aggregates'].flatMap(key => d.extras[key] || [])];
@@ -49,6 +51,7 @@
       (!/^D\d{3}$/.test(id) || !done(r.status) || r.evidence.includes('accounted'));
   }
   function validSelection(b, s) {
+    if (b?.id.startsWith('UNIT-COMP-')) return object(s)&&Object.keys(s).every(k=>['selected','scope_mode','scope'].includes(k))&&s.selected===true&&s.scope_mode===b.scope_mode&&s.scope===b.completion_scope;
     return !!b && b.trackable && object(s) && Object.keys(s).every(k => ['selected', 'scope_mode', 'scope'].includes(k)) &&
       typeof s.selected === 'boolean' && ['local_selection', 'provider_full', 'relevant_selection'].includes(s.scope_mode) &&
       typeof s.scope === 'string' && s.scope.trim().length >= 12 && s.scope.length <= 3000 &&
@@ -66,11 +69,11 @@
   }
   function checklistStats(d, p, ids) {
     const set = ids ? new Set(ids) : null;
-    const selected = branches(d).filter(b => b.trackable && (!set || set.has(b.id)) && selection(b, p).selected);
+    const selected = (ids || !d.priority?.competition ? branches(d) : activeBranches(d)).filter(b => b.trackable && (!set || set.has(b.id)) && selection(b, p).selected);
     return {total: selected.length, done: selected.filter(b => done(p.records[b.id]?.status)).length};
   }
   function validateHierarchy(d) {
-    const ps = d.resources.platforms, bs = branches(d), ids = bs.map(x => x.id), known = new Set(allItems(d).map(x => x.id));
+    const ps = d.resources.platforms, bs = catalogueBranches(d), ids = bs.map(x => x.id), known = new Set(allItems(d).map(x => x.id));
     const expected = [
       ['Deep-Path Everything','Learning Paths','Labs','Projects','Collections','Courses','Math','Intuition'],
       ['Study Plans & Roadmap','Projects','Research Paper Tracks','Labs','ML System Design','Articles'],
@@ -123,7 +126,21 @@
         aliases.set(key, x.id);
       }
     }
-    return validateHierarchy(d) && (!d.audit || validateAudit(d));
+    return validateHierarchy(d) && (!d.audit || validateAudit(d)) && validateCompetition(d);
+  }
+  function validateCompetition(d) {
+    if (!d.priority?.competition) return true;
+    const c=d.priority.competition, us=activeBranches(d), known=new Set(d.curr.competencies.map(x=>x.id)), ds=new Set(d.deep.concepts.map(x=>x.id)), historic=new Set(catalogueBranches(d).map(x=>x.id)), seen=new Set();
+    if(c.schema_version!==1||!us.length||c.first_task?.unit!==us[0].id) return false;
+    for(const [i,u] of us.entries()){
+      if(u.order!==i+1||!/^UNIT-COMP-\d+$/.test(u.id)||historic.has(u.id)||seen.has(u.id)||!u.default_selected||!u.trackable||u.scope_ids.length||u.scope_mode!=='local_selection'||u.selection!=='primary'||!u.completion_scope||u.completion_scope.length>3000||!u.requires.every(k=>seen.has(k))||!u.skills.every(k=>known.has(k))||!u.concepts.every(k=>ds.has(k))||!u.items.length||u.items.some(x=>!x.title||!/^https:\/\//.test(x.url)||!x.scope||!x.check||!x.verification))return false;
+      seen.add(u.id);
+    }
+    const partition=[...c.competencies.direct,...c.competencies.local_prerequisite_only,...c.competencies.deferred];
+    if(partition.length!==known.size||new Set(partition).size!==known.size||partition.some(x=>!known.has(x)))return false;
+    const needed=new Set([...c.competencies.direct,...c.competencies.local_prerequisite_only]);
+    if(us.some(u=>u.skills.some(k=>!needed.has(k)))||d.curr.competencies.some(x=>needed.has(x.id)&&x.entry_prerequisites.some(k=>!needed.has(k))))return false;
+    return c.bank.required.every(id=>d.audit.entries.some(x=>x.id===id&&x.status==='confirmed_complementary'));
   }
   function batchDraft(d, p, edits, digest = '') {
     const changes = Object.entries(edits).map(([id, change]) => ({id, previous: p.records[id] || null, previous_selection: p.selections?.[id] || null, ...change}));
@@ -139,6 +156,7 @@
     const next = structuredClone(current);
     for (const c of batch.changes) {
       const b = by.get(c.id);
+      if (d.priority?.competition && b && !activeBranches(d).some(x=>x.id===b.id)) throw Error('Historical catalogue is read-only during active competition learning.');
       if (!b?.trackable || seen.has(c.id) || !own(c, 'previous') || !own(c, 'previous_selection') || (!own(c, 'record') && !own(c, 'selection')) || Object.keys(c).some(k => !['id', 'previous', 'previous_selection', 'record', 'selection'].includes(k))) throw Error('Only distinct trackable first-level branches can be updated.');
       seen.add(c.id);
       if (!equal(current.records[c.id] || null, c.previous) || !equal(current.selections?.[c.id] || null, c.previous_selection)) throw Error('Conflict for ' + c.id + ': read the latest GitHub state and review the change.');
@@ -196,7 +214,7 @@
     if (id.startsWith('category-') || id === 'savePanel' || id === 'legacyNotice') return {view: 'resources', target: id};
     return {view: 'resources', target: 'resources'};
   }
-  const api = {statuses, done, equal, branches, legacyItems, allItems, canonical, resolveId, validRecord, validSelection, validProgress, selection, checklistStats, validateHierarchy, validateRegistry, auditStatuses, auditStats, validateAudit, batchDraft, applyBatch, committedMatches, rational, checkAnswer, viewIds, routeView};
+  const api = {statuses, done, equal, branches, catalogueBranches, activeBranches, validateCompetition, legacyItems, allItems, canonical, resolveId, validRecord, validSelection, validProgress, selection, checklistStats, validateHierarchy, validateRegistry, auditStatuses, auditStats, validateAudit, batchDraft, applyBatch, committedMatches, rational, checkAnswer, viewIds, routeView};
   if (typeof module !== 'undefined') module.exports = api;
   else root.ZulearnModel = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

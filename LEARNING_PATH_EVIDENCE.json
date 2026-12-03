@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
+  "selection_counts": {
+    "Deep-ML": 84,
+    "TensorTonic": 19,
+    "Zulearn": 43
+  },
+  "selected_concepts": [
+    "D104",
+    "D105",
+    "D106",
+    "D107",
+    "D001",
+    "D024",
+    "D110",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D007",
+    "D008",
+    "D010",
+    "D011",
+    "D015",
+    "D019",
+    "D020",
+    "D025",
+    "D026",
+    "D027",
+    "D029",
+    "D030",
+    "D031",
+    "D032",
+    "D042",
+    "D033",
+    "D034",
+    "D035",
+    "D039",
+    "D040",
+    "D069",
+    "D070",
+    "D071",
+    "D072",
+    "D073",
+    "D074",
+    "D075",
+    "D076",
+    "D077",
+    "D078",
+    "D036",
+    "D037",
+    "D038",
+    "D043",
+    "D044",
+    "D045",
+    "D046",
+    "D047",
+    "D048",
+    "D049",
+    "D059",
+    "D066",
+    "D068",
+    "D061",
+    "D054",
+    "D079",
+    "D080",
+    "D062",
+    "D063",
+    "D056",
+    "D057",
+    "D082",
+    "D083",
+    "D084",
+    "D085"
+  ],
+  "selected_branches": [
+    "UNIT-TT-PLAN-NUMPY",
+    "UNIT-TT-PLAN-CALCULUS",
+    "UNIT-TT-PLAN-PROBABILITY",
+    "UNIT-DML-PROJECTS-3B579ABA3C31",
+    "UNIT-DML-PROJECTS-179304F280FB",
+    "UNIT-DML-PROJECTS-55570E5C61E3",
+    "UNIT-DML-PROJECTS-78F1D6EAB3F7",
+    "UNIT-DML-PROJECTS-8D3E20B9246C",
+    "UNIT-DML-PROJECTS-F6B2F018EE5B",
+    "UNIT-DML-PROJECTS-DA086162A2B4",
+    "UNIT-DML-PROJECTS-A430C8767EE5",
+    "UNIT-DML-PROJECTS-5F01F44BBE09",
+    "UNIT-TT-PROJECTS-76D9187577A6",
+    "UNIT-DML-PROJECTS-AA0292BEC707",
+    "UNIT-DML-PROJECTS-621B6B22818F",
+    "UNIT-DML-PROJECTS-8EE647C33F25",
+    "UNIT-DML-PROJECTS-5FE7E2270FA5",
+    "UNIT-TT-PROJECTS-F299B0D4CF4A",
+    "UNIT-DML-PROJECTS-99F7428ED762",
+    "UNIT-DML-PROJECTS-DBEB752B3F54",
+    "UNIT-DML-PROJECTS-2C18D3690405"
+  ],
+  "selected_observations": [
+    "deepml:project:20261127:0093",
+    "deepml:project:20261127:0018",
+    "deepml:project:20261127:0025",
+    "deepml:project:20261127:0135",
+    "deepml:project:20261127:0136",
+    "deepml:project:20261127:0137",
+    "deepml:project:20261127:0138",
+    "deepml:project:20261127:0034",
+    "deepml:project:20261127:0007",
+    "deepml:project:20261127:0076",
+    "deepml:project:20261127:0008",
+    "deepml:project:20261127:0068",
+    "deepml:project:20261127:0094",
+    "deepml:project:20261127:0071",
+    "deepml:project:20261127:0114",
+    "deepml:project:20261127:0120"
+  ],
+  "inventory_review": {
+    "concepts": 112,
+    "branches": 561,
+    "observations": 1853,
+    "categories": [
+      {
+        "platform": "Deep-ML",
+        "categories": [
+          {
+            "title": "Deep-Path Everything",
+            "branches": 14
+          },
+          {
+            "title": "Learning Paths",
+            "branches": 13
+          },
+          {
+            "title": "Labs",
+            "branches": 120
+          },
+          {
+            "title": "Projects",
+            "branches": 157
+          },
+          {
+            "title": "Collections",
+            "branches": 24
+          },
+          {
+            "title": "Courses",
+            "branches": 2
+          },
+          {
+            "title": "Math",
+            "branches": 24
+          },
+          {
+            "title": "Intuition",
+            "branches": 16
+          }
+        ]
+      },
+      {
+        "platform": "TensorTonic",
+        "categories": [
+          {
+            "title": "Study Plans & Roadmap",
+            "branches": 34
+          },
+          {
+            "title": "Projects",
+            "branches": 28
+          },
+          {
+            "title": "Research Paper Tracks",
+            "branches": 29
+          },
+          {
+            "title": "Labs",
+            "branches": 1
+          },
+          {
+            "title": "ML System Design",
+            "branches": 58
+          },
+          {
+            "title": "Articles",
+            "branches": 8
+          }
+        ]
+      },
+      {
+        "platform": "Zulearn",
+        "categories": [
+          {
+            "title": "Lessons",
+            "branches": 2
+          },
+          {
+            "title": "Problem Bank",
+            "branches": 9
+          },
+          {
+            "title": "Selected Courses",
+            "branches": 5
+          },
+          {
+            "title": "Research Papers",
+            "branches": 17
+          }
+        ]
+      }
+    ],
+    "disposition": "Current retained inventory reviewed by category and competition mechanism. Selected exact known scopes above. All nonselected materials remain archived, not claimed redundant; unresolved inner coverage remains unresolved."
+  },
+  "source_checks": [
+    "https://www.deep-ml.com/deep-path",
+    "https://www.deep-ml.com/projects",
+    "https://www.tensortonic.com/study-plans/numpy-basics",
+    "https://www.tensortonic.com/study-plans/math-calculus",
+    "https://www.tensortonic.com/study-plans/math-probability",
+    "https://www.tensortonic.com/projects/ppo-agent-from-scratch",
+    "https://www.tensortonic.com/projects/world-model-from-scratch",
+    "https://www.tensortonic.com/projects/react-agent-from-scratch",
+    "https://www.tensortonic.com/projects/rl-environment-from-scratch"
+  ],
+  "decisions": [
+    "Use Deep-Path's natural concept structure for broad native math, intuition and coding. Do not assign entire overlapping learning paths, collections, courses or duplicate research tracks. Select named integrative projects when application depth is materially distinct. Provider accepted activity counts once; no unsupported canonical identity merge.",
+    "TensorTonic NumPy selected for explicit API/indexing/vectorization tasks, not duplicate broadcasting; Calculus and Probability sections provide a prerequisite bridge with public section contracts. PPO integration, deterministic tree/symmetry, reward integrity, CEM/ensemble transfer complement Deep-ML project mechanisms. ReAct direct route exists but current public curriculum retrieval failed; previously retained step scope is used, inner access unresolved.",
+    "Existing Zulearn worksheets retained as scoped lessons/transfer references rather than placed in confirmed gap bank. Only confirmed complementary audit records populate bank. No new problem text copied or invented.",
+    "No claims of full provider-task access, exhaustive deduplication or mathematically proven minimum.",
+    "Exact public NumPy, calculus and probability study plan sections are nested as independently checkable chapters; the parent is not a completion obligation. The duplicate standalone continual-learning path is not assigned in addition to D061. ARC official guide precedes its practice tasks.",
+    "Final owner-authorized order preserves all 146 IDs. Addition/subtraction precedes fraction multiplication/division; vector foundations and probability precede calculus; algorithms and DSL precede ARC practice; data splits precede model fitting; backprop project precedes advanced training; each RL theory cluster is immediately followed by implementation and environment setup precedes deep RL/PPO; recurrent memory implementation precedes attention; held-out evaluation precedes verifier-guided optimization. Topic stages only; chapter groups open by default, every row numbered in one global sequence."
+  ],
+  "limits": [
+    "Full Deep-Path item membership and paid task bodies unavailable: concept scopes use exact navigation; actual duplicate provider activities count once.",
+    "No arbitrary target resource count. Project implementations are separated from Deep-Path math/puzzles/coding to avoid repeating entire projects; common underlying tasks still count once on provider.",
+    "Bank uses only prior confirmed complementary elementary source activities; advanced worksheet and official ARC practice are path references, not falsely certified exclusive bank gaps.",
+    "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed."
+  ]
+}

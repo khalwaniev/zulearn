@@ -1,0 +1,6 @@
+# Current learning path
+
+The latest owner decision supersedes the prior competition queue and policy. The learner-facing authority is [Learning Path](docs/learning-path.json); selection evidence is [LEARNING_PATH_EVIDENCE.json](LEARNING_PATH_EVIDENCE.json). One integrated sequence, no broad PhD or literature obligations. Keep historic V1, previous V2 and all provenance. Native tasks are completed on the original platforms; exact repeat activity accepted once on provider. Parent headings have no checkbox. New fixed leaf IDs are stable; previous GitHub progress is preserved and exact whole-source records may initialize matching leaves only. Current-browser completion saves instantly in localStorage; it does not synchronize devices or write to GitHub. No automatic mastery inference. Problem Bank contains only selected confirmed-complementary source activities. New advanced exclusivity claims are not made. Owner authorization to merge and deploy is recorded; full paid/provider membership remains unresolved.
+
+146 unique leaf scopes: {"Deep-ML":84,"TensorTonic":19,"Zulearn":43}; 30 bank activities shared with the path. First: understand what a fraction means.
+\nAll 146 fixed resource IDs are retained. The default vertical path shows every resource in numbered order with open chapter groups and topic headings. No provider-specific queues.\n

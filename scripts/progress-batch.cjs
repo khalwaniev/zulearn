@@ -6,9 +6,9 @@ const path = require('node:path');
 const M = require('../docs/model.js');
 const root = path.resolve(__dirname, '..');
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
-function loadData() {
+function loadData({historical=false}={}) {
   const s = json(path.join(root,'docs/syllabus.json'));
-  return {curr:s.files['data/curriculum.json'], deep:s.files['data/deep_path.json'], lessons:s.files['data/lessons.json'], checks:s.files['data/checkpoints.json'], subs:s.files['data/subcompetencies.json'], extras:json(path.join(root,'docs/activities.json')), resources:json(path.join(root,'docs/resources.json')), audit:json(path.join(root,'docs/complementary-audit.json'))};
+  return {curr:s.files['data/curriculum.json'], deep:s.files['data/deep_path.json'], lessons:s.files['data/lessons.json'], checks:s.files['data/checkpoints.json'], subs:s.files['data/subcompetencies.json'], extras:json(path.join(root,'docs/activities.json')), resources:json(path.join(root,'docs/resources.json')), audit:json(path.join(root,'docs/complementary-audit.json')), ...(historical?{}:{priority:json(path.join(root,'docs/priority-map.json'))})};
 }
 if (require.main === module) {
   const args = process.argv.slice(2);
