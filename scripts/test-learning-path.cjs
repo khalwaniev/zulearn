@@ -4,13 +4,13 @@ const m=JSON.parse(fs.readFileSync('docs/learning-path.json')),a=JSON.parse(fs.r
 assert.ok(M.validate(m));assert.equal(l[0].id,'LP-GGA-RULES');assert.equal(new Set(l.map(x=>x.id)).size,l.length);const evidence=JSON.parse(fs.readFileSync('LEARNING_PATH_EVIDENCE.json'));assert.ok(m.bank.every(x=>a.entries.some(y=>y.id===x.id&&y.status==='confirmed_complementary')||Object.hasOwn(evidence.competition_revision.bank_adjudications,x.id)));assert.ok(m.bank.every(x=>l.filter(y=>y.id===x.id).length===1));assert.ok(l.filter(x=>x.kind==='concept').every(x=>x.locator.includes('Deep-Path Everything')));assert.ok(l.every(x=>!M.completion(x.id,by,{},p)||x.committed_id));assert.equal(M.completion(l[0].id,by,{[l[0].id]:true},p),true);assert.equal(M.completion(l[0].id,by,{[l[0].id]:false},p),false);
 const pos=id=>l.findIndex(x=>x.id===id);
 for(const [a,b] of [["OS-PA2-TI-4.133","OS-PA2-TI-4.47"],["LP-PYTHON","LP-UNIT-TT-PLAN-NUMPY-SECTION-1"],["LP-D001","D024"],["D107","LP-ALG-SYN"],["LP-ALG-SYN","LP-ARC-007bbfb7"],["LP-D003","LP-D002"],["LP-D025","LP-UNIT-DML-PROJECTS-3B579ABA3C31"],["LP-D070","LP-UNIT-DML-PROJECTS-78F1D6EAB3F7"],["LP-UNIT-DML-PROJECTS-78F1D6EAB3F7","LP-D071"],["LP-TT-ENV","LP-UNIT-DML-PROJECTS-A430C8767EE5"],["LP-D036","LP-UNIT-DML-PROJECTS-AA0292BEC707"],["LP-UNIT-DML-PROJECTS-AA0292BEC707","LP-D037"],["LP-D057","LP-D059"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
-assert.equal(l.length,Object.values(evidence.competition_revision.refinement.counts).reduce((a,b)=>a+b,0));
+assert.equal(l.length,Object.values(evidence.competition_revision.system_refinement.counts).reduce((a,b)=>a+b,0));
 assert.equal(m.bank.filter(x=>x.problem&&x.hint&&x.solution).length,6);
 for(const [a,b] of [['LP-GGA-BENCHMARK','LP-FRA-01'],['LP-GGA-EARLY-BASELINE','CP-02'],['LP-GGA-EARLY-BASELINE','LP-GGA-PRACTICE'],['CP-01','LP-ARC1-TRANSFER'],['LP-DML-1878','LP-DML-FEWSHOT-LAB'],['LP-ARC3-PREVIEW','LP-ARC3-MILESTONE1'],['LP-DREAMCODER','CP-04']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 assert.equal(m.bank.length,36);
 assert.ok(l.every(x=>x.title&&x.scope&&x.locator));
 for(const [a,b] of [["LP-GGA-RULES","LP-FRA-01"],["LP-ARC-GUIDE","LP-ARC-007bbfb7"],["LP-ARC2020","LP-ALG-SYN"],["LP-ALG-SYN","CP-01"],["LP-D037","LP-DML-1878"],["LP-DML-1876","CP-03"],["LP-ARC3-PREVIEW","CP-03"],["LP-D054","LP-TTT"],["LP-TTT","LP-NVARC"],["LP-NVARC","CP-05"],["LP-ARCMEMO","CP-04"],["LP-D085","CP-06"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
-assert.ok(evidence.competition_revision.deferred.every(x=>!by.has(x.id)));
+assert.ok(evidence.competition_revision.deferred.every(x=>!by.has(x.id)||evidence.competition_revision.system_refinement.restored.includes(x.id)));
 const diff=cp.execFileSync('git',['diff','--name-only','c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946','HEAD','--','curriculum/v1','data','learning','research','tracking','assessment','practice','reading','docs/progress.json','docs/resources.json','docs/activities.json','docs/priority-map.json','docs/complementary-audit.json'],{encoding:'utf8'});assert.deepEqual(diff.trim().split('\n').filter(Boolean).filter(f=>f!=='learning/CHATGPT_TUTOR.md'),[]);for(const [a,b] of [["OS-PA2-TI-3.97","OS-PA2-TI-5.7"],["LP-D003","LP-GGA-EARLY-BASELINE"],["LP-TT-LEAKAGE","LP-GGA-EARLY-BASELINE"],["LP-D082","CP-02"],["LP-GGA-EARLY-BASELINE","CP-02"],["CP-02","LP-D033"],["LP-ARC3-TOOLKIT","LP-D070"],["LP-D057","LP-D059"],["LP-MCS-PROOF","LP-MAT-PROOF"],["LP-MCS-GRAPH","LP-ALG-SEARCH"],["LP-ALG-SEARCH","LP-ALG-SYN"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);for(const id of ['CP-01','CP-02','CP-03','CP-04','CP-05','CP-06']){const key=by.get(id).completion_key;assert.equal(M.completion(id,by,{[id]:true},p),false);assert.equal(M.completion(id,by,{[id]:true,[key]:true},p),true);}console.log('PASS learning path: '+l.length+' unique leaves, '+m.bank.length+' confirmed complementary problems; historical data unchanged');
 
 
@@ -41,3 +41,14 @@ const worlds=[];for(const r of [0,1])for(const g of [0,1])for(const mr of [0,1])
 for(const w of worlds){let h=worlds;for(const fn of [x=>x.mr,x=>x.r^x.mr,x=>x.mg,x=>x.g^x.mg]){const n=h.length;h=h.filter(x=>fn(x)===fn(w));assert.equal(h.length,n/2);}assert.deepEqual(h,[w]);}
 assert.deepEqual([20,80,10].map(s=>55<s?'slow':17<s?'fast':'fallback'),['fast','slow','fallback']);
 console.log('PASS deterministic CP-01, CP-02, CP-03, CP-04, CP-05 rotation, CP-06 scheduling fixtures; empirical/model tests remain learner experiments');
+
+// Preserve previous active IDs, bank, prerequisites and progress semantics.
+const prev=JSON.parse(cp.execFileSync('git',['show','eb169ed88b143ce959bda2d942c45692535e4e8a:docs/learning-path.json'],{encoding:'utf8'}));
+const system=evidence.competition_revision.system_refinement;
+assert.deepEqual(m.bank,prev.bank);
+assert.ok(M.leaves(prev.sections).every(x=>by.has(x.id)));
+assert.deepEqual(l.reduce((o,x)=>(o[x.platform]=(o[x.platform]||0)+1,o),{}),system.counts);
+assert.deepEqual(l.filter(x=>!M.leaves(prev.sections).some(y=>y.id===x.id)).map(x=>x.id).sort(),[...system.added,...system.restored].sort());
+for(const [a,b] of [['LP-D048','LP-D049'],['LP-D054','LP-D041'],['LP-D041','LP-D056'],['LP-UNIT-TT-PROJECTS-76D9187577A6','LP-D056'],['LP-D083','LP-D084'],['LP-D084','LP-D085'],['CP-06','LP-ARCFORGE-SYSTEM']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
+for(const id of [...system.restored,...system.expanded]){const key=by.get(id).completion_key;assert.ok(key&&key!==id);assert.equal(M.completion(id,by,{[id]:true},p),false);assert.equal(M.completion(id,by,{[key]:true},p),true);}
+console.log('PASS system refinement invariants');

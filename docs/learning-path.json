@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "authority": "Competition-directed learning path, 2026-12-04; one vertical sequence for GGA and ARC-AGI-4.",
+  "authority": "Competition-directed learning path, 2026-12-04; ARC-Forge system refinement; GGA notebook audit remains blocked.",
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
@@ -1665,6 +1665,18 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-D049",
+          "title": "Part 03 · Efficient attention and hybrid architectures — bounded context and state",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D049",
+          "kind": "concept",
+          "scope": "Derive dense attention compute/memory scaling and contrast sparse/sliding attention and recurrent state; study gated recurrent/attention and MoE routing concepts where available. Implement or compare one bounded-context method against dense attention on equal inputs; test state reset and memory/quality trade-offs. Do not exhaust unrelated architectures.",
+          "locator": "Deep-Path Everything → Part 3 Large Language Models → 49. Efficient attention and hybrid architectures",
+          "evidence": "Prior deferral superseded by ARC-Forge evidence; native inner membership not fully verified. https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md; agi3/README.md; training/README.md A5",
+          "completion_key": "LP-D049@system-20261204"
+        },
+        {
           "id": "LP-D066",
           "title": "Part 03 · Vision-language and multimodal models — math, intuition and coding problems",
           "platform": "Deep-ML",
@@ -1755,6 +1767,29 @@
           "scope": "parameter-efficient adaptation only",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 54. Supervised fine-tuning and PEFT",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+        },
+        {
+          "id": "LP-D041",
+          "title": "Part 02 · Distillation and Pruning Basics — compression and on-policy KL",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D041",
+          "kind": "concept",
+          "scope": "Complete relevant native math, intuition and coding problems; derive teacher/student cross-entropy, forward and reverse KL, temperature and pruning trade-offs. Use native Math → On-Policy Distillation: Reverse KL from Many Teachers (catalogue item 0621) if not already covered. Explain student-distribution shift and teacher top-k plus tail mass; compare a small teacher/student model at matched evaluation inputs before and after pruning. No large-scale training.",
+          "locator": "Deep-Path Everything → Part 2 Deep Learning → 41. Distillation and Pruning Basics; Math → On-Policy Distillation: Reverse KL from Many Teachers",
+          "evidence": "Stored D041 (4 occurrences), Math title deepml:math:20261127:0621; ARC-Forge training A2–A5/B1–B6. Exact native membership/access unverified."
+        },
+        {
+          "id": "LP-D056",
+          "title": "Part 03 · RL for LLMs: PPO, GRPO and beyond — agentic RL and verifiable rewards",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D056",
+          "kind": "concept",
+          "scope": "Learn native policy gradient/importance ratios, PPO clipping, GRPO and Dr. GRPO, reward and credit assignment, KL/entropy, sequence/token normalization, masking tool/user tokens and on/off-policy rollout issues. Derive group advantages with and without standardization; implement a tiny masked verifier-reward policy update, test equal rewards and failed rollouts, and compare SFT/no-RL with RL on matched held-out inputs. Study reward shaping and judge bias separately. Use the 62-step RL Fine-Tuning for LLMs Learning Path as an alternative or targeted supplement for missing competencies after checking exact activity identity; do not duplicate native exercises. No full-scale rollout training.",
+          "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
+          "evidence": "Prior deferral superseded by ARC-Forge evidence; native inner membership not fully verified. https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/training/README.md C2/D3; training/run_records/C2/config/config.json; training/run_records/D3/config/config.json; https://github.com/ycchen-tw/agent-factory-3/blob/a1836decb836cd52cf2b27f5022f6838cee75df3/src/agent_factory_3/trainer/sample_processor.py",
+          "completion_key": "LP-D056@system-20261204"
         },
         {
           "id": "LP-ARC2024",
@@ -1929,15 +1964,28 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-D084",
+          "title": "Part 07 · Speculative decoding — exact verification and throughput",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D084",
+          "kind": "concept",
+          "scope": "Derive draft/target acceptance and correction for ordinary speculative sampling, expected accepted tokens and latency break-even. Implement a small reference-correct speculative decoder or native project; test distribution/equivalence and rejection cases. Distinguish DFlash block drafting/target verification from ordinary sampling; measure throughput and memory at matched quality/workload. No custom DFlash training or kernel port.",
+          "locator": "Deep-Path Everything → Part 7 Inference Engineering → 84. Speculative decoding",
+          "evidence": "Prior deferral superseded by ARC-Forge evidence; native inner membership not fully verified. https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md; training/README.md E1–E6; agi3/README.md",
+          "completion_key": "LP-D084@system-20261204"
+        },
+        {
           "id": "LP-D085",
-          "title": "Part 07 · Quantization — quantization error and memory/latency trade-offs (math and problems)",
+          "title": "Part 07 · Quantization — error, calibration, memory and latency",
           "platform": "Deep-ML",
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D085",
           "kind": "concept",
-          "scope": "quantization error and memory/latency trade-offs (math and problems)",
+          "scope": "Derive uniform/groupwise quantization error, scale/zero point and bit budgets; compare INT3/INT4/INT8/FP8 and KV vs weight quantization conceptually. Study Hessian-weighted reconstruction (GPTQ) and quantization-aware recovery via D041. Implement a small groupwise quantizer and compare quality, peak memory and measured speed at matched inputs; distinguish theoretical bits from runtime bytes. No custom INT3 kernel required.",
           "locator": "Deep-Path Everything → Part 7 Inference Engineering → 85. Quantization",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available. ARC-Forge A4/B5 and V40 serving configuration.",
+          "completion_key": "LP-D085@system-20261204"
         },
         {
           "id": "CP-06",
@@ -1949,6 +1997,16 @@
           "evidence": "Bounded complementary allocation; D082/D083/D085 cover kernel and memory costs; inference engine lab is simulated server goodput, not continuous real-time action and bounded GPU use. Distinct task: replay fixed trace with measured latency/VRAM, deadline miss, fallback and no network.",
           "kind": "complementary problem",
           "completion_key": "CP-06@2026-12-04"
+        },
+        {
+          "id": "LP-ARCFORGE-SYSTEM",
+          "title": "ARC-Forge 2026 and Agent Factory 3 — system and training lineage",
+          "platform": "Zulearn",
+          "url": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md",
+          "kind": "competition resource",
+          "locator": "ARC-Forge README; training/README.md steps A–E; agi3/README.md; submissions/agi3-57846476-v40-cards/notebook.ipynb cells 0–6 (zero-based); Agent Factory 3 README and trainer/sample_processor.py",
+          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications.",
+          "evidence": "Pinned public submission versions and run records; original user-uploaded bytes and GGA code inaccessible. Bounded synthesis, not reproduction of training scale."
         }
       ]
     },
