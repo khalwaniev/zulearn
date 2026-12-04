@@ -916,6 +916,108 @@
         "No ARC Prize 2026 final winners verified at inspection; ARC-AGI-4 specifications unknown.",
         "AoPS introductory §§2.2–2.5, 3.4 and intermediate §§4.4–4.6, 5.2–5.4, 10.2–10.3 inspected at contents level; defer as duplicate/paid alternatives to active MIT and original search exercises. MathNet exact accessible problem not verified; no whole archive assigned."
       ]
+    },
+    "system_refinement": {
+      "date": "2026-12-04",
+      "baseline": "eb169ed88b143ce959bda2d942c45692535e4e8a",
+      "status": "partial-source audit; ARC-supported changes only",
+      "source_revisions": {
+        "arc_forge": "307a50ac9112dbdac0c7ac1e27d3d26df4f4f388",
+        "agent_factory_3": "a1836decb836cd52cf2b27f5022f6838cee75df3"
+      },
+      "counts": {
+        "Zulearn": 79,
+        "TensorTonic": 19,
+        "Deep-ML": 82
+      },
+      "bank_count": 36,
+      "restored": [
+        "LP-D049",
+        "LP-D056",
+        "LP-D084"
+      ],
+      "added": [
+        "LP-D041",
+        "LP-ARCFORGE-SYSTEM"
+      ],
+      "expanded": [
+        "LP-D085"
+      ],
+      "removed": [],
+      "changes": [
+        {
+          "id": "LP-D049",
+          "action": "restore",
+          "anchor": "LP-D048",
+          "source": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md; agi3/README.md; training/README.md A5",
+          "prior_coverage": "Hybrid architecture specialization deferred; D048 and inference engineering retain context and memory basics.",
+          "gap": "D048 and D083 do not establish hybrid state and routing trade-offs.",
+          "scope": "Derive dense attention compute/memory scaling and contrast sparse/sliding attention and recurrent state; study gated recurrent/attention and MoE routing concepts where available. Implement or compare one bounded-context method against dense attention on equal inputs; test state reset and memory/quality trade-offs. Do not exhaust unrelated architectures.",
+          "benefit": "D048 and D083 do not establish hybrid state and routing trade-offs.",
+          "opportunity_cost": "One representative comparison; no custom architecture/kernel port."
+        },
+        {
+          "id": "LP-D041",
+          "action": "add",
+          "anchor": "LP-D054",
+          "source": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/training/README.md A2–A5/B1–B6",
+          "prior_coverage": "D054 PEFT and D085 quantization; D041 absent",
+          "gap": "Pruning and student-trajectory reverse KL",
+          "scope": "Complete relevant native math, intuition and coding problems; derive teacher/student cross-entropy, forward and reverse KL, temperature and pruning trade-offs. Use native Math → On-Policy Distillation: Reverse KL from Many Teachers (catalogue item 0621) if not already covered. Explain student-distribution shift and teacher top-k plus tail mass; compare a small teacher/student model at matched evaluation inputs before and after pruning. No large-scale training.",
+          "benefit": "Understand and recover compression quality",
+          "opportunity_cost": "Small model only."
+        },
+        {
+          "id": "LP-D056",
+          "action": "restore",
+          "anchor": "LP-D041",
+          "source": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/training/README.md C2/D3; training/run_records/C2/config/config.json; training/run_records/D3/config/config.json; https://github.com/ycchen-tw/agent-factory-3/blob/a1836decb836cd52cf2b27f5022f6838cee75df3/src/agent_factory_3/trainer/sample_processor.py",
+          "prior_coverage": "Verifier-based LLM RL/GRPO deferred until evidence that the competitive agent needs learned verifier rewards.",
+          "gap": "Classical RL/PPO/PEFT lack token-level group-relative training, exact behavior logprobs and tool masks; verifier and judge rewards are deployed.",
+          "scope": "Learn native policy gradient/importance ratios, PPO clipping, GRPO and Dr. GRPO, reward and credit assignment, KL/entropy, sequence/token normalization, masking tool/user tokens and on/off-policy rollout issues. Derive group advantages with and without standardization; implement a tiny masked verifier-reward policy update, test equal rewards and failed rollouts, and compare SFT/no-RL with RL on matched held-out inputs. Study reward shaping and judge bias separately. Use the 62-step RL Fine-Tuning for LLMs Learning Path as an alternative or targeted supplement for missing competencies after checking exact activity identity; do not duplicate native exercises. No full-scale rollout training.",
+          "benefit": "Classical RL/PPO/PEFT lack token-level group-relative training, exact behavior logprobs and tool masks; verifier and judge rewards are deployed.",
+          "opportunity_cost": "D056 77 observed occurrences; PATH-09 62 historical steps, overlap unresolved; avoid redundant work."
+        },
+        {
+          "id": "LP-D084",
+          "action": "restore",
+          "anchor": "LP-D083",
+          "source": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md; training/README.md E1–E6; agi3/README.md",
+          "prior_coverage": "Speculative decoding specialized work is deferred until profiling demonstrates decoding bottleneck; retain KV cache, quantization and roofline.",
+          "gap": "KV cache and quantization omit a directly deployed decoding mechanism.",
+          "scope": "Derive draft/target acceptance and correction for ordinary speculative sampling, expected accepted tokens and latency break-even. Implement a small reference-correct speculative decoder or native project; test distribution/equivalence and rejection cases. Distinguish DFlash block drafting/target verification from ordinary sampling; measure throughput and memory at matched quality/workload. No custom DFlash training or kernel port.",
+          "benefit": "KV cache and quantization omit a directly deployed decoding mechanism.",
+          "opportunity_cost": "11 observed occurrences; bounded native experiment."
+        },
+        {
+          "id": "LP-D085",
+          "action": "expand",
+          "source": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/training/README.md A4/B5; agi3/README.md",
+          "prior_coverage": "quantization error and memory/latency trade-offs (math and problems)",
+          "gap": "Hessian calibration, weight vs KV precision, practical memory accounting",
+          "scope": "Derive uniform/groupwise quantization error, scale/zero point and bit budgets; compare INT3/INT4/INT8/FP8 and KV vs weight quantization conceptually. Study Hessian-weighted reconstruction (GPTQ) and quantization-aware recovery via D041. Implement a small groupwise quantizer and compare quality, peak memory and measured speed at matched inputs; distinguish theoretical bits from runtime bytes. No custom INT3 kernel required.",
+          "benefit": "Compare compression under matched quality and resources",
+          "opportunity_cost": "Small tensor/model only."
+        },
+        {
+          "id": "LP-ARCFORGE-SYSTEM",
+          "action": "add",
+          "anchor": "CP-06",
+          "source": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md; https://github.com/ycchen-tw/agent-factory-3/blob/a1836decb836cd52cf2b27f5022f6838cee75df3/README.md",
+          "prior_coverage": "Prior winner reading, ReAct, CP-01–06",
+          "gap": "Connect actual training and runtime lineage",
+          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications.",
+          "benefit": "Scientific redesign and ablation",
+          "opportunity_cost": "Selected source reading and toy experiment."
+        }
+      ],
+      "limits": [
+        "Both uploaded notebooks identified but reads and raw recovery denied. Public ARC originals v35/v40 fetched and cell inventory inspected; uploaded byte equivalence unverified. GGA 0.360 notebook exact version/source unavailable; no notebook-specific mechanism asserted.",
+        "ARC4 official specifications unverified; no prediction of format.",
+        "Dated provider inventory; authenticated native membership and 62-step PATH-09 internal steps unverified; no exhaustive deduplication claim.",
+        "No independent training replay or isolated causal component gain established. Large-scale B200 training is not a learner requirement.",
+        "Partial ARC-supported refinement only, not comprehensive audit of all 660 carried files or GGA."
+      ]
     }
   }
 }
