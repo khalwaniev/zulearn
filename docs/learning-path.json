@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "authority": "Competition-directed learning path, 2026-12-04; ARC-Forge system refinement; GGA notebook audit remains blocked.",
+  "authority": "Competition-directed learning path, 2026-12-04; original ARC V35 and GGA notebook audit, exact MIS and provenance refinements.",
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
@@ -1166,9 +1166,10 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D034",
           "kind": "concept",
-          "scope": "math, intuition and coding problems",
+          "scope": "math, intuition and coding problems Transfer the native material to screenshot perception: derive normalized histogram total-variation distance, thresholding and 4/8-connected components, bounding boxes/centroids and crop-to-screen affine coordinate maps. Test translation-invariant histogram collisions, background animation, crop misidentification and pixel-rounding boundaries on synthetic images. Use D035 and already completed native work instead of duplicating it; these are transfer checks, not a separate mandatory vision project.",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 34. Classical Computer Vision: filters, features and geometry",
-          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+          "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available. GGA cell 14 Scene.signature/distance/ink_match/_blobs; cell 12 content_box, QwenAgent._update_crop and Compiler.pix; ARC payload src/arcforge/arc_code/observation.py components/diff_grids/compare_translation.",
+          "completion_key": "LP-D034@notebook-audit-20261204"
         },
         {
           "id": "LP-UNIT-DML-PROJECTS-55570E5C61E3",
@@ -1223,6 +1224,17 @@
           "scope": "math, intuition and coding problems",
           "locator": "Deep-Path Everything → Part 2 Deep Learning → 35. Object Detection and Segmentation",
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
+        },
+        {
+          "id": "LP-D109",
+          "title": "Part 13 · Kinematics, rotations and filtering — visual state estimation",
+          "platform": "Deep-ML",
+          "url": "https://www.deep-ml.com/deep-path",
+          "source_id": "D109",
+          "kind": "concept",
+          "locator": "Deep-Path Everything → Part 13 Toolbox: Robotics and Control → 109. Kinematics, rotations and filtering",
+          "scope": "Complete relevant native kinematics, rotation and filtering problems; derive 2D displacement, velocity, acceleration and frame transformations; estimate motion from noisy time-stamped observations and predict to actual action time with a simple filter. Compare raw finite differences and filtered estimates under observation noise and delay. Use native activities once; no full robotics or 3D control specialization. Exact authenticated activity membership is unresolved.",
+          "evidence": "Stored Deep-Path D109: 8 observed coding problems. GGA cell 23 _match/_sim/_choose and cell 27 measure_fall/learn/check_rule/solve use explicit motion models and estimation. Filtering is a competency to compare, not a claim that either notebook implements Kalman filtering."
         },
         {
           "id": "LP-D039",
@@ -1786,10 +1798,10 @@
           "url": "https://www.deep-ml.com/deep-path",
           "source_id": "D056",
           "kind": "concept",
-          "scope": "Learn native policy gradient/importance ratios, PPO clipping, GRPO and Dr. GRPO, reward and credit assignment, KL/entropy, sequence/token normalization, masking tool/user tokens and on/off-policy rollout issues. Derive group advantages with and without standardization; implement a tiny masked verifier-reward policy update, test equal rewards and failed rollouts, and compare SFT/no-RL with RL on matched held-out inputs. Study reward shaping and judge bias separately. Use the 62-step RL Fine-Tuning for LLMs Learning Path as an alternative or targeted supplement for missing competencies after checking exact activity identity; do not duplicate native exercises. No full-scale rollout training.",
+          "scope": "Learn native policy gradient/importance ratios, PPO clipping, GRPO and Dr. GRPO, reward and credit assignment, KL/entropy, sequence/token normalization, masking tool/user tokens and on/off-policy rollout issues. Derive group advantages with and without standardization; implement a tiny masked verifier-reward policy update, test equal rewards and failed rollouts, and compare SFT/no-RL with RL on matched held-out inputs. Study reward shaping and judge bias separately. Use the 62-step RL Fine-Tuning for LLMs Learning Path as an alternative or targeted supplement for missing competencies after checking exact activity identity; do not duplicate native exercises. No full-scale rollout training. For exact ARC-Forge MIS, derive A_i=R_i-mean_g R, prompt coefficient A_i/(H*T_g), restricted-softmax log probabilities on recorded top-p/top-k support, detached r=exp(logpi-logmu), two-sided indicator 0.2<=r<=5, and loss -sum(coef*stopgrad(r*mask)*logpi). Compare PPO clipping, GRPO normalization, sequence versus prompt reduction, and truncated-IS bias/variance; implement CPU-sized cases for equal rewards, support mismatch, boundary masking for both signs, stale behavior versions and generated-token-only accounting. Derive the gradient and verify it with autograd; compare exact-support and full-vocabulary ratios. Use Deep-ML Math Ordinary vs Weighted Importance Sampling (0639), Dr. GRPO and RLOO Are the Same Advantage Up to G/(G-1) (0294), and native RL exercises only where not already mastered. No mandatory large training or repeated 62-step path.",
           "locator": "Deep-Path Everything → Part 3 Large Language Models → 56. RL for LLMs: PPO, GRPO and beyond",
-          "evidence": "Prior deferral superseded by ARC-Forge evidence; native inner membership not fully verified. https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/training/README.md C2/D3; training/run_records/C2/config/config.json; training/run_records/D3/config/config.json; https://github.com/ycchen-tw/agent-factory-3/blob/a1836decb836cd52cf2b27f5022f6838cee75df3/src/agent_factory_3/trainer/sample_processor.py",
-          "completion_key": "LP-D056@system-20261204"
+          "evidence": "Prior deferral superseded by ARC-Forge evidence; native inner membership not fully verified. https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/training/README.md C2/D3; training/run_records/C2/config/config.json; training/run_records/D3/config/config.json; https://github.com/ycchen-tw/agent-factory-3/blob/a1836decb836cd52cf2b27f5022f6838cee75df3/src/agent_factory_3/trainer/sample_processor.py Pinned ARC-Forge rl_loss.py:213–246,295–319; SPEC.md:7–72; as-run C2/D3 configs and prepare_rl.py/train_rl_service.py; COMPETITION_NOTEBOOK_AUDIT.md.",
+          "completion_key": "LP-D056@notebook-audit-20261204"
         },
         {
           "id": "LP-ARC2024",
@@ -2004,9 +2016,20 @@
           "platform": "Zulearn",
           "url": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md",
           "kind": "competition resource",
-          "locator": "ARC-Forge README; training/README.md steps A–E; agi3/README.md; submissions/agi3-57846476-v40-cards/notebook.ipynb cells 0–6 (zero-based); Agent Factory 3 README and trainer/sample_processor.py",
-          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications.",
-          "evidence": "Pinned public submission versions and run records; original user-uploaded bytes and GGA code inaccessible. Bounded synthesis, not reproduction of training scale."
+          "locator": "Attached ARC V35 notebook; COMPETITION_NOTEBOOK_AUDIT.md §§2–5; ARC-Forge README/training/README, C2/D3 run records, technical report §§11,14 and Appendix C; AF3 separate framework.",
+          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications. Audit the attached V35 notebook cells 0–6 and its verified 539-file payload using the source map in COMPETITION_NOTEBOOK_AUDIT.md; distinguish V35 QAD-only from V40 late RL. Trace exact act/receipt/observation/workspace/reviewer/compaction and official scoring boundaries. Reproduce a small legal-interface event ledger and verify per-session isolation, action scoring, state recovery and resource accounting. Read the C2/D3 train and holdout lists, Appendix C.3 and the contamination analysis; separate exact task-ID disjointness, parent/family overlap, public-game/snapshot reuse, unknown pretraining and hidden evaluation. Design a family/game-disjoint development split and paired evaluation with fixed budget; never treat public-evaluation-derived training as clean held-out generalization.",
+          "evidence": "Original ARC notebook recovered and verified against embedded manifest; V40 and training lineage are separate pinned sources. Full external mounted weights/runtime archives and original run ledgers unavailable. Exact source map and boundaries in COMPETITION_NOTEBOOK_AUDIT.md.",
+          "completion_key": "LP-ARCFORGE-SYSTEM@notebook-audit-20261204"
+        },
+        {
+          "id": "LP-GGA-SYSTEM",
+          "title": "GGA 0.360 notebook — real-time perception, planning and control",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_NOTEBOOK_AUDIT.md",
+          "kind": "competition resource",
+          "locator": "COMPETITION_NOTEBOOK_AUDIT.md §3 and attached gga-lb-0-360(1).ipynb cells 5,7,9,12–18,21–28,30,32 (zero-based); public GGA practice interface",
+          "scope": "Trace the active dispatch → start step → QwenAgent actor/background coach → parser/compiler → timed action path and distinguish unused pickers and sample-only solvers. Derive observation/action delay alignment, finite-horizon receding-horizon control, Bellman lattice recurrence, resource-constrained subset DP with dominance, and expectimax from the four sample solvers without copying game-specific constants into general evaluation. Implement a small synthetic moving-target or grid control environment with timestamped observations, delayed action programs, safe interruption, state-estimation and resource costs; compare immediate reactive, open-loop timed and receding-horizon policies with equal budgets. Test delayed attribution, false motion/no-op, stale or prior-game coach messages, crop maps and legal-action fallback. Reuse CP-02/03/04/06 and D034/D109/D070/D077/D068, not duplicate their exercises. Log score, action age, latency p50/p95, invalid actions and resource use; use independent unseen rule families and repeated seeds, not public solver gains as generalization evidence. No hidden-game inference, game-source access or full-model training.",
+          "evidence": "Original notebook SHA-256 3073da598ccd5b417885e19ef75952b5021d2b30624f81bd4b5b06ac93a7e8e9. Active code and saved non-rerun output inspected; exact GGA kernel version and scored 0.360 result not independently authenticated."
         }
       ]
     },
@@ -2018,10 +2041,11 @@
           "title": "GGA public practice — four games, one offline agent",
           "platform": "Zulearn",
           "url": "https://generalistgaming.org/competition/",
-          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims. Extend the earlier one-game baseline; use the same permitted action interface and actual rule-defined timing, rather than treating the synthetic 50-ms exercise as a competition requirement.",
+          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims. Extend the earlier one-game baseline; use the same permitted action interface and actual rule-defined timing, rather than treating the synthetic 50-ms exercise as a competition requirement. Report the game-ID-dispatched sample specialists only as an optional public-practice comparator, not evidence of hidden-game ability. Evaluate the same general agent with and without allowed persistent memory on disjoint practice variants, isolate per-game episodic reset from cross-game reusable knowledge, freeze policy/tuning before evaluation and repeat matched seeds/order. Log actual action activation and observation times, completed/interrupted timed programs, coach staleness and matched compute budget; report uncertainty and negative results. Never infer private rank from sample-game scores.",
           "locator": "Competition → Kaggle Data/Code and Rules; four public games",
-          "evidence": "Official competition: one notebook, single GPU, 28 hidden games.",
-          "kind": "competition resource"
+          "evidence": "Official competition: one notebook, single GPU, 28 hidden games. GGA cells 12 QwenAgent._new_game/_step, 18 Agent._new_game, 21 dispatch, 30 final Agent; official benchmark/FAQ.",
+          "kind": "competition resource",
+          "completion_key": "LP-GGA-PRACTICE@notebook-audit-20261204"
         },
         {
           "id": "LP-ARC2-PRACTICE",

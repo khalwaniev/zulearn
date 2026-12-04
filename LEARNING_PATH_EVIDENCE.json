@@ -1018,6 +1018,167 @@
         "No independent training replay or isolated causal component gain established. Large-scale B200 training is not a learner requirement.",
         "Partial ARC-supported refinement only, not comprehensive audit of all 660 carried files or GGA."
       ]
+    },
+    "notebook_audit": {
+      "date": "2026-12-04",
+      "baseline": "62818c86b3e62b61fdc876f4e3e52df775277469",
+      "status": "original notebook static audit and bounded refinement",
+      "sources": {
+        "arc": {
+          "filename": "arc-code-hs110-click(1).ipynb",
+          "bytes": 759046,
+          "sha256": "0bf6405ffacfcf1fb9ffe2d37177042cdcc246c38b1d35f8f20c5065f8ce2dc2",
+          "cells": 7,
+          "code_cells": 6,
+          "build": "00a62b51141cbaa7684f23935ff6ca21a35885dc",
+          "embedded": {
+            "files": 539,
+            "bytes": 2008947,
+            "python": 52,
+            "json": 56,
+            "markdown": 429,
+            "shell": 2,
+            "manifest_mismatches": 0,
+            "syntax_errors": 0
+          },
+          "public_source": "submissions/agi3-57678190-v35-click/notebook.ipynb",
+          "repository_blob": "2b59f0d8290f9126475fe43d4fb59849fa3dc770",
+          "kaggle_version": 362591255,
+          "uploaded_bytes_equal_to_archive": "not asserted",
+          "save_run": "finished, non-scored public oversampled rehearsal"
+        },
+        "gga": {
+          "filename": "gga-lb-0-360(1).ipynb",
+          "bytes": 251695,
+          "sha256": "3073da598ccd5b417885e19ef75952b5021d2b30624f81bd4b5b06ac93a7e8e9",
+          "cells": 33,
+          "code_cells": 21,
+          "syntax_errors": 0,
+          "kaggle_version": "unverified",
+          "upstream_version": 373376666,
+          "save_run": "model ready 541 s, serving 543 s, non-rerun placeholder only"
+        }
+      },
+      "source_revisions": {
+        "arc_forge": "307a50ac9112dbdac0c7ac1e27d3d26df4f4f388",
+        "agent_factory_3": "a1836decb836cd52cf2b27f5022f6838cee75df3"
+      },
+      "counts": {
+        "Zulearn": 80,
+        "TensorTonic": 19,
+        "Deep-ML": 83
+      },
+      "bank_count": 36,
+      "added": [
+        "LP-D109",
+        "LP-GGA-SYSTEM"
+      ],
+      "expanded": [
+        "LP-D034",
+        "LP-D056",
+        "LP-ARCFORGE-SYSTEM",
+        "LP-GGA-PRACTICE"
+      ],
+      "removed": [],
+      "reordered": [],
+      "changes": [
+        {
+          "id": "LP-D109",
+          "action": "add",
+          "anchor": "LP-D035",
+          "source": "GGA cells 23, 27; data/deep_path.json D109",
+          "prior_coverage": "D034/D035 visual geometry and segmentation; D068 world models later; no active dedicated kinematics/filtering scope",
+          "scope": "Complete relevant native kinematics, rotation and filtering problems; derive 2D displacement, velocity, acceleration and frame transformations; estimate motion from noisy time-stamped observations and predict to actual action time with a simple filter. Compare raw finite differences and filtered estimates under observation noise and delay. Use native activities once; no full robotics or 3D control specialization. Exact authenticated activity membership is unresolved.",
+          "benefit": "Delay-aware explicit state estimation and low-cost predictive baselines",
+          "opportunity_cost": "Eight observed native coding problems; scope relevant subset, no robotics survey."
+        },
+        {
+          "id": "LP-D034",
+          "action": "expand",
+          "source": "GGA cell 14 Scene.signature/distance/ink_match/_blobs; cell 12 content_box, QwenAgent._update_crop and Compiler.pix; ARC payload src/arcforge/arc_code/observation.py components/diff_grids/compare_translation.",
+          "prior_coverage": "math, intuition and coding problems",
+          "gap": "Vision scope lacked explicit deterministic screen abstraction and coordinate/observation failure checks.",
+          "scope": "math, intuition and coding problems Transfer the native material to screenshot perception: derive normalized histogram total-variation distance, thresholding and 4/8-connected components, bounding boxes/centroids and crop-to-screen affine coordinate maps. Test translation-invariant histogram collisions, background animation, crop misidentification and pixel-rounding boundaries on synthetic images. Use D035 and already completed native work instead of duplicating it; these are transfer checks, not a separate mandatory vision project.",
+          "benefit": "Robust low-latency perception and grounding, with counterexamples.",
+          "opportunity_cost": "Short synthetic transfer after native work."
+        },
+        {
+          "id": "LP-D056",
+          "action": "expand",
+          "source": "Pinned ARC-Forge rl_loss.py:213–246,295–319; SPEC.md:7–72; as-run C2/D3 configs and prepare_rl.py/train_rl_service.py; COMPETITION_NOTEBOOK_AUDIT.md.",
+          "prior_coverage": "Learn native policy gradient/importance ratios, PPO clipping, GRPO and Dr. GRPO, reward and credit assignment, KL/entropy, sequence/token normalization, masking tool/user tokens and on/off-policy rollout issues. Derive group advantages with and without standardization; implement a tiny masked verifier-reward policy update, test equal rewards and failed rollouts, and compare SFT/no-RL with RL on matched held-out inputs. Study reward shaping and judge bias separately. Use the 62-step RL Fine-Tuning for LLMs Learning Path as an alternative or targeted supplement for missing competencies after checking exact activity identity; do not duplicate native exercises. No full-scale rollout training.",
+          "gap": "Previous generic importance-ratio and normalization scope did not establish actual MIS, replayed support or prompt-token weighting.",
+          "scope": "Learn native policy gradient/importance ratios, PPO clipping, GRPO and Dr. GRPO, reward and credit assignment, KL/entropy, sequence/token normalization, masking tool/user tokens and on/off-policy rollout issues. Derive group advantages with and without standardization; implement a tiny masked verifier-reward policy update, test equal rewards and failed rollouts, and compare SFT/no-RL with RL on matched held-out inputs. Study reward shaping and judge bias separately. Use the 62-step RL Fine-Tuning for LLMs Learning Path as an alternative or targeted supplement for missing competencies after checking exact activity identity; do not duplicate native exercises. No full-scale rollout training. For exact ARC-Forge MIS, derive A_i=R_i-mean_g R, prompt coefficient A_i/(H*T_g), restricted-softmax log probabilities on recorded top-p/top-k support, detached r=exp(logpi-logmu), two-sided indicator 0.2<=r<=5, and loss -sum(coef*stopgrad(r*mask)*logpi). Compare PPO clipping, GRPO normalization, sequence versus prompt reduction, and truncated-IS bias/variance; implement CPU-sized cases for equal rewards, support mismatch, boundary masking for both signs, stale behavior versions and generated-token-only accounting. Derive the gradient and verify it with autograd; compare exact-support and full-vocabulary ratios. Use Deep-ML Math Ordinary vs Weighted Importance Sampling (0639), Dr. GRPO and RLOO Are the Same Advantage Up to G/(G-1) (0294), and native RL exercises only where not already mastered. No mandatory large training or repeated 62-step path.",
+          "benefit": "Independent implementation and scientific comparison of the real optimizer.",
+          "opportunity_cost": "Tiny CPU tensors and toy policy; native exercises first."
+        },
+        {
+          "id": "LP-ARCFORGE-SYSTEM",
+          "action": "expand",
+          "source": "Original arc-code-hs110-click upload, SHA-256 0bf6405ffacfcf1fb9ffe2d37177042cdcc246c38b1d35f8f20c5065f8ce2dc2; pinned C2/D3 lists, C1 selection, paper §14.2/App C.3.",
+          "prior_coverage": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications.",
+          "gap": "Prior integration could not inspect original upload or confirm data boundaries.",
+          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications. Audit the attached V35 notebook cells 0–6 and its verified 539-file payload using the source map in COMPETITION_NOTEBOOK_AUDIT.md; distinguish V35 QAD-only from V40 late RL. Trace exact act/receipt/observation/workspace/reviewer/compaction and official scoring boundaries. Reproduce a small legal-interface event ledger and verify per-session isolation, action scoring, state recovery and resource accounting. Read the C2/D3 train and holdout lists, Appendix C.3 and the contamination analysis; separate exact task-ID disjointness, parent/family overlap, public-game/snapshot reuse, unknown pretraining and hidden evaluation. Design a family/game-disjoint development split and paired evaluation with fixed budget; never treat public-evaluation-derived training as clean held-out generalization.",
+          "benefit": "Reproducibility, legal isolation and trustworthy causal experiments.",
+          "opportunity_cost": "Source synthesis and small ledger fixture, no reproduction of 110 concurrent sessions."
+        },
+        {
+          "id": "LP-GGA-SYSTEM",
+          "action": "add",
+          "anchor": "LP-ARCFORGE-SYSTEM",
+          "source": "Original GGA cells 12,14–18,21,23–27,30; official https://generalistgaming.org/benchmark/",
+          "prior_coverage": "CP-02/06 abstract timing and fallback; CP-03/04 exploration/memory; D070/D077/D068 known/learned dynamics; absent integrated delayed action compilation and explicit predictive planning study",
+          "scope": "Trace the active dispatch → start step → QwenAgent actor/background coach → parser/compiler → timed action path and distinguish unused pickers and sample-only solvers. Derive observation/action delay alignment, finite-horizon receding-horizon control, Bellman lattice recurrence, resource-constrained subset DP with dominance, and expectimax from the four sample solvers without copying game-specific constants into general evaluation. Implement a small synthetic moving-target or grid control environment with timestamped observations, delayed action programs, safe interruption, state-estimation and resource costs; compare immediate reactive, open-loop timed and receding-horizon policies with equal budgets. Test delayed attribution, false motion/no-op, stale or prior-game coach messages, crop maps and legal-action fallback. Reuse CP-02/03/04/06 and D034/D109/D070/D077/D068, not duplicate their exercises. Log score, action age, latency p50/p95, invalid actions and resource use; use independent unseen rule families and repeated seeds, not public solver gains as generalization evidence. No hidden-game inference, game-source access or full-model training.",
+          "benefit": "Connect first-principles perception, state estimation and control with competitive real-time engineering",
+          "opportunity_cost": "One bounded integration exercise, not a second general curriculum or sample-solver reproduction."
+        },
+        {
+          "id": "LP-GGA-PRACTICE",
+          "action": "expand",
+          "source": "GGA cells 12 QwenAgent._new_game/_step, 18 Agent._new_game, 21 dispatch, 30 final Agent; official benchmark/FAQ.",
+          "prior_coverage": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims. Extend the earlier one-game baseline; use the same permitted action interface and actual rule-defined timing, rather than treating the synthetic 50-ms exercise as a competition requirement.",
+          "gap": "Existing practice asked for persistent memory, but did not explicitly separate sample dispatch, episode-local reset and timing-aware causal evaluation.",
+          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims. Extend the earlier one-game baseline; use the same permitted action interface and actual rule-defined timing, rather than treating the synthetic 50-ms exercise as a competition requirement. Report the game-ID-dispatched sample specialists only as an optional public-practice comparator, not evidence of hidden-game ability. Evaluate the same general agent with and without allowed persistent memory on disjoint practice variants, isolate per-game episodic reset from cross-game reusable knowledge, freeze policy/tuning before evaluation and repeat matched seeds/order. Log actual action activation and observation times, completed/interrupted timed programs, coach staleness and matched compute budget; report uncertainty and negative results. Never infer private rank from sample-game scores.",
+          "benefit": "Measure generalization rather than public-game specialization.",
+          "opportunity_cost": "Extend existing practice, no new bank activity."
+        }
+      ],
+      "mis": {
+        "algorithm": "mis",
+        "adv_normalization": "none",
+        "loss_reduction": "prompt",
+        "low": 0.2,
+        "high": 5,
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": 20,
+        "max_staleness": 8,
+        "support_replay": true,
+        "formula": "A_i=R_i-mean_g R; coef=A_i/(H*T_g); w=stopgrad(r*1[0.2<=r<=5]); loss=-sum(coef*w*logpi); r=exp(logpi-logmu) on recorded sampling support"
+      },
+      "contamination": {
+        "c2_train": 90,
+        "c2_heldout": 60,
+        "c2_exact_overlap": 0,
+        "c2_train_public_eval": 60,
+        "c2_train_audited_hard": 30,
+        "c2_heldout_excluded_ambiguous": 7,
+        "d3_train": 235,
+        "d3_train_games": 18,
+        "d3_heldout": 2,
+        "d3_exact_overlap": 0,
+        "d3_heldout_game": "s5i5",
+        "qad_supervised_tokens": 723000000,
+        "qad_evaluation_family_share": 0.206,
+        "source": "C1 selection; C2/D3 lists; technical report §§7.4,14.2, App C.3"
+      },
+      "limits": [
+        "All uploaded cells read and statically parsed (writefile magic stripped); all 539 embedded files decoded, inventoried and hash-prefix checked, all embedded Python/JSON parsed. Key active mechanisms traced; not a formal line-by-line semantic proof of every historical prompt/config/module or external binary.",
+        "Mounted model weights, actual external model config files, SGLang runtime archives, competition harness/gateway packages, training tensor datasets/ledgers and private games unavailable. No actual GPU execution, fresh game rollouts, or verification of 0.360 score. No unverified model parameter count inferred from differing source comments.",
+        "Provider repository snapshot: 112 concepts and 1853 inventory observations (including historical/overlapping entries); full authenticated activities and deduplication unavailable. No new ungrounded provider item IDs.",
+        "No ARC-AGI-4 specifications found on official site as of 2026-12-04; no assumed format. GGA official benchmark states 32 games; competition-specific split claims in notebook are author-reported, not independent Kaggle result verification.",
+        "Training-data card could not be retrieved; run-record lists and author report establish limited contamination boundaries, not full sample-level lineage, hidden independence proof or competition-rule judgment."
+      ]
     }
   }
 }
