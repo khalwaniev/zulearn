@@ -20,3 +20,8 @@ Owner requested targeted optimization without redesign. 166 resource scopes ({"D
 ## Competition system-driven partial refinement (2026-12-04)
 
 180 active leaves (82 Deep-ML, 19 TensorTonic, 79 Zulearn), 36 bank entries. Restored D049, D056, D084; added D041 and ARC-Forge/Agent Factory source synthesis; expanded D085. No removals. Both uploaded notebook bytes inaccessible; repository ARC originals and training records support this bounded revision, not a completed GGA code audit. See COMPETITION_SYSTEM_REFINEMENT.md and evidence system_refinement. Historical decisions retained, superseded only for restored IDs.
+
+
+## Original notebook audit (2026-12-04)
+
+182 active leaves (83 Deep-ML, 19 TensorTonic, 80 Zulearn), 36 bank entries. Add scoped D109 and GGA system synthesis; expand D034, D056 (exact MIS), LP-ARCFORGE-SYSTEM (verified original source and contamination boundaries) and LP-GGA-PRACTICE (fair transfer). No removals or reordering of existing leaves. Original notebooks statically audited; external mounts and full provider membership unavailable. See COMPETITION_NOTEBOOK_AUDIT.md and evidence.competition_revision.notebook_audit. Historical decisions/progress preserved.
