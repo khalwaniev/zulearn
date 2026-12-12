@@ -4,9 +4,14 @@
   const doneStatus=s=>['completed_reported','completed_assisted','completed_independent','independently_mastered'].includes(s);
   const leaves=nodes=>nodes.flatMap(n=>n.children?leaves(n.children):[n]);
   const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const resourceAnchor = id => 'resource-' + encodeURIComponent(id);
   function validate(m){
     if(m.schema_version!==1||!Array.isArray(m.sections)||!Array.isArray(m.bank))return false;
     const ls=leaves(m.sections),ids=new Set(ls.map(x=>x.id)),bs=new Set(m.bank.map(x=>x.id));
+    const entryPoints = m.entry_points ?? [];
+    if (!Array.isArray(entryPoints) ||
+        !entryPoints.every(point => point && ids.has(point.id) && typeof point.label === 'string' && point.label.trim()) ||
+        new Set(entryPoints.map(point => point.id)).size !== entryPoints.length) return false;
     return ls.length===ids.size&&bs.size===m.bank.length&&ls.every(x=>x.id&&x.title&&['Deep-ML','TensorTonic','Zulearn'].includes(x.platform)&&(/^https:\/\//.test(x.url)||x.url==='#problem-'+encodeURIComponent(x.id)&&bs.has(x.id)))&&m.bank.every(x=>ids.has(x.id)&&ls.find(l=>l.id===x.id).url==='#problem-'+encodeURIComponent(x.id)&&/^https:\/\//.test(x.source_url));
   }
   function completion(id,by,local,progress){const key=by.get(id)?.completion_key||id;return Object.prototype.hasOwnProperty.call(local,key)?local[key]===true:!!by.get(id)?.committed_id&&doneStatus(progress.records?.[by.get(id).committed_id]?.status)}
@@ -18,11 +23,58 @@
   const checked=id=>completion(id,by,local,progress);
   function guidance(x){return [x.locator&&'<div class="resource-guide"><strong>Find:</strong> '+esc(x.locator)+'</div>',x.scope&&'<div class="resource-guide"><strong>Complete:</strong> '+esc(x.scope)+'</div>'].filter(Boolean).join('')}
   function bankBody(x){return x.problem?'<div class="bank-problem">'+esc(x.problem)+'</div><details class="bank-reveal"><summary>Hint</summary><p>'+esc(x.hint)+'</p></details><details class="bank-reveal"><summary>Solution / checks</summary><p>'+esc(x.solution)+'</p></details>':''}
-  function row(x,bank=false){return '<div class="learning-row"'+(bank?' id="problem-'+esc(encodeURIComponent(x.id))+'"':'')+'><input type="checkbox" data-unit="'+esc(x.id)+'" aria-label="Complete '+esc(x.title)+'"'+(checked(x.id)?' checked':'')+'><div class="resource"><a href="'+esc(bank?x.source_url:x.url)+'" title="'+esc([x.locator,x.scope].filter(Boolean).join(' — '))+'"'+((bank||x.url.startsWith('https:'))?' target="_blank" rel="noopener noreferrer"':'')+'>'+(bank?'':numberBy.get(x.id)+'. ')+esc(x.title)+'</a><span class="platform">'+esc(x.platform)+'</span>'+guidance(x)+(bank?bankBody(x):'')+'</div></div>'}
+  function row(x,bank=false){
+    const anchor = bank ? 'problem-' + encodeURIComponent(x.id) : resourceAnchor(x.id);
+    return '<div class="learning-row" id="'+esc(anchor)+'"><input type="checkbox" data-unit="'+esc(x.id)+'" aria-label="Complete '+esc(x.title)+'"'+(checked(x.id)?' checked':'')+'><div class="resource"><a href="'+esc(bank?x.source_url:x.url)+'" title="'+esc([x.locator,x.scope].filter(Boolean).join(' — '))+'"'+((bank||x.url.startsWith('https:'))?' target="_blank" rel="noopener noreferrer"':'')+'>'+(bank?'':numberBy.get(x.id)+'. ')+esc(x.title)+'</a><span class="platform">'+esc(x.platform)+'</span>'+guidance(x)+(bank?bankBody(x):'')+'</div></div>';
+  }
   function nodes(ns,top=false){return ns.map(n=>n.children?(top?'<section class="learning-stage"><h2>'+esc(n.title)+'</h2>'+nodes(n.children)+'</section>':'<details open class="learning-group"><summary>'+esc(n.title)+'</summary><div class="nested">'+nodes(n.children)+'</div></details>'):row(n)).join('')}
-  function showNext(){const x=ordered.find(x=>!checked(x.id));const e=document.getElementById('next');if(x)e.innerHTML='<span class="next-label">Next</span> <a href="'+esc(x.url)+'" title="'+esc([x.locator,x.scope].filter(Boolean).join(' — '))+'"'+(x.url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'>'+numberBy.get(x.id)+'. '+esc(x.title)+'</a><span class="platform">'+esc(x.platform)+'</span>'+guidance(x);else e.textContent='All selected resources checked.';document.querySelectorAll('.learning-row').forEach(r=>r.classList.toggle('done',r.querySelector('input').checked));if(x){const el=[...document.querySelectorAll('#resources input')].find(i=>i.dataset.unit===x.id);for(let p=el?.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}}
-  function route(){const h=location.hash,bank=h==='#bank'||h.startsWith('#problem-');document.getElementById('resources').hidden=bank;document.getElementById('bank').hidden=!bank;document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')===(bank?'#bank':'#resources')?'page':'false'));if(h.startsWith('#problem-')){const e=document.getElementById(h.slice(1));if(e)e.scrollIntoView({block:'center'});}else window.scrollTo(0,0);}
-  function render(){app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Learn unfamiliar material thoroughly, derive and implement, then transfer independently. Accelerate equivalent drills after competence; revisit weaknesses. Checkmarks record completed scopes, not mastery.</p><div id="next" class="next" aria-live="polite"></div>'+nodes(manifest.sections,true)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';showNext();const next=ordered.find(x=>!checked(x.id));if(next){const el=[...document.querySelectorAll('#resources input')].find(i=>i.dataset.unit===next.id);for(let p=el?.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}route();if(!storageOK)document.getElementById('saveStatus').textContent='Browser storage unavailable. Checkmarks cannot persist after reload.'}
+  function revealRow(row) {
+    for (let parent = row?.parentElement; parent; parent = parent.parentElement) {
+      if (parent.tagName === 'DETAILS') parent.open = true;
+    }
+  }
+  function showNext(){
+    const x=ordered.find(x=>!checked(x.id));
+    const e=document.getElementById('next');
+    if(x){
+      e.innerHTML='<span class="next-label">Next in sequence</span> <a href="'+esc(x.url)+'" title="'+esc([x.locator,x.scope].filter(Boolean).join(' — '))+'"'+(x.url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'>'+numberBy.get(x.id)+'. '+esc(x.title)+'</a><span class="platform">'+esc(x.platform)+'</span>'+guidance(x);
+      revealRow(document.getElementById(resourceAnchor(x.id)));
+    }else{
+      e.textContent='All selected resources checked.';
+    }
+    document.querySelectorAll('.learning-row').forEach(r=>r.classList.toggle('done',r.querySelector('input').checked));
+  }
+  function route() {
+    const hash = location.hash;
+    const bank = hash === '#bank' || hash.startsWith('#problem-');
+    document.getElementById('resources').hidden = bank;
+    document.getElementById('bank').hidden = !bank;
+    document.querySelectorAll('nav a').forEach(link => {
+      link.setAttribute('aria-current', link.getAttribute('href') === (bank ? '#bank' : '#resources') ? 'page' : 'false');
+    });
+
+    const resource = hash.startsWith('#resource-');
+    const target = resource || hash.startsWith('#problem-') ? document.getElementById(hash.slice(1)) : null;
+    if (!target) {
+      window.scrollTo(0, 0);
+      return;
+    }
+    revealRow(target);
+    if (resource) target.querySelector('input').focus({preventScroll: true});
+    target.scrollIntoView({block: 'center'});
+  }
+  function render(){
+    const links = (manifest.entry_points ?? []).map(point =>
+      '<a href="#'+esc(resourceAnchor(point.id))+'">'+esc(point.label)+'</a>'
+    );
+    const practice = links.length
+      ? '<p id="competition-practice" class="resource-guide"><strong>Competition practice</strong> · '+links.join(' · ')+'</p>'
+      : '';
+    app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Start the public baselines alongside the numbered sequence. Use a fresh independent task before accelerating a familiar scope. Checkmarks record completed scopes.</p>'+practice+'<div id="next" class="next" aria-live="polite"></div>'+nodes(manifest.sections,true)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';
+    showNext();
+    route();
+    if(!storageOK)document.getElementById('saveStatus').textContent='Browser storage unavailable. Checkmarks cannot persist after reload.';
+  }
   async function start(){try{[manifest,progress]=await Promise.all([get('learning-path.json'),get('progress.json')]);if(!validate(manifest))throw Error('Invalid learning path');ordered=leaves(manifest.sections);numberBy=new Map(ordered.map((x,i)=>[x.id,i+1]));by=new Map(ordered.map(x=>[x.id,x]));loadLocal();render();app.addEventListener('change',e=>{const input=e.target;if(!input.matches('input[data-unit]'))return;const id=input.dataset.unit;if(!by.has(id))return;local[by.get(id)?.completion_key||id]=input.checked;try{localStorage.setItem(KEY,JSON.stringify(local));}catch{storageOK=false;document.getElementById('saveStatus').textContent='Browser storage unavailable. Checkmarks cannot persist after reload.'}document.querySelectorAll('input[data-unit]').forEach(i=>{if(i.dataset.unit===id)i.checked=input.checked;});showNext();});window.addEventListener('hashchange',route);window.addEventListener('storage',e=>{if(e.key===KEY){local={};loadLocal();document.querySelectorAll('input[data-unit]').forEach(i=>i.checked=checked(i.dataset.unit));showNext();}});root.ZulearnPath={manifest,getLocal:()=>({...local})};}catch(e){app.textContent=e.message;}}
   start();
 })(typeof globalThis!=='undefined'?globalThis:this);

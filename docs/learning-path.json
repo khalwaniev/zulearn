@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "authority": "Competition-directed learning path, 2026-12-04; original ARC V35 and GGA notebook audit, exact MIS and provenance refinements.",
+  "authority": "One ordered learning path for Generalist Gaming Agent, ARC-AGI-3, ARC-AGI-4 preparation and ARC Paper Prize preparation. Run public baselines alongside the foundations.",
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
@@ -12,8 +12,8 @@
           "platform": "Zulearn",
           "url": "https://generalistgaming.org/competition/",
           "kind": "selected resource",
-          "scope": "Read competition details and follow official Kaggle Rules; benchmark and FAQ explain continuous time, 32 games, four public practice games, memory across games, single GPU/offline. Orientation only; practice later.",
-          "evidence": "Public source locator; login access not tested.",
+          "scope": "Check the Kaggle timeline, current submission rules and legal observations/actions. The organizer lists 1 March 2027 as the final deadline. Identify the four public practice games and how an offline single-GPU agent can carry memory through a session. Start the public baseline while working through the foundations.",
+          "evidence": "Official competition and benchmark pages checked 2026-12-12. Use Kaggle for rule details and deadline time.",
           "locator": "Competition → Rules (Kaggle), Benchmark and FAQ"
         },
         {
@@ -557,14 +557,14 @@
         },
         {
           "id": "LP-GGA-EARLY-BASELINE",
-          "title": "GGA public practice — minimal perception-action baseline",
+          "title": "GGA starter — one game, one measured offline baseline",
           "platform": "Zulearn",
-          "url": "https://generalistgaming.org/competition/",
-          "scope": "Begin public experiments now: verify current permitted interface and legal actions; run a random/default policy, then a simple NumPy pixel-feature policy on one public game. Log scores, observation age and action latency. Keep a fixed development/evaluation split; no network in inference. If inaccessible, do CP-02 locally and leave this public entry unchecked until run. Continue experiments alongside learning; CNN upgrades belong later.",
-          "locator": "Competition → Kaggle Data / Code / Rules; public practice harness.",
-          "evidence": "Official real-time specification; early low-cost baseline, distinct from final four-game integration.",
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/code",
+          "scope": "Run a pinned starter or a legal default policy on one public game. Save an action trace, outcome, p50/p95 decision latency and frame age when actions take effect. Write a minimal pixel-feature-to-action function from scratch, check it on a fresh frame, then rerun the same game with that change. Use CP-02 and the scoped array and latency exercises to repair gaps in the loop.",
+          "locator": "Kaggle Code → pinned GGA starters, including GGA Starter: Gemma 4 31B on Transformers. Kaggle Data contains the harness and practice games.",
+          "evidence": "Official Kaggle starter locator and organizer benchmark. CP-02 prepares the timing check. Completion requires a measured public run.",
           "kind": "competition resource",
-          "completion_key": "LP-GGA-EARLY-BASELINE@2026-12-04"
+          "completion_key": "LP-GGA-EARLY-BASELINE@2026-12-12"
         },
         {
           "id": "CP-02",
@@ -1442,7 +1442,7 @@
           "url": "https://arcprize.org/blog/arc-prize-2026-milestone-1",
           "scope": "Compare The Duck's live Python REPL, alternative visual/grid views and context eviction with Reki's structured action queue, reflection and dead-signature exploration, and forge's optional candidate arbitration. Identify reusable mechanisms; distinguish milestone scores from final hidden scores. Do not reproduce game-specific shortcuts.",
           "locator": "Official milestone report → winner descriptions and linked materials.",
-          "evidence": "Official July 2026 milestone report; final results not yet announced as of Dec 3.",
+          "evidence": "Official July 2026 milestone report. The final 2026 rankings and harnesses are covered in the separate final-results resource.",
           "kind": "competition resource"
         },
         {
@@ -2016,8 +2016,8 @@
           "platform": "Zulearn",
           "url": "https://github.com/ycchen-tw/ARC-Forge-2026/blob/307a50ac9112dbdac0c7ac1e27d3d26df4f4f388/README.md",
           "kind": "competition resource",
-          "locator": "Attached ARC V35 notebook; COMPETITION_NOTEBOOK_AUDIT.md §§2–5; ARC-Forge README/training/README, C2/D3 run records, technical report §§11,14 and Appendix C; AF3 separate framework.",
-          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications. Audit the attached V35 notebook cells 0–6 and its verified 539-file payload using the source map in COMPETITION_NOTEBOOK_AUDIT.md; distinguish V35 QAD-only from V40 late RL. Trace exact act/receipt/observation/workspace/reviewer/compaction and official scoring boundaries. Reproduce a small legal-interface event ledger and verify per-session isolation, action scoring, state recovery and resource accounting. Read the C2/D3 train and holdout lists, Appendix C.3 and the contamination analysis; separate exact task-ID disjointness, parent/family overlap, public-game/snapshot reuse, unknown pretraining and hidden evaluation. Design a family/game-disjoint development split and paired evaluation with fixed budget; never treat public-evaluation-derived training as clean held-out generalization.",
+          "locator": "COMPETITION_NOTEBOOK_AUDIT.md §§2–5, pinned ARC-Forge README and training records, and the linked technical report. Use V35 cells 0–6 when the original notebook is available.",
+          "scope": "Trace exact source/assets, program synthesis and test verification, observation–act loop, workspace/reviewer memory, reward/trajectory masks, compression/distillation, speculative serving and evaluation. Compare ARC2 r4 vs ARC3 v8 actual configs; AF3 is a separate framework. Reconstruct a small end-to-end toy workflow with isolated train/eval and matched inference budget; select one improvement and design an ablation. Do not copy public-game-specific information into held-out evaluation or infer ARC4 specifications. Use the pinned source and verified V35 payload map in COMPETITION_NOTEBOOK_AUDIT.md to trace cells 0–6; distinguish V35 QAD-only from V40 late RL. Trace exact act/receipt/observation/workspace/reviewer/compaction and official scoring boundaries. Reproduce a small legal-interface event ledger and verify per-session isolation, action scoring, state recovery and resource accounting. Read the C2/D3 train and holdout lists, Appendix C.3 and the contamination analysis; separate exact task-ID disjointness, parent/family overlap, public-game/snapshot reuse, unknown pretraining and hidden evaluation. Design a family/game-disjoint development split and paired evaluation with fixed budget; never treat public-evaluation-derived training as clean held-out generalization.",
           "evidence": "Original ARC notebook recovered and verified against embedded manifest; V40 and training lineage are separate pinned sources. Full external mounted weights/runtime archives and original run ledgers unavailable. Exact source map and boundaries in COMPETITION_NOTEBOOK_AUDIT.md.",
           "completion_key": "LP-ARCFORGE-SYSTEM@notebook-audit-20261204"
         },
@@ -2027,8 +2027,8 @@
           "platform": "Zulearn",
           "url": "https://github.com/khalwaniev/zulearn/blob/main/COMPETITION_NOTEBOOK_AUDIT.md",
           "kind": "competition resource",
-          "locator": "COMPETITION_NOTEBOOK_AUDIT.md §3 and attached gga-lb-0-360(1).ipynb cells 5,7,9,12–18,21–28,30,32 (zero-based); public GGA practice interface",
-          "scope": "Trace the active dispatch → start step → QwenAgent actor/background coach → parser/compiler → timed action path and distinguish unused pickers and sample-only solvers. Derive observation/action delay alignment, finite-horizon receding-horizon control, Bellman lattice recurrence, resource-constrained subset DP with dominance, and expectimax from the four sample solvers without copying game-specific constants into general evaluation. Implement a small synthetic moving-target or grid control environment with timestamped observations, delayed action programs, safe interruption, state-estimation and resource costs; compare immediate reactive, open-loop timed and receding-horizon policies with equal budgets. Test delayed attribution, false motion/no-op, stale or prior-game coach messages, crop maps and legal-action fallback. Reuse CP-02/03/04/06 and D034/D109/D070/D077/D068, not duplicate their exercises. Log score, action age, latency p50/p95, invalid actions and resource use; use independent unseen rule families and repeated seeds, not public solver gains as generalization evidence. No hidden-game inference, game-source access or full-model training.",
+          "locator": "COMPETITION_NOTEBOOK_AUDIT.md §3 documents the active GGA cells 5, 7, 9, 12–18, 21–28, 30 and 32. Use the public GGA harness for the experiment.",
+          "scope": "Use the documented cell map to trace the active dispatch → start step → QwenAgent actor/background coach → parser/compiler → timed action path and distinguish unused pickers and sample-only solvers. Derive observation/action delay alignment, finite-horizon receding-horizon control, Bellman lattice recurrence, resource-constrained subset DP with dominance, and expectimax from the four sample solvers without copying game-specific constants into general evaluation. Implement a small synthetic moving-target or grid control environment with timestamped observations, delayed action programs, safe interruption, state-estimation and resource costs; compare immediate reactive, open-loop timed and receding-horizon policies with equal budgets. Test delayed attribution, false motion/no-op, stale or prior-game coach messages, crop maps and legal-action fallback. Reuse CP-02/03/04/06 and D034/D109/D070/D077/D068, not duplicate their exercises. Log score, action age, latency p50/p95, invalid actions and resource use; use independent unseen rule families and repeated seeds, not public solver gains as generalization evidence. No hidden-game inference, game-source access or full-model training.",
           "evidence": "Original notebook SHA-256 3073da598ccd5b417885e19ef75952b5021d2b30624f81bd4b5b06ac93a7e8e9. Active code and saved non-rerun output inspected; exact GGA kernel version and scored 0.360 result not independently authenticated."
         }
       ]
@@ -2041,31 +2041,63 @@
           "title": "GGA public practice — four games, one offline agent",
           "platform": "Zulearn",
           "url": "https://generalistgaming.org/competition/",
-          "scope": "Use only official practice data and permitted interface. Execute one agent across all four public games in order with persistent memory and no network; report per-game normalized scores, mean, deadline misses and peak GPU memory. Compare with same-budget no-memory baseline; no hidden-data claims. Extend the earlier one-game baseline; use the same permitted action interface and actual rule-defined timing, rather than treating the synthetic 50-ms exercise as a competition requirement. Report the game-ID-dispatched sample specialists only as an optional public-practice comparator, not evidence of hidden-game ability. Evaluate the same general agent with and without allowed persistent memory on disjoint practice variants, isolate per-game episodic reset from cross-game reusable knowledge, freeze policy/tuning before evaluation and repeat matched seeds/order. Log actual action activation and observation times, completed/interrupted timed programs, coach staleness and matched compute budget; report uncertainty and negative results. Never infer private rank from sample-game scores.",
+          "scope": "Run one general agent through all four official practice games in order and rehearse a clean offline single-GPU startup. Record each harness score, mean, timeout and invalid-action counts, decision latency p95, age at action activation and peak VRAM. Compare a fast actor with the same actor plus a slower planner at matched resource caps. In a separate memory ablation, repeat matched starts and game orders and reset per-game state in both arms. Reserve unseen games or independent rule families before tuning. Report those outcomes separately with paired changes, failed runs and warm-up and recovery costs.",
           "locator": "Competition → Kaggle Data/Code and Rules; four public games",
-          "evidence": "Official competition: one notebook, single GPU, 28 hidden games. GGA cells 12 QwenAgent._new_game/_step, 18 Agent._new_game, 21 dispatch, 30 final Agent; official benchmark/FAQ.",
+          "evidence": "Kaggle rules and harness define the submission metric. CP-02, CP-06 and the audited actor/coach notebook supply timing checks and implementation ideas.",
           "kind": "competition resource",
-          "completion_key": "LP-GGA-PRACTICE@notebook-audit-20261204"
+          "completion_key": "LP-GGA-PRACTICE@2026-12-12"
         },
         {
           "id": "LP-ARC2-PRACTICE",
           "title": "ARC-AGI-2 public training — held-out families and exact outputs",
           "platform": "Zulearn",
           "url": "https://github.com/arcprize/ARC-AGI-2",
-          "scope": "Choose ten public training tasks deterministically by sorted ID after reserving them before design; hide test outputs, run synthesis and direct/adapted alternatives with same budget, report exact pass@1/pass@2 and failure taxonomy. Public development only, not independent leaderboard.",
+          "scope": "Reserve public training tasks by transformation family before choosing the solver, preferably with a separate evaluator hiding the query labels. Freeze candidate selection and compute budget. Compare execution-guided synthesis with a direct prediction baseline on the same tasks. Report exact pass@1/pass@2, per-family failures, and which resources the solver had seen. This is static ARC practice using public data.",
           "locator": "data/training; README task format",
           "evidence": "Official released benchmark archive.",
-          "kind": "competition resource"
+          "kind": "competition resource",
+          "completion_key": "LP-ARC2-PRACTICE@2026-12-12"
+        },
+        {
+          "id": "LP-ARC3-FINAL2026",
+          "title": "ARC-AGI-3 final 2026 — Tufa Labs and Fields Model",
+          "platform": "Zulearn",
+          "url": "https://github.com/Tufalabs/arc-prize-2026",
+          "kind": "competition resource",
+          "locator": "Tufa Labs → arc3/ and the linked write-up. ARC Prize 2026 results link the Fields Model code and report. The Tufa Labs post-training report compares the Duck and the Seal.",
+          "scope": "Trace one observation, candidate Python world model, simulated probe, real action and replay in the winning approach. Compare with the Fields Model agent and its tool/workspace harness. Build one small reproduction with a no-simulator or no-memory control, at equal action and inference budgets. Use failure traces to choose a change before trying more costly training.",
+          "evidence": "Tufa Labs scored 72.56% and Yi-Chia Chen at Fields Model scored 71.16% on the final private leaderboard. Tufa reports its final submission used no ARC-specific RL."
         },
         {
           "id": "LP-ARC3-PRACTICE",
-          "title": "ARC-AGI-3 public environments — exploration and action efficiency",
+          "title": "ARC-AGI-3 public runs — replay, exploration and action efficiency",
           "platform": "Zulearn",
           "url": "https://docs.arcprize.org/",
-          "scope": "On two public environments not used in initial toolkit exercise, run same bounded agent with and without memory/goal inference; log levels, action counts, failure traces, no privileged state. Public development only.",
-          "locator": "Quickstart → toolkit → local/offline public environments",
-          "evidence": "Official toolkit and benchmark; no ARC-AGI-4 assumptions.",
-          "kind": "competition resource"
+          "scope": "Use the official SDK and reserve public games or independent rule families before tuning. Run a legal baseline with fixed action and inference budgets, then change one mechanism such as searchable memory, goal inference or simulator checking. Report official RHAE where available, per-level completion, real action counts, tokens, time and paired changes. Replay a late-level failure to distinguish faulty perception, hypothesis, planning and execution. Keep any trained-on or manually inspected games in development reporting.",
+          "locator": "ARC-AGI-3 Docs → Quickstart, scoring methodology and replays. Use the final 2026 harnesses for comparison.",
+          "evidence": "Official SDK and RHAE methodology. Weight later levels as specified by the benchmark. Use fresh-family tests to supplement public development results.",
+          "kind": "competition resource",
+          "completion_key": "LP-ARC3-PRACTICE@2026-12-12"
+        },
+        {
+          "id": "LP-ARC4-INVENTION",
+          "title": "ARC-AGI-4 preparation — invent and test a mechanism",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis#arc-agi-4",
+          "kind": "competition resource",
+          "locator": "ARC Prize 2026 Results and Analysis → ARC-AGI-4 and the linked summit talks.",
+          "scope": "Choose an original synthetic task family with a deterministic checker and reserve unseen constraints before design. Generate competing candidate mechanisms and find counterexamples. Compare AI-only proposals with human-guided invention and curation using the same model and inference budget. Log human time, validity, novelty relative to the baseline and transfer to the reserved tasks. Revisit the exercise when official specifications are available.",
+          "evidence": "Organizers identified open-ended invention and human plus AI as research directions and aim for a Q1 2027 launch. This experiment is a preparation proxy."
+        },
+        {
+          "id": "LP-ARC-PAPER-PRIZE",
+          "title": "ARC Paper Prize preparation — a mechanism with reproducible evidence",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/competitions/2026/paper",
+          "kind": "competition resource",
+          "locator": "2026 Paper Prize → Evaluation Rubric. The 2026 winners page links PRO-LONG and OPINE-World. Use the 2027 rules when published.",
+          "scope": "Turn one ARC-AGI-3 failure pattern into a falsifiable claim. Compare with the closest method, using PRO-LONG for searchable memory and OPINE-World for world-model revision and exploration. Freeze a held-out set and budget before comparing a working baseline and one isolated ablation. Save code, environment versions, replay traces, per-game paired results, limitations and a one-page claim with a falsifier. Use those artifacts to draft the paper and check eligibility after the new rules appear.",
+          "evidence": "The 2026 prize used six rubric criteria and required a linked working Kaggle entry. The paper prize is evaluated separately from the top-score award."
         }
       ]
     }
@@ -2455,9 +2487,31 @@
     "No arbitrary target resource count. Project implementations are separated from Deep-Path math/puzzles/coding to avoid repeating entire projects; common underlying tasks still count once on provider.",
     "Bank uses only prior confirmed complementary elementary source activities; advanced worksheet and official ARC practice are path references, not falsely certified exclusive bank gaps.",
     "No global proof of provider equivalence or absence. ARC-AGI-4 rules not assumed.",
-    "New complementary problems are bounded competition-specific integrations after inspected provider contracts; no claim of exhaustive provider absence. Full ARC-AGI-3 2026 results announced Dec 4; ARC-AGI-4 rules unknown.",
+    "Competition-specific integrations are bounded exercises after inspection of provider contracts. Whole-provider equivalence and exclusivity remain unresolved.",
     "Learn unfamiliar material thoroughly; complete necessary derivation, intuition and implementation, retaining meaningful variations. After independent application and fresh transfer, accelerate repetitive equivalent activities; revisit exposed weaknesses. Checklist means scope completion, not mastery.",
-    "No ARC Prize 2026 final winners verified at inspection; ARC-AGI-4 specifications unknown.",
+    "Final 2026 ARC results are available. ARC-AGI-4 format and 2027 Paper Prize rules are pending as of 2026-12-12.",
     "AoPS introductory §§2.2–2.5, 3.4 and intermediate §§4.4–4.6, 5.2–5.4, 10.2–10.3 inspected at contents level; defer as duplicate/paid alternatives to active MIT and original search exercises. MathNet exact accessible problem not verified; no whole archive assigned."
+  ],
+  "entry_points": [
+    {
+      "id": "LP-GGA-EARLY-BASELINE",
+      "label": "GGA starter"
+    },
+    {
+      "id": "LP-GGA-PRACTICE",
+      "label": "GGA four-game run"
+    },
+    {
+      "id": "LP-ARC3-TOOLKIT",
+      "label": "ARC-AGI-3 starter"
+    },
+    {
+      "id": "LP-ARC4-INVENTION",
+      "label": "ARC-AGI-4 prep"
+    },
+    {
+      "id": "LP-ARC-PAPER-PRIZE",
+      "label": "Paper Prize prep"
+    }
   ]
 }
