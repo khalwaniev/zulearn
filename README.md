@@ -4,7 +4,7 @@ The active programme prepares for **Generalist Gaming Agent, ARC-AGI-3, ARC-AGI-
 
 ## Start here
 
-Start with a measured public run in the competition you are working on. Use the numbered sequence for gaps that show up in execution. For unfamiliar arithmetic, start with the lesson and try the local check independently. [GGA starter](https://khalwaniev.github.io/zulearn/#resource-LP-GGA-EARLY-BASELINE) · [ARC-AGI-3 starter](https://khalwaniev.github.io/zulearn/#resource-LP-ARC3-TOOLKIT)
+The opening sequence runs a public GGA starter and prepares one measured change. Use the first-run guide to record the baseline and choose the first edit. For ARC-AGI-3, start with the public SDK practice. [First GGA run](https://khalwaniev.github.io/zulearn/#resource-LP-GGA-FIRST-RUN) · [First GGA change](LEARNING_PATH.md#first-gga-change) · [ARC-AGI-3 starter](https://khalwaniev.github.io/zulearn/#resource-LP-ARC3-TOOLKIT)
 
 | Need | Open |
 |---|---|

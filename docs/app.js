@@ -70,7 +70,7 @@
     const practice = links.length
       ? '<p id="competition-practice" class="resource-guide"><strong>Practice shortcuts</strong> · '+links.join(' · ')+'</p>'
       : '';
-    app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Start the public baselines alongside the numbered sequence. Use a fresh independent task before accelerating a familiar scope. Checkmarks record completed scopes.</p>'+practice+'<div id="next" class="next" aria-live="polite"></div>'+nodes(manifest.sections,true)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';
+    app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Run the GGA starter, then use Python and NumPy to make one measured change. Use the shortcuts for ARC practice or a foundation review. Checkmarks record completed scopes.</p>'+practice+'<div id="next" class="next" aria-live="polite"></div>'+nodes(manifest.sections,true)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';
     showNext();
     route();
     if(!storageOK)document.getElementById('saveStatus').textContent='Browser storage unavailable. Checkmarks cannot persist after reload.';

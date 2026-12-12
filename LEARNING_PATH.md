@@ -2,6 +2,7 @@
 
 See the [current four-target audit and practice priorities](#four-competition-targets-2026-12-12).
 For a return to basics, open the [foundation entry audit](#foundation-entry-audit-2026-12-12).
+The opening sequence is recorded in the [first-run audit](#first-run-audit-2026-12-12).
 
 ## Previous revisions
 
@@ -59,3 +60,22 @@ The published baseline was `eff98d7290e7ac95c16d3d3d0fb2616bac511add`. The audit
 The existing Python entry pointed at a file ending at CODE-01. CODE-02–06 were already authored in the activity registry. The [readable Python guide](PYTHON_FOUNDATIONS.md) brings those six lessons together and adds an optional toy frame-to-action exercise for independent transfer. The Learning Path opens the Python guide and the fractions entry via practice shortcuts. The existing MAT-LOG item now opens at its exact source line and links function notation to a small graphing check.
 
 Use one fresh example to recall an operation you have studied. When the explanation or implementation stalls, work through the corresponding lesson and try a fresh example afterward. Start from equivalent fractions if fraction meaning is familiar. In Python, try the original assignment and output task, then proceed to lists, functions and conditions. Practice parsing a frame and choosing an action before using a slow model to compensate for a brittle loop. [Equivalent fractions](https://khalwaniev.github.io/zulearn/#problem-OS-PA2-TI-4.29) · [Python refresher](PYTHON_FOUNDATIONS.md)
+
+## First-run audit (2026-12-12)
+
+A clean browser test replayed the published site at `393a5a1`. After GGA orientation, Next offered ARC-AGI-1/2 orientation. After the first four items, Next offered fraction meaning. The first GGA practice combined running the public starter and writing an original change at item 48. The browser showed a shortcut to that item as well as the numbered route. [Before revision](https://github.com/khalwaniev/zulearn/tree/393a5a1491d76009739a3392b749397e2c2fd407)
+
+| Observable step | Published baseline | Revised sequence |
+|---|---|---|
+| Next after GGA rules | ARC-AGI-1/2 orientation | Run the GGA starter |
+| Explicit run of the starter with its provided policy | Included in item 48 | Item 2 |
+| Measure one change in the same public game | Item 48 | Item 7 |
+| ARC-AGI-3 SDK practice | Item 50 | Item 9 |
+
+The opening sequence uses one public practice run, a review of GGA scoring, then Python and the two NumPy scopes needed to read a frame. The first edit reuses the recorded control. Data-split theory and deeper inference profiling support the subsequent work on transfer and latency. The 36 Problem Bank exercises provide supporting skill checks. The measured outcome here is the path through the site. Learner time and competition results are measured during practice. [Selection evidence](LEARNING_PATH_EVIDENCE.json) · [GGA practice conditions](https://generalistgaming.org/competition/)
+
+### First GGA change
+
+1. Run **Setup**, **The agent**, and **Play** in the linked starter on a public practice game. Keep the notebook version, game, device, run settings, and score or outcome so the control can be repeated. [Starter notebook](https://www.kaggle.com/code/martynaplomecka/gga-starter-gemma-4-31b-on-transformers)
+2. Write one small change. For example, change the crop used to read a screen feature and map any resulting click coordinates back to the original frame. Test the input and output on a fresh frame, then run the same public game with that edit. Use the same device, playing time and start settings. Record a seed if the harness supplies one. [Python frame exercise](PYTHON_FOUNDATIONS.md#apply-it-to-a-frame) · [NumPy indexing](https://khalwaniev.github.io/zulearn/#resource-LP-UNIT-TT-PLAN-NUMPY-SECTION-2)
+3. Compare the two observed outcomes and inspect one action that changed. Measure policy response time around the decision call and record observation-to-action age when the harness exposes both timestamps. For a timing failure, work through the scheduling exercise and retest. For a score change, use a repeat or a fresh permitted game before drawing a transfer conclusion. [Timing exercise](https://khalwaniev.github.io/zulearn/#problem-CP-02) · [GGA evaluation](https://generalistgaming.org/benchmark/)

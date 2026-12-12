@@ -1284,6 +1284,46 @@
         "transfer": "An optional pixel row exercise practices assignment, list indexing, loops, conditions, functions, dictionary lookup and deterministic assertions on a CPU."
       },
       "math": "MAT-LOG opens at the exact worksheet line with an input-output-to-graph check for linear functions."
+    },
+    "competition_first_run": {
+      "date": "2026-12-12",
+      "baseline": "393a5a1491d76009739a3392b749397e2c2fd407",
+      "objective": "Reach a recorded GGA control and a measured code change through the normal Next sequence.",
+      "added": "LP-GGA-FIRST-RUN",
+      "moved": [
+        "LP-GGA-BENCHMARK",
+        "LP-PYTHON",
+        "LP-UNIT-TT-PLAN-NUMPY-SECTION-1",
+        "LP-UNIT-TT-PLAN-NUMPY-SECTION-2",
+        "LP-GGA-EARLY-BASELINE",
+        "LP-ARC3-ORIENT",
+        "LP-ARC3-TOOLKIT"
+      ],
+      "updated": [
+        "LP-GGA-EARLY-BASELINE"
+      ],
+      "old_positions": {
+        "first_gga_practice": 48,
+        "arc3_starter": 50
+      },
+      "new_positions": {
+        "first_gga_run": 2,
+        "first_gga_change": 7,
+        "arc3_starter": 9
+      },
+      "before_next": {
+        "after_gga_orientation": "LP-ARC-GUIDE",
+        "after_four_orientations": "LP-FRA-01"
+      },
+      "after_next": {
+        "after_gga_orientation": "LP-GGA-FIRST-RUN"
+      },
+      "source_checks": {
+        "gga_practice": "https://generalistgaming.org/competition/",
+        "gga_starter_notebook": "https://www.kaggle.com/code/martynaplomecka/gga-starter-gemma-4-31b-on-transformers",
+        "arc3_quickstart": "https://docs.arcprize.org/"
+      },
+      "scope": "The audit verifies recommendation order and scopes, with a direct browser observation of the published baseline. Competition runs, learner time and rank require their own observations."
     }
   }
 }
