@@ -5,6 +5,8 @@ assert.ok(M.validate(m));assert.equal(l[0].id,'LP-GGA-RULES');assert.equal(new S
 const pos=id=>l.findIndex(x=>x.id===id);
 for(const [a,b] of [["OS-PA2-TI-4.133","OS-PA2-TI-4.47"],["LP-PYTHON","LP-UNIT-TT-PLAN-NUMPY-SECTION-1"],["LP-D001","D024"],["D107","LP-ALG-SYN"],["LP-ALG-SYN","LP-ARC-007bbfb7"],["LP-D003","LP-D002"],["LP-D025","LP-UNIT-DML-PROJECTS-3B579ABA3C31"],["LP-D070","LP-UNIT-DML-PROJECTS-78F1D6EAB3F7"],["LP-UNIT-DML-PROJECTS-78F1D6EAB3F7","LP-D071"],["LP-TT-ENV","LP-UNIT-DML-PROJECTS-A430C8767EE5"],["LP-D036","LP-UNIT-DML-PROJECTS-AA0292BEC707"],["LP-UNIT-DML-PROJECTS-AA0292BEC707","LP-D037"],["LP-D057","LP-D059"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 const targetAudit = evidence.competition_revision.target_audit;
+const foundationAudit = evidence.competition_revision.foundation_entry_audit;
+const pathAt = hash => JSON.parse(cp.execFileSync('git', ['show', hash + ':docs/learning-path.json'], {encoding: 'utf8'}));
 assert.equal(l.length, Object.values(targetAudit.counts).reduce((a, b) => a + b, 0));
 assert.equal(m.bank.filter(x=>x.problem&&x.hint&&x.solution).length,6);
 for(const [a,b] of [['LP-GGA-BENCHMARK','LP-FRA-01'],['LP-GGA-EARLY-BASELINE','CP-02'],['LP-GGA-EARLY-BASELINE','LP-GGA-PRACTICE'],['CP-01','LP-ARC1-TRANSFER'],['LP-DML-1878','LP-DML-FEWSHOT-LAB'],['LP-ARC3-PREVIEW','LP-ARC3-MILESTONE1'],['LP-DREAMCODER','CP-04']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
@@ -57,7 +59,7 @@ console.log('PASS system refinement invariants');
 
 // Verify the original notebook audit at its committed snapshot.
 const na=evidence.competition_revision.notebook_audit;
-const notebookPath = JSON.parse(cp.execFileSync('git', ['show', targetAudit.baseline + ':docs/learning-path.json'], {encoding: 'utf8'}));
+const notebookPath = pathAt(targetAudit.baseline);
 const notebookLeaves = M.leaves(notebookPath.sections);
 const notebookById = new Map(notebookLeaves.map(resource => [resource.id, resource]));
 const oldLeaves=M.leaves(priorSystem.sections), oldIds=new Set(oldLeaves.map(x=>x.id));
@@ -83,28 +85,31 @@ assert.equal(na.sources.arc.embedded.manifest_mismatches,0);
 assert.equal(na.contamination.c2_exact_overlap,0);assert.equal(na.contamination.d3_exact_overlap,0);
 console.log('PASS notebook audit retention, scopes, MIS and crop fixtures');
 
-// Four-target revision: keep the foundation sequence and bank while exposing public runs.
-assert.deepEqual(m.bank, notebookPath.bank);
-assert.deepEqual(l.filter(x => notebookById.has(x.id)).map(x => x.id), notebookLeaves.map(x => x.id));
-assert.deepEqual(l.filter(x => !notebookById.has(x.id)).map(x => x.id), targetAudit.added);
-assert.deepEqual(l.reduce((counts, x) => {
+// Verify the four-target revision at its published snapshot.
+const competitionPath = pathAt(foundationAudit.baseline);
+const competitionLeaves = M.leaves(competitionPath.sections);
+const competitionById = new Map(competitionLeaves.map(resource => [resource.id, resource]));
+assert.deepEqual(competitionPath.bank, notebookPath.bank);
+assert.deepEqual(competitionLeaves.filter(x => notebookById.has(x.id)).map(x => x.id), notebookLeaves.map(x => x.id));
+assert.deepEqual(competitionLeaves.filter(x => !notebookById.has(x.id)).map(x => x.id), targetAudit.added);
+assert.deepEqual(competitionLeaves.reduce((counts, x) => {
   counts[x.platform] = (counts[x.platform] ?? 0) + 1;
   return counts;
 }, {}), targetAudit.counts);
 for (const before of notebookLeaves) {
-  const after = by.get(before.id);
+  const after = competitionById.get(before.id);
   if (!targetAudit.edited.includes(before.id)) assert.deepEqual(after, before);
   if (targetAudit.revised_scopes.includes(before.id)) {
     const oldKey = before.completion_key ?? before.id;
     assert.notEqual(after.completion_key, oldKey);
-    assert.equal(M.completion(before.id, by, {[oldKey]: true}, p), false);
-    assert.equal(M.completion(before.id, by, {[after.completion_key]: true}, p), true);
+    assert.equal(M.completion(before.id, competitionById, {[oldKey]: true}, p), false);
+    assert.equal(M.completion(before.id, competitionById, {[after.completion_key]: true}, p), true);
   } else {
     assert.equal(after.completion_key, before.completion_key);
   }
 }
 
-assert.deepEqual(m.entry_points.map(x => x.id), [
+assert.deepEqual(competitionPath.entry_points.map(x => x.id), [
   'LP-GGA-EARLY-BASELINE', 'LP-GGA-PRACTICE', 'LP-ARC3-TOOLKIT', 'LP-ARC4-INVENTION', 'LP-ARC-PAPER-PRIZE'
 ]);
 assert.ok(pos('LP-ARC3-FINAL2026') < pos('LP-ARC3-PRACTICE'));
@@ -114,3 +119,32 @@ assert.equal(M.validate({...m, entry_points: [{id: 'missing', label: 'Invalid'}]
 assert.equal(M.validate({...m, entry_points: [m.entry_points[0], m.entry_points[0]]}), false);
 assert.equal(M.validate({...m, entry_points: [{id: m.entry_points[0].id, label: ''}]}), false);
 console.log('PASS four-target revision, active practice links and scope completion');
+
+// Foundation entry changes are limited to verified sources and shortcuts.
+assert.equal(l.length, foundationAudit.resources);
+assert.equal(m.bank.length, foundationAudit.bank);
+assert.deepEqual(l.map(x => x.id), competitionLeaves.map(x => x.id));
+assert.deepEqual(m.bank, competitionPath.bank);
+assert.deepEqual(m.entry_points.map(x => x.id), [
+  ...foundationAudit.foundation_entry_points,
+  ...competitionPath.entry_points.map(x => x.id)
+]);
+for (const before of competitionLeaves) {
+  const after = by.get(before.id);
+  if (!foundationAudit.updated_entries.includes(before.id)) assert.deepEqual(after, before);
+  assert.equal(after.committed_id, before.committed_id);
+  assert.equal(after.completion_key, before.completion_key);
+}
+
+const firstLesson = JSON.parse(fs.readFileSync('data/lessons.json')).lessons.find(x => x.id === 'CODE-01');
+const pythonLessons = [firstLesson, ...JSON.parse(fs.readFileSync('docs/activities.json')).opening
+  .filter(x => /^CODE-0[2-6]$/.test(x.id))];
+const guide = fs.readFileSync(foundationAudit.python_lessons.guide, 'utf8');
+assert.equal(pythonLessons.length, 6);
+assert.ok(by.get('LP-PYTHON').url.endsWith('/' + foundationAudit.python_lessons.guide));
+assert.ok(by.get('LP-MAT-LOG').url.endsWith('MATHEMATICS.md#L164'));
+for (const lesson of pythonLessons) {
+  assert.ok(guide.includes('## ' + lesson.id + ' — ' + lesson.title));
+  assert.ok(guide.includes('```python\n' + lesson.worked_example.text + '\n```'));
+}
+console.log('PASS six readable original Python lessons, foundation anchors, and exact scope/progress compatibility');

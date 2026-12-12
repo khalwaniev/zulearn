@@ -450,11 +450,11 @@
           "id": "LP-MAT-LOG",
           "title": "Functions, exponentials and logarithms · MAT-LOG",
           "platform": "Zulearn",
-          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md",
+          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/curriculum/v1/curriculum/MATHEMATICS.md#L164",
           "source_id": "MAT-LOG",
           "kind": "worksheet",
-          "scope": "Function notation, domains and inverse operations.",
-          "locator": "Search MAT-LOG in linked file.",
+          "scope": "Practice function notation, domains and inverse operations. To review function notation, make an input-output table for y = 2x + 1, plot the points and explain the slope and intercept. Check the same ideas on a different straight line.",
+          "locator": "MAT-LOG worksheet, starting with item 1 for function notation.",
           "evidence": "Existing worksheet; scoped to named mechanism; historical assessment preserved."
         }
       ]
@@ -466,11 +466,11 @@
           "id": "LP-PYTHON",
           "title": "Python foundations · CODE-01–06",
           "platform": "Zulearn",
-          "url": "https://github.com/khalwaniev/zulearn/blob/c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946/learning/LESSONS.md",
+          "url": "https://github.com/khalwaniev/zulearn/blob/main/PYTHON_FOUNDATIONS.md",
           "kind": "selected resource",
-          "scope": "Six existing introductory lessons; test independently.",
-          "evidence": "Public source locator; login access not tested.",
-          "locator": "Python foundations · CODE-01–06"
+          "scope": "Try the six original exercises from memory. Review a worked example when a skill is rusty, then run a fresh case independently. Apply the same skills to the short frame-to-action exercise when you need practice reading pixels.",
+          "evidence": "The readable guide uses CODE-01 from data/lessons.json and CODE-02–06 from docs/activities.json.",
+          "locator": "Python foundations → CODE-01–06 and Apply it to a frame."
         },
         {
           "title": "NumPy Sheet",
@@ -2493,6 +2493,14 @@
     "AoPS introductory §§2.2–2.5, 3.4 and intermediate §§4.4–4.6, 5.2–5.4, 10.2–10.3 inspected at contents level; defer as duplicate/paid alternatives to active MIT and original search exercises. MathNet exact accessible problem not verified; no whole archive assigned."
   ],
   "entry_points": [
+    {
+      "id": "LP-FRA-01",
+      "label": "Fractions"
+    },
+    {
+      "id": "LP-PYTHON",
+      "label": "Python foundations"
+    },
     {
       "id": "LP-GGA-EARLY-BASELINE",
       "label": "GGA starter"

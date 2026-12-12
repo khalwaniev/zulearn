@@ -1249,6 +1249,41 @@
         "ARC-AGI-4 is targeted for Q1 2027. The preparation exercise is synthetic and revisable after the specification.",
         "2026 Paper Prize eligibility is historical. This audit did not find published 2027 entry requirements."
       ]
+    },
+    "foundation_entry_audit": {
+      "date": "2026-12-12",
+      "baseline": "eff98d7290e7ac95c16d3d3d0fb2616bac511add",
+      "repository_files": 163,
+      "resources": 185,
+      "bank": 36,
+      "verified_protected_sources": 83,
+      "link_review": {
+        "unique_references": 130,
+        "problem_anchors": 36,
+        "repository_targets": 12,
+        "distinct_external_pages": 67,
+        "successful_automated_http_checks": 66,
+        "manual_recheck": "Harvard Stat 110 public Strategic Practice index and links to sets 2 and 4 verified after the automated request returned 403.",
+        "limit": "Public reachability and repository identity checks cover links. Full provider lesson bodies and graders may require access."
+      },
+      "updated_entries": [
+        "LP-MAT-LOG",
+        "LP-PYTHON"
+      ],
+      "foundation_entry_points": [
+        "LP-FRA-01",
+        "LP-PYTHON"
+      ],
+      "python_lessons": {
+        "guide": "PYTHON_FOUNDATIONS.md",
+        "registry": [
+          "data/lessons.json#CODE-01",
+          "docs/activities.json#CODE-02–06"
+        ],
+        "finding": "The former URL for the six Python lessons opened a file containing CODE-01 only. The six canonical sources are readable through the corrected entry.",
+        "transfer": "An optional pixel row exercise practices assignment, list indexing, loops, conditions, functions, dictionary lookup and deterministic assertions on a CPU."
+      },
+      "math": "MAT-LOG opens at the exact worksheet line with an input-output-to-graph check for linear functions."
     }
   }
 }
