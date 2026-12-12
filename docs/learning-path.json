@@ -4,7 +4,7 @@
   "baseline": "c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946",
   "sections": [
     {
-      "title": "01 · Competition orientation, arithmetic and algebra",
+      "title": "01 · GGA starter and first measured change",
       "children": [
         {
           "id": "LP-GGA-RULES",
@@ -17,23 +17,13 @@
           "locator": "Competition → Rules (Kaggle), Benchmark and FAQ"
         },
         {
-          "id": "LP-ARC-GUIDE",
-          "title": "ARC-AGI-1/2 orientation — exact grid output and two attempts",
+          "id": "LP-GGA-FIRST-RUN",
+          "title": "GGA — run the starter on one practice game",
           "platform": "Zulearn",
-          "url": "https://arcprize.org/guide/1",
-          "kind": "selected resource",
-          "scope": "Read task format, evaluation, examples and approach overview; no need to implement yet.",
-          "evidence": "Public source locator; login access not tested.",
-          "locator": "Official ARC-AGI-1 & ARC-AGI-2 Guide"
-        },
-        {
-          "id": "LP-ARC3-ORIENT",
-          "title": "ARC-AGI-3 orientation — exploration, goal acquisition, action efficiency",
-          "platform": "Zulearn",
-          "url": "https://arcprize.org/arc-agi/3",
-          "scope": "Read benchmark overview and scoring; distinguish implicit goals and turn-based actions from GGA's real-time control. ARC-AGI-4 format remains unknown.",
-          "locator": "ARC-AGI-3 benchmark overview",
-          "evidence": "Official 2026 benchmark; full contest results announced Dec 4, not available Dec 3.",
+          "url": "https://www.kaggle.com/code/martynaplomecka/gga-starter-gemma-4-31b-on-transformers",
+          "locator": "GGA Starter notebook → Setup, The agent, and Play.",
+          "scope": "Execute the notebook through Play on one public practice game with its provided policy. A previous starter run can supply the same evidence. Save the notebook version, game, device and settings, plus the reported score or outcome and at least one observed action. This produces a control for a later paired run.",
+          "evidence": "The linked notebook exposes Setup, The agent, Play and Submit. The organizer provides four practice games. The first run uses the existing notebook cells.",
           "kind": "competition resource"
         },
         {
@@ -45,6 +35,89 @@
           "locator": "Benchmark → Evaluation, scoring, decision models; compare the official leaderboard.",
           "evidence": "Official benchmark and FAQ, inspected 2026-12-03.",
           "kind": "competition resource"
+        },
+        {
+          "id": "LP-PYTHON",
+          "title": "Python foundations · CODE-01–06",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/main/PYTHON_FOUNDATIONS.md",
+          "kind": "selected resource",
+          "scope": "Try the six original exercises from memory. Review a worked example when a skill is rusty, then run a fresh case independently. Apply the same skills to the short frame-to-action exercise when you need practice reading pixels.",
+          "evidence": "The readable guide uses CODE-01 from data/lessons.json and CODE-02–06 from docs/activities.json.",
+          "locator": "Python foundations → CODE-01–06 and Apply it to a frame."
+        },
+        {
+          "title": "NumPy Sheet · arrays and slicing",
+          "children": [
+            {
+              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-1",
+              "title": "Array Creation",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+              "source_id": "UNIT-TT-PLAN-NUMPY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
+              "locator": "NumPy Sheet → Array Creation",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            },
+            {
+              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-2",
+              "title": "Indexing & Slicing",
+              "platform": "TensorTonic",
+              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
+              "source_id": "UNIT-TT-PLAN-NUMPY",
+              "kind": "Study Plans & Roadmap",
+              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
+              "locator": "NumPy Sheet → Indexing & Slicing",
+              "evidence": "Public study plan section and exercise inventory inspected."
+            }
+          ]
+        },
+        {
+          "id": "LP-GGA-EARLY-BASELINE",
+          "title": "GGA — measure one code change on the same game",
+          "platform": "Zulearn",
+          "url": "https://github.com/khalwaniev/zulearn/blob/main/LEARNING_PATH.md#first-gga-change",
+          "scope": "Use the recorded starter run as control. Write and test a small pixel-feature-to-action change on a fresh frame, then repeat the same public game and settings with that change. Save each score or outcome and the action trace. Record decision latency and, where the harness exposes timestamps, frame age when actions take effect.",
+          "locator": "First GGA change → choose one edit, repeat the control conditions, and inspect the paired results.",
+          "evidence": "One paired diagnostic using the allowed public interface. The practice guide links the starter, Python refresher, and timing exercise.",
+          "kind": "competition resource",
+          "completion_key": "LP-GGA-EARLY-BASELINE@2026-12-12"
+        }
+      ]
+    },
+    {
+      "title": "02 · ARC starters, arithmetic and algebra",
+      "children": [
+        {
+          "id": "LP-ARC3-ORIENT",
+          "title": "ARC-AGI-3 orientation — exploration, goal acquisition, action efficiency",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/arc-agi/3",
+          "scope": "Read benchmark overview and scoring; distinguish implicit goals and turn-based actions from GGA's real-time control. ARC-AGI-4 format remains unknown.",
+          "locator": "ARC-AGI-3 benchmark overview",
+          "evidence": "Official 2026 benchmark; full contest results announced Dec 4, not available Dec 3.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-ARC3-TOOLKIT",
+          "title": "ARC-AGI-3 toolkit — local public environment interaction",
+          "platform": "Zulearn",
+          "url": "https://docs.arcprize.org/",
+          "scope": "Follow Quickstart and local/offline mode; run sample agent on two available public environments; log observation, valid action, level progress and action count. No hidden environment access.",
+          "locator": "Quickstart → local/offline toolkit and sample agent",
+          "evidence": "Official docs; exact public environment availability may vary.",
+          "kind": "competition resource"
+        },
+        {
+          "id": "LP-ARC-GUIDE",
+          "title": "ARC-AGI-1/2 orientation — exact grid output and two attempts",
+          "platform": "Zulearn",
+          "url": "https://arcprize.org/guide/1",
+          "kind": "selected resource",
+          "scope": "Read task format, evaluation, examples and approach overview; no need to implement yet.",
+          "evidence": "Public source locator; login access not tested.",
+          "locator": "Official ARC-AGI-1 & ARC-AGI-2 Guide"
         },
         {
           "id": "LP-FRA-01",
@@ -460,43 +533,11 @@
       ]
     },
     {
-      "title": "02 · Programming, arrays and mathematical foundations",
+      "title": "03 · Numerics, evaluation and mathematical foundations",
       "children": [
         {
-          "id": "LP-PYTHON",
-          "title": "Python foundations · CODE-01–06",
-          "platform": "Zulearn",
-          "url": "https://github.com/khalwaniev/zulearn/blob/main/PYTHON_FOUNDATIONS.md",
-          "kind": "selected resource",
-          "scope": "Try the six original exercises from memory. Review a worked example when a skill is rusty, then run a fresh case independently. Apply the same skills to the short frame-to-action exercise when you need practice reading pixels.",
-          "evidence": "The readable guide uses CODE-01 from data/lessons.json and CODE-02–06 from docs/activities.json.",
-          "locator": "Python foundations → CODE-01–06 and Apply it to a frame."
-        },
-        {
-          "title": "NumPy Sheet",
+          "title": "NumPy Sheet · vectorization and utilities",
           "children": [
-            {
-              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-1",
-              "title": "Array Creation",
-              "platform": "TensorTonic",
-              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
-              "source_id": "UNIT-TT-PLAN-NUMPY",
-              "kind": "Study Plans & Roadmap",
-              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
-              "locator": "NumPy Sheet → Array Creation",
-              "evidence": "Public study plan section and exercise inventory inspected."
-            },
-            {
-              "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-2",
-              "title": "Indexing & Slicing",
-              "platform": "TensorTonic",
-              "url": "https://www.tensortonic.com/study-plans/numpy-basics",
-              "source_id": "UNIT-TT-PLAN-NUMPY",
-              "kind": "Study Plans & Roadmap",
-              "scope": "Complete the named section's practice and quiz in NumPy Sheet.",
-              "locator": "NumPy Sheet → Indexing & Slicing",
-              "evidence": "Public study plan section and exercise inventory inspected."
-            },
             {
               "id": "LP-UNIT-TT-PLAN-NUMPY-SECTION-3",
               "title": "Vectorized Operations",
@@ -556,17 +597,6 @@
           "completion_key": "LP-D082@2026-12-04"
         },
         {
-          "id": "LP-GGA-EARLY-BASELINE",
-          "title": "GGA starter — one game, one measured offline baseline",
-          "platform": "Zulearn",
-          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/code",
-          "scope": "Run a pinned starter or a legal default policy on one public game. Save an action trace, outcome, p50/p95 decision latency and frame age when actions take effect. Write a minimal pixel-feature-to-action function from scratch, check it on a fresh frame, then rerun the same game with that change. Use CP-02 and the scoped array and latency exercises to repair gaps in the loop.",
-          "locator": "Kaggle Code → pinned GGA starters, including GGA Starter: Gemma 4 31B on Transformers. Kaggle Data contains the harness and practice games.",
-          "evidence": "Official Kaggle starter locator and organizer benchmark. CP-02 prepares the timing check. Completion requires a measured public run.",
-          "kind": "competition resource",
-          "completion_key": "LP-GGA-EARLY-BASELINE@2026-12-12"
-        },
-        {
           "id": "CP-02",
           "title": "Deadline-aware perception–action loop",
           "platform": "Zulearn",
@@ -576,16 +606,6 @@
           "evidence": "Bounded complementary allocation; Deep-ML CNN/vision labs and TensorTonic RL environment/PPO cover perception and stepped control. Neither inspected contract measures stale frame handling, asynchronous action deadlines and dropped inference results in a continuously advancing simulation.",
           "kind": "complementary problem",
           "completion_key": "CP-02@2026-12-04"
-        },
-        {
-          "id": "LP-ARC3-TOOLKIT",
-          "title": "ARC-AGI-3 toolkit — local public environment interaction",
-          "platform": "Zulearn",
-          "url": "https://docs.arcprize.org/",
-          "scope": "Follow Quickstart and local/offline mode; run sample agent on two available public environments; log observation, valid action, level progress and action count. No hidden environment access.",
-          "locator": "Quickstart → local/offline toolkit and sample agent",
-          "evidence": "Official docs; exact public environment availability may vary.",
-          "kind": "competition resource"
         },
         {
           "id": "LP-D001",
@@ -733,7 +753,7 @@
       ]
     },
     {
-      "title": "03 · Algorithms, discrete reasoning and grid abstraction",
+      "title": "04 · Algorithms, discrete reasoning and grid abstraction",
       "children": [
         {
           "id": "LP-MCS-PROOF",
@@ -955,7 +975,7 @@
       ]
     },
     {
-      "title": "04 · Statistical learning and evaluation",
+      "title": "05 · Statistical learning and evaluation",
       "children": [
         {
           "id": "LP-D002",
@@ -1069,7 +1089,7 @@
       ]
     },
     {
-      "title": "05 · Neural networks and visual representation",
+      "title": "06 · Neural networks and visual representation",
       "children": [
         {
           "id": "LP-D025",
@@ -1281,7 +1301,7 @@
       ]
     },
     {
-      "title": "06 · Sequential decisions, reinforcement learning and game search",
+      "title": "07 · Sequential decisions, reinforcement learning and game search",
       "children": [
         {
           "id": "LP-D069",
@@ -1534,7 +1554,7 @@
       ]
     },
     {
-      "title": "07 · Memory, attention and generalist agents",
+      "title": "08 · Memory, attention and generalist agents",
       "children": [
         {
           "id": "LP-D036",
@@ -1734,7 +1754,7 @@
       ]
     },
     {
-      "title": "08 · Learned dynamics, planning and adaptation",
+      "title": "09 · Learned dynamics, planning and adaptation",
       "children": [
         {
           "id": "LP-D068",
@@ -1909,7 +1929,7 @@
       ]
     },
     {
-      "title": "09 · Advanced reasoning and efficient inference",
+      "title": "10 · Advanced reasoning and efficient inference",
       "children": [
         {
           "id": "LP-D079",
@@ -2034,7 +2054,7 @@
       ]
     },
     {
-      "title": "10 · Competition-specific transfer",
+      "title": "11 · Competition-specific transfer",
       "children": [
         {
           "id": "LP-GGA-PRACTICE",
@@ -2494,16 +2514,20 @@
   ],
   "entry_points": [
     {
-      "id": "LP-FRA-01",
-      "label": "Fractions"
+      "id": "LP-GGA-FIRST-RUN",
+      "label": "First GGA run"
+    },
+    {
+      "id": "LP-GGA-EARLY-BASELINE",
+      "label": "First GGA change"
     },
     {
       "id": "LP-PYTHON",
       "label": "Python foundations"
     },
     {
-      "id": "LP-GGA-EARLY-BASELINE",
-      "label": "GGA starter"
+      "id": "LP-FRA-01",
+      "label": "Fractions"
     },
     {
       "id": "LP-GGA-PRACTICE",

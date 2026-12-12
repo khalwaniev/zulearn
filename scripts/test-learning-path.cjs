@@ -6,15 +6,16 @@ const pos=id=>l.findIndex(x=>x.id===id);
 for(const [a,b] of [["OS-PA2-TI-4.133","OS-PA2-TI-4.47"],["LP-PYTHON","LP-UNIT-TT-PLAN-NUMPY-SECTION-1"],["LP-D001","D024"],["D107","LP-ALG-SYN"],["LP-ALG-SYN","LP-ARC-007bbfb7"],["LP-D003","LP-D002"],["LP-D025","LP-UNIT-DML-PROJECTS-3B579ABA3C31"],["LP-D070","LP-UNIT-DML-PROJECTS-78F1D6EAB3F7"],["LP-UNIT-DML-PROJECTS-78F1D6EAB3F7","LP-D071"],["LP-TT-ENV","LP-UNIT-DML-PROJECTS-A430C8767EE5"],["LP-D036","LP-UNIT-DML-PROJECTS-AA0292BEC707"],["LP-UNIT-DML-PROJECTS-AA0292BEC707","LP-D037"],["LP-D057","LP-D059"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 const targetAudit = evidence.competition_revision.target_audit;
 const foundationAudit = evidence.competition_revision.foundation_entry_audit;
+const firstRunAudit = evidence.competition_revision.competition_first_run;
 const pathAt = hash => JSON.parse(cp.execFileSync('git', ['show', hash + ':docs/learning-path.json'], {encoding: 'utf8'}));
-assert.equal(l.length, Object.values(targetAudit.counts).reduce((a, b) => a + b, 0));
+assert.equal(l.length, foundationAudit.resources + 1);
 assert.equal(m.bank.filter(x=>x.problem&&x.hint&&x.solution).length,6);
 for(const [a,b] of [['LP-GGA-BENCHMARK','LP-FRA-01'],['LP-GGA-EARLY-BASELINE','CP-02'],['LP-GGA-EARLY-BASELINE','LP-GGA-PRACTICE'],['CP-01','LP-ARC1-TRANSFER'],['LP-DML-1878','LP-DML-FEWSHOT-LAB'],['LP-ARC3-PREVIEW','LP-ARC3-MILESTONE1'],['LP-DREAMCODER','CP-04']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 assert.equal(m.bank.length,36);
 assert.ok(l.every(x=>x.title&&x.scope&&x.locator));
 for(const [a,b] of [["LP-GGA-RULES","LP-FRA-01"],["LP-ARC-GUIDE","LP-ARC-007bbfb7"],["LP-ARC2020","LP-ALG-SYN"],["LP-ALG-SYN","CP-01"],["LP-D037","LP-DML-1878"],["LP-DML-1876","CP-03"],["LP-ARC3-PREVIEW","CP-03"],["LP-D054","LP-TTT"],["LP-TTT","LP-NVARC"],["LP-NVARC","CP-05"],["LP-ARCMEMO","CP-04"],["LP-D085","CP-06"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 assert.ok(evidence.competition_revision.deferred.every(x=>!by.has(x.id)||evidence.competition_revision.system_refinement.restored.includes(x.id)));
-const diff=cp.execFileSync('git',['diff','--name-only','c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946','HEAD','--','curriculum/v1','data','learning','research','tracking','assessment','practice','reading','docs/progress.json','docs/resources.json','docs/activities.json','docs/priority-map.json','docs/complementary-audit.json'],{encoding:'utf8'});assert.deepEqual(diff.trim().split('\n').filter(Boolean).filter(f=>f!=='learning/CHATGPT_TUTOR.md'),[]);for(const [a,b] of [["OS-PA2-TI-3.97","OS-PA2-TI-5.7"],["LP-D003","LP-GGA-EARLY-BASELINE"],["LP-TT-LEAKAGE","LP-GGA-EARLY-BASELINE"],["LP-D082","CP-02"],["LP-GGA-EARLY-BASELINE","CP-02"],["CP-02","LP-D033"],["LP-ARC3-TOOLKIT","LP-D070"],["LP-D057","LP-D059"],["LP-MCS-PROOF","LP-MAT-PROOF"],["LP-MCS-GRAPH","LP-ALG-SEARCH"],["LP-ALG-SEARCH","LP-ALG-SYN"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);for(const id of ['CP-01','CP-02','CP-03','CP-04','CP-05','CP-06']){const key=by.get(id).completion_key;assert.equal(M.completion(id,by,{[id]:true},p),false);assert.equal(M.completion(id,by,{[id]:true,[key]:true},p),true);}console.log('PASS learning path: '+l.length+' unique leaves, '+m.bank.length+' confirmed complementary problems; historical data unchanged');
+const diff=cp.execFileSync('git',['diff','--name-only','c5a0cfd7fedb9bfe3b01cdb53f102b44372d7946','HEAD','--','curriculum/v1','data','learning','research','tracking','assessment','practice','reading','docs/progress.json','docs/resources.json','docs/activities.json','docs/priority-map.json','docs/complementary-audit.json'],{encoding:'utf8'});assert.deepEqual(diff.trim().split('\n').filter(Boolean).filter(f=>f!=='learning/CHATGPT_TUTOR.md'),[]);for(const [a,b] of [["OS-PA2-TI-3.97","OS-PA2-TI-5.7"],["LP-D082","CP-02"],["LP-GGA-EARLY-BASELINE","CP-02"],["CP-02","LP-D033"],["LP-ARC3-TOOLKIT","LP-D070"],["LP-D057","LP-D059"],["LP-MCS-PROOF","LP-MAT-PROOF"],["LP-MCS-GRAPH","LP-ALG-SEARCH"],["LP-ALG-SEARCH","LP-ALG-SYN"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);for(const id of ['CP-01','CP-02','CP-03','CP-04','CP-05','CP-06']){const key=by.get(id).completion_key;assert.equal(M.completion(id,by,{[id]:true},p),false);assert.equal(M.completion(id,by,{[id]:true,[key]:true},p),true);}console.log('PASS learning path: '+l.length+' unique leaves, '+m.bank.length+' confirmed complementary problems; historical data unchanged');
 
 
 // Independently recompute the corrected toy fixtures; no performance claims.
@@ -120,17 +121,20 @@ assert.equal(M.validate({...m, entry_points: [m.entry_points[0], m.entry_points[
 assert.equal(M.validate({...m, entry_points: [{id: m.entry_points[0].id, label: ''}]}), false);
 console.log('PASS four-target revision, active practice links and scope completion');
 
-// Foundation entry changes are limited to verified sources and shortcuts.
-assert.equal(l.length, foundationAudit.resources);
-assert.equal(m.bank.length, foundationAudit.bank);
-assert.deepEqual(l.map(x => x.id), competitionLeaves.map(x => x.id));
-assert.deepEqual(m.bank, competitionPath.bank);
-assert.deepEqual(m.entry_points.map(x => x.id), [
+// Verify the foundation entry release at the live baseline of this revision.
+const foundationPath = pathAt(firstRunAudit.baseline);
+const foundationLeaves = M.leaves(foundationPath.sections);
+const foundationById = new Map(foundationLeaves.map(resource => [resource.id, resource]));
+assert.equal(foundationLeaves.length, foundationAudit.resources);
+assert.equal(foundationPath.bank.length, foundationAudit.bank);
+assert.deepEqual(foundationLeaves.map(x => x.id), competitionLeaves.map(x => x.id));
+assert.deepEqual(foundationPath.bank, competitionPath.bank);
+assert.deepEqual(foundationPath.entry_points.map(x => x.id), [
   ...foundationAudit.foundation_entry_points,
   ...competitionPath.entry_points.map(x => x.id)
 ]);
 for (const before of competitionLeaves) {
-  const after = by.get(before.id);
+  const after = foundationById.get(before.id);
   if (!foundationAudit.updated_entries.includes(before.id)) assert.deepEqual(after, before);
   assert.equal(after.committed_id, before.committed_id);
   assert.equal(after.completion_key, before.completion_key);
@@ -148,3 +152,51 @@ for (const lesson of pythonLessons) {
   assert.ok(guide.includes('```python\n' + lesson.worked_example.text + '\n```'));
 }
 console.log('PASS six readable original Python lessons, foundation anchors, and exact scope/progress compatibility');
+
+// Follow Next through an unchanged starter and one measured code change.
+const ggaSequence = [
+  'LP-GGA-RULES',
+  'LP-GGA-FIRST-RUN',
+  'LP-GGA-BENCHMARK',
+  'LP-PYTHON',
+  'LP-UNIT-TT-PLAN-NUMPY-SECTION-1',
+  'LP-UNIT-TT-PLAN-NUMPY-SECTION-2',
+  'LP-GGA-EARLY-BASELINE'
+];
+assert.deepEqual(M.leaves([m.sections[0]]).map(x => x.id), ggaSequence);
+assert.deepEqual(l.slice(7, 10).map(x => x.id), ['LP-ARC3-ORIENT', 'LP-ARC3-TOOLKIT', 'LP-ARC-GUIDE']);
+assert.deepEqual(l.filter(x => !foundationById.has(x.id)).map(x => x.id), [firstRunAudit.added]);
+const moved = new Set(firstRunAudit.moved);
+assert.deepEqual(
+  l.filter(x => foundationById.has(x.id) && !moved.has(x.id)).map(x => x.id),
+  foundationLeaves.filter(x => !moved.has(x.id)).map(x => x.id)
+);
+assert.deepEqual(m.bank, foundationPath.bank);
+for (const old of foundationLeaves) {
+  const current = by.get(old.id);
+  if (!firstRunAudit.updated.includes(old.id)) assert.deepEqual(current, old);
+  assert.equal(current.committed_id, old.committed_id);
+  assert.equal(current.completion_key, old.completion_key);
+}
+
+const next = (resources, resourceMap, completed) =>
+  resources.find(resource => !M.completion(resource.id, resourceMap, completed, p)).id;
+assert.equal(next(foundationLeaves, foundationById, {'LP-GGA-RULES': true}), firstRunAudit.before_next.after_gga_orientation);
+const priorOrientations = Object.fromEntries(foundationLeaves.slice(0, 4).map(x => [x.id, true]));
+assert.equal(next(foundationLeaves, foundationById, priorOrientations), firstRunAudit.before_next.after_four_orientations);
+assert.equal(next(l, by, {'LP-GGA-RULES': true}), firstRunAudit.after_next.after_gga_orientation);
+assert.equal(pos('LP-GGA-FIRST-RUN') + 1, firstRunAudit.new_positions.first_gga_run);
+assert.equal(pos('LP-GGA-EARLY-BASELINE') + 1, firstRunAudit.new_positions.first_gga_change);
+assert.equal(pos('LP-ARC3-TOOLKIT') + 1, firstRunAudit.new_positions.arc3_starter);
+assert.equal(foundationLeaves.findIndex(x => x.id === 'LP-GGA-EARLY-BASELINE') + 1, firstRunAudit.old_positions.first_gga_practice);
+assert.equal(foundationLeaves.findIndex(x => x.id === 'LP-ARC3-TOOLKIT') + 1, firstRunAudit.old_positions.arc3_starter);
+for (const id of ['LP-D003', 'LP-TT-LEAKAGE']) {
+  assert.ok(foundationLeaves.indexOf(foundationById.get(id)) < firstRunAudit.old_positions.first_gga_practice - 1);
+  assert.ok(pos('LP-GGA-EARLY-BASELINE') < pos(id));
+}
+assert.equal(m.entry_points[0].id, 'LP-GGA-FIRST-RUN');
+assert.equal(m.entry_points[1].id, 'LP-GGA-EARLY-BASELINE');
+assert.equal(by.get('LP-GGA-FIRST-RUN').url, firstRunAudit.source_checks.gga_starter_notebook);
+assert.ok(by.get('LP-GGA-EARLY-BASELINE').url.endsWith('#first-gga-change'));
+assert.ok(fs.readFileSync('LEARNING_PATH.md', 'utf8').includes('### First GGA change'));
+console.log('PASS GGA run at #2, first measured change at #7, ARC-AGI-3 starter at #9 and prior progress');
