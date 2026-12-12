@@ -1,5 +1,6 @@
 # Current learning path
 
+See the [follow-up to the independent audit](#independent-audit-follow-up-2026-12-13).
 See the [knowledge coverage for the four competition targets](#knowledge-coverage-2026-12-12).
 See the [current four-target audit and practice priorities](#four-competition-targets-2026-12-12).
 For a return to basics, open the [foundation entry audit](#foundation-entry-audit-2026-12-12).
@@ -91,3 +92,13 @@ The 191 assigned resources cover foundational math and programming, search and a
 | ARC-AGI-3 | Represent a candidate world and goal with executable rules, select a probe that distinguishes competing explanations, and revise the model using the observed effect. Query exact interaction evidence when history exceeds the current context. Plan under an action budget and test level completion and human-relative action efficiency on unfamiliar rules. [2026 winning system](https://github.com/Tufalabs/arc-prize-2026) · [OPINE-World](https://arxiv.org/abs/2607.01531) · [PRO-LONG](https://arxiv.org/abs/2607.20064) · [ARC scoring](https://docs.arcprize.org/methodology) |
 | ARC-AGI-4 | Generate diverse candidate programs and mechanisms, test them with an independent checker, and compare both quality and coverage on held-out constraints. Measure what human guidance contributes in a matched human–AI comparison. This covers the organizers’ stated directions of open-ended invention and human–AI collaboration. Full coverage depends on the released benchmark specification. [Organizer update](https://arcprize.org/blog/arc-prize-2026-results-analysis#arc-agi-4) · [MAP-Elites](https://arxiv.org/abs/1504.04909) |
 | ARC Paper Prize | Convert a diagnosed generalization failure into a novel mechanism and a falsifiable claim. Compare it to strong reference methods, run matched ablations and disjoint-family tests, report uncertainty using paired independent units, and release a reproducible artifact. This addresses the published 2026 rubric. [2026 rubric](https://arcprize.org/competitions/2026/paper) · [rliable](https://agarwl.github.io/rliable/) |
+
+## Independent audit follow-up (2026-12-13)
+
+Two independent reviews of `bc6c71f` found that the existing assignments could be completed while leaving the following skills untested. These three checks are now part of the existing competition exercises. The path contains 191 entries and 36 Problem Bank activities. The three revised scopes have versioned completion keys, so earlier checkmarks record completion of the earlier assignments. [Audit evidence](LEARNING_PATH_EVIDENCE.json)
+
+| Exercise | Demonstration of transfer |
+|---|---|
+| **185 · GGA** | Use identical opening frames and history. Change the goal in one pair and the key map in another. With the same agent, predict the first effective action and test the correct brief against a masked brief. Report first actions and scores from closed-loop play. [Exercise](https://khalwaniev.github.io/zulearn/#resource-LP-GGA-PRACTICE) · [GGA interface](https://generalistgaming.org/benchmark/) |
+| **189 · ARC-AGI-3** | Compare optional and disabled simulation at two fixed inference budgets. Use a previously unseen mechanic to force a revision of the represented state or goal. Save the failed prediction, the model change, and a later check before replanning. [Exercise](https://khalwaniev.github.io/zulearn/#resource-LP-ARC3-PRACTICE) · [Tufa ablations](https://tufalabs.github.io/arc-writeups/supplementary/arc3_ablations/arc3_ablations.html) · [OPINE-World](https://arxiv.org/abs/2607.01531) |
+| **191 · Paper Prize** | Write a prediction that separates the proposed mechanism from a plausible rival. For a memory claim, one control keeps the same tools available while changing history access. Use the same mechanism in a second relevant setting and regenerate the headline result from the pinned artifact. [Exercise](https://khalwaniev.github.io/zulearn/#resource-LP-ARC-PAPER-PRIZE) · [PRO-LONG ablations](https://arxiv.org/html/2607.20064v3#S3.SS3) · [2026 rubric](https://arcprize.org/competitions/2026/paper) |

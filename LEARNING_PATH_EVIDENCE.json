@@ -1423,6 +1423,44 @@
         ]
       },
       "arc4_evidence_boundary": "Current official material names open-ended invention and human–AI collaboration as directions. The coverage decision addresses those skills pending the benchmark specification."
+    },
+    "independent_audit_refinement": {
+      "date": "2026-12-13",
+      "baseline": "bc6c71f05ecd21f3a17e8596900c421d7ee0789b",
+      "method": "Two independent model reviews compared the live checklist and the assigned completion scopes against primary competition sources and documented systems.",
+      "updated": [
+        {
+          "id": "LP-GGA-PRACTICE",
+          "number": 185,
+          "gap": "Control and timing exercises can be passed without independently grounding a changed goal or control map in the supplied brief.",
+          "check": "Freeze the agent and match initial frames and history. Vary one brief field at a time and compare correct and masked briefs in closed-loop play.",
+          "sources": [
+            "https://generalistgaming.org/benchmark/"
+          ]
+        },
+        {
+          "id": "LP-ARC3-PRACTICE",
+          "number": 189,
+          "gap": "One inference budget can conceal a change in the ranking of strategies. A memory-only change or preselected hypotheses can avoid revising the representation.",
+          "check": "Compare disabled and optional simulation at two predeclared budgets. On an evaluator-held mechanic, revise the representation after a failed prediction and verify it on a fresh transition.",
+          "sources": [
+            "https://tufalabs.github.io/arc-writeups/supplementary/arc3_ablations/arc3_ablations.html",
+            "https://arxiv.org/abs/2607.01531",
+            "https://docs.arcprize.org/methodology"
+          ]
+        },
+        {
+          "id": "LP-ARC-PAPER-PRIZE",
+          "number": 191,
+          "gap": "One ablation can establish a score difference while leaving the mechanism and its applicability in a second setting unresolved.",
+          "check": "Prespecify a prediction that distinguishes a rival explanation, run its matched control, test transfer and reproduce the headline result.",
+          "sources": [
+            "https://arcprize.org/competitions/2026/paper",
+            "https://arxiv.org/html/2607.20064v3#S3.SS3"
+          ]
+        }
+      ],
+      "specification_boundary": "ARC-AGI-4 preparation follows the published research directions. The 2026 Paper Prize rubric is the reference for the exercise until the applicable rules are published."
     }
   }
 }

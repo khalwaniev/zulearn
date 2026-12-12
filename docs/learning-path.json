@@ -2101,11 +2101,11 @@
           "title": "GGA public practice — four games, one offline agent",
           "platform": "Zulearn",
           "url": "https://generalistgaming.org/competition/",
-          "scope": "Run one general agent through all four official practice games in order and rehearse a clean offline single-GPU startup. Record each harness score, mean, timeout and invalid-action counts, decision latency p95, age at action activation and peak VRAM. Compare a fast actor with the same actor plus a slower planner at matched resource caps. In a separate memory ablation, repeat matched starts and game orders and reset per-game state in both arms. Reserve unseen games or independent rule families before tuning. Report those outcomes separately with paired changes, failed runs and warm-up and recovery costs.",
+          "scope": "Run one general agent through the four official practice games in order with a clean offline single-GPU startup. Record each score and the mean, timeouts, invalid actions, p95 decision latency, action age and peak VRAM. Compare actor versus actor plus planner and memory on versus off in separate matched runs. Match game order and reset per-game state in both memory arms. Reserve independent families before tuning and report paired outcomes, warm-up and recovery costs. Reuse the preceding synthetic environment. Freeze the agent and hold initial frames and history fixed. Change the goal and its brief in one held-out pair. Remap a key and update the brief in another. Predict the first effective action, then compare the correct brief with the changed field masked within each variant at the same budget. Log first actions, closed-loop scores and where a mismatch arose.",
           "locator": "Competition → Kaggle Data/Code and Rules; four public games",
-          "evidence": "Kaggle rules and harness define the submission metric. CP-02, CP-06 and the audited actor/coach notebook supply timing checks and implementation ideas.",
+          "evidence": "The official GGA interface supplies a brief with the goal and controls. Matching the opening observations while changing one instruction tests whether the policy uses that information. CP-02 and CP-06 support the timing diagnosis.",
           "kind": "competition resource",
-          "completion_key": "LP-GGA-PRACTICE@2026-12-12"
+          "completion_key": "LP-GGA-PRACTICE@2026-12-13"
         },
         {
           "id": "LP-ARC2-PRACTICE",
@@ -2143,11 +2143,11 @@
           "title": "ARC-AGI-3 public runs — replay, exploration and action efficiency",
           "platform": "Zulearn",
           "url": "https://docs.arcprize.org/",
-          "scope": "Use the official SDK and reserve public games or independent rule families before tuning. Run a legal baseline with fixed action and inference budgets, then change one mechanism such as searchable memory, goal inference or simulator checking. Report official RHAE where available, per-level completion, real action counts, tokens, time and paired changes. Replay a late-level failure to distinguish faulty perception, hypothesis, planning and execution. Keep any trained-on or manually inspected games in development reporting.",
+          "scope": "Use the official SDK and reserve independent rule families before tuning. Keep trained-on or manually inspected games in development reporting. Compare the same agent with and without access to an optional simulator on matched starts and the same real-action cap. Predeclare short and long inference budgets. Report per-level completion, real action counts, tokens, time, paired changes and official RHAE where available at both budgets. On an evaluator-held mechanic, record a prediction that fails because the representation omits a state variable, object relation or goal. Stop the invalid plan, revise the representation using legal observations, test a fresh prediction and replan. Use the replay to distinguish perception, world-model, planning and execution failures.",
           "locator": "ARC-AGI-3 Docs → Quickstart, scoring methodology and replays. Use the final 2026 harnesses for comparison.",
-          "evidence": "Official SDK and RHAE methodology. Weight later levels as specified by the benchmark. Use fresh-family tests to supplement public development results.",
+          "evidence": "Tufa's simulated-clock ablation showed a budget-dependent ranking for optional simulation. OPINE-World supplies a model of how new evidence can force a change in the represented objects or rules. Use the official score for comparable benchmark runs.",
           "kind": "competition resource",
-          "completion_key": "LP-ARC3-PRACTICE@2026-12-12"
+          "completion_key": "LP-ARC3-PRACTICE@2026-12-13"
         },
         {
           "id": "LP-ARC4-INVENTION",
@@ -2166,8 +2166,9 @@
           "url": "https://arcprize.org/competitions/2026/paper",
           "kind": "competition resource",
           "locator": "2026 Paper Prize → Evaluation Rubric. The 2026 winners page links PRO-LONG and OPINE-World. Use the 2027 rules when published.",
-          "scope": "Turn one ARC-AGI-3 failure pattern into a falsifiable claim. Compare with the closest method, using PRO-LONG for searchable memory and OPINE-World for world-model revision and exploration. Freeze a held-out set and budget before comparing a working baseline and one isolated ablation. Save code, environment versions, replay traces, per-game paired results, limitations and a one-page claim with a falsifier. Use those artifacts to draft the paper and check eligibility after the new rules appear.",
-          "evidence": "The 2026 prize used six rubric criteria and required a linked working Kaggle entry. The paper prize is evaluated separately from the top-score award."
+          "scope": "Turn one ARC-AGI-3 failure into a falsifiable mechanism claim and identify the closest prior method. Before testing, state a plausible rival explanation, a prediction on which they differ and a matched control that distinguishes them. Freeze held-out cases, baselines and budgets. Compare paired outcomes in the original setting and a second relevant setting with the same mechanism. Disclose any interface adapter and report limits on transfer. Pin code, environment versions, replays and per-game results. Reproduce the headline result from the pinned artifact and map the draft to each published rubric criterion. Check eligibility under the applicable rules.",
+          "evidence": "The 2026 rubric evaluates theory and universality alongside accuracy, progress, completeness and novelty. PRO-LONG compares memory and tool access in ablations and evaluates the method in ARC-AGI-3 and NetHack.",
+          "completion_key": "LP-ARC-PAPER-PRIZE@2026-12-13"
         }
       ]
     }

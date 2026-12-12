@@ -8,6 +8,7 @@ const targetAudit = evidence.competition_revision.target_audit;
 const foundationAudit = evidence.competition_revision.foundation_entry_audit;
 const firstRunAudit = evidence.competition_revision.competition_first_run;
 const knowledgeAudit = evidence.competition_revision.knowledge_coverage;
+const independentAudit = evidence.competition_revision.independent_audit_refinement;
 const pathAt = hash => JSON.parse(cp.execFileSync('git', ['show', hash + ':docs/learning-path.json'], {encoding: 'utf8'}));
 assert.equal(l.length, knowledgeAudit.resources_before + knowledgeAudit.added.length);
 assert.equal(m.bank.filter(x=>x.problem&&x.hint&&x.solution).length,6);
@@ -168,6 +169,7 @@ assert.deepEqual(M.leaves([m.sections[0]]).map(x => x.id), ggaSequence);
 assert.deepEqual(l.slice(7, 10).map(x => x.id), ['LP-ARC3-ORIENT', 'LP-ARC3-TOOLKIT', 'LP-ARC-GUIDE']);
 const firstRunPath = pathAt(knowledgeAudit.baseline);
 const firstRunLeaves = M.leaves(firstRunPath.sections);
+const firstRunById = new Map(firstRunLeaves.map(resource => [resource.id, resource]));
 assert.equal(firstRunLeaves.length, foundationAudit.resources + 1);
 assert.deepEqual(firstRunLeaves.filter(x => !foundationById.has(x.id)).map(x => x.id), [firstRunAudit.added]);
 const moved = new Set(firstRunAudit.moved);
@@ -177,7 +179,7 @@ assert.deepEqual(
 );
 assert.deepEqual(m.bank, foundationPath.bank);
 for (const old of foundationLeaves) {
-  const current = by.get(old.id);
+  const current = firstRunById.get(old.id);
   if (!firstRunAudit.updated.includes(old.id)) assert.deepEqual(current, old);
   assert.equal(current.committed_id, old.committed_id);
   assert.equal(current.completion_key, old.completion_key);
@@ -205,11 +207,13 @@ assert.ok(by.get('LP-GGA-EARLY-BASELINE').url.endsWith('#first-gga-change'));
 assert.ok(fs.readFileSync('LEARNING_PATH.md', 'utf8').includes('### First GGA change'));
 console.log('PASS GGA run at #2, first measured change at #7, ARC-AGI-3 starter at #9 and prior progress');
 
-// Keep the published checklist and progress identities intact while adding the missing scopes.
+// Check the earlier release that added five missing scopes.
+const knowledgePath = pathAt(independentAudit.baseline);
+const knowledgeLeaves = M.leaves(knowledgePath.sections);
 const firstRunIds = new Set(firstRunLeaves.map(resource => resource.id));
 assert.equal(firstRunLeaves.length, knowledgeAudit.resources_before);
-assert.deepEqual(l.filter(resource => firstRunIds.has(resource.id)), firstRunLeaves);
-assert.deepEqual(l.filter(resource => !firstRunIds.has(resource.id)).map(resource => resource.id),
+assert.deepEqual(knowledgeLeaves.filter(resource => firstRunIds.has(resource.id)), firstRunLeaves);
+assert.deepEqual(knowledgeLeaves.filter(resource => !firstRunIds.has(resource.id)).map(resource => resource.id),
   knowledgeAudit.added.map(resource => resource.id));
 assert.deepEqual(m.entry_points, firstRunPath.entry_points);
 assert.equal(m.bank.length, knowledgeAudit.bank);
@@ -230,3 +234,26 @@ for (const [foundation, application] of [
   ['LP-RLIABLE-AGENT', 'LP-ARC-PAPER-PRIZE']
 ]) assert.ok(pos(foundation) >= 0 && pos(foundation) < pos(application), foundation + ' before ' + application);
 console.log('PASS knowledge coverage additions, prerequisite order and unchanged existing checklist');
+
+// The independent audit expands three completion scopes and retains the rest of the path.
+assert.deepEqual(l.map(resource => resource.id), knowledgeLeaves.map(resource => resource.id));
+assert.deepEqual(m.bank, knowledgePath.bank);
+assert.deepEqual(m.entry_points, knowledgePath.entry_points);
+assert.deepEqual(knowledgeLeaves.filter(resource => resource.scope !== by.get(resource.id).scope)
+  .map(resource => resource.id), independentAudit.updated.map(item => item.id));
+const revisedNumbers = new Map(independentAudit.updated.map(item => [item.id, item.number]));
+for (const before of knowledgeLeaves) {
+  const after = by.get(before.id);
+  if (!revisedNumbers.has(before.id)) {
+    assert.deepEqual(after, before);
+    continue;
+  }
+  const oldKey = before.completion_key ?? before.id;
+  const newKey = before.id + '@' + independentAudit.date;
+  assert.equal(pos(before.id) + 1, revisedNumbers.get(before.id));
+  assert.notEqual(newKey, oldKey);
+  assert.deepEqual(after, {...before, scope: after.scope, evidence: after.evidence, completion_key: newKey});
+  assert.equal(M.completion(before.id, by, {[oldKey]: true}, p), false);
+  assert.equal(M.completion(before.id, by, {[newKey]: true}, p), true);
+}
+console.log('PASS three revised transfer exercises, unchanged order and scoped completion');
