@@ -1,4 +1,10 @@
-# Zulearn: two pages, selected branches
+# Zulearn website
+
+The active site serves the numbered [Learning Path and Problem Bank](learning-path.json) from one manifest. [Current scope and audit](../LEARNING_PATH.md) describes the competition practice links and the selected resources. Checkmarks save to browser storage. The current checks are `node scripts/test-learning-path.cjs` and the [PR and Pages acceptance workflow](../.github/workflows/zulearn-acceptance.yml).
+
+## Historical interface and curation, 2026-11-28
+
+The inventory, GitHub progress workflow, acceptance results and screenshots below describe the historical deployment at `e6a1b604a94ca913ce2279052f85481c332f9ab4`. Run its scientific byte-integrity verification from that checkout.
 
 This interface supersedes the earlier five-page UI and concept-level checklist. The scientific curriculum and original source materials remain preserved. The reviewed starting commit is `0dd9efc2960ece62712b2df753663197ee7934ac`.
 

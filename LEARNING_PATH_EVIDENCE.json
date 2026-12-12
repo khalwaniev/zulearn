@@ -1179,6 +1179,76 @@
         "No ARC-AGI-4 specifications found on official site as of 2026-12-04; no assumed format. GGA official benchmark states 32 games; competition-specific split claims in notebook are author-reported, not independent Kaggle result verification.",
         "Training-data card could not be retrieved; run-record lists and author report establish limited contamination boundaries, not full sample-level lineage, hidden independence proof or competition-rule judgment."
       ]
+    },
+    "target_audit": {
+      "date": "2026-12-12",
+      "baseline": "26f1eb3f9e81e6dfd8e81501fef6b840cd287789",
+      "production_baseline": {
+        "assets_matched": [
+          "index.html",
+          "app.js",
+          "styles.css",
+          "learning-path.json",
+          "progress.json"
+        ],
+        "resources": 182,
+        "bank": 36,
+        "early_gga_baseline_position": 48,
+        "full_gga_run_position": 180
+      },
+      "counts": {
+        "Zulearn": 83,
+        "TensorTonic": 19,
+        "Deep-ML": 83
+      },
+      "added": [
+        "LP-ARC3-FINAL2026",
+        "LP-ARC4-INVENTION",
+        "LP-ARC-PAPER-PRIZE"
+      ],
+      "edited": [
+        "LP-GGA-RULES",
+        "LP-GGA-EARLY-BASELINE",
+        "LP-GGA-PRACTICE",
+        "LP-ARC3-MILESTONE1",
+        "LP-ARC2-PRACTICE",
+        "LP-ARC3-PRACTICE",
+        "LP-ARCFORGE-SYSTEM",
+        "LP-GGA-SYSTEM"
+      ],
+      "revised_scopes": [
+        "LP-GGA-EARLY-BASELINE",
+        "LP-GGA-PRACTICE",
+        "LP-ARC2-PRACTICE",
+        "LP-ARC3-PRACTICE"
+      ],
+      "findings": {
+        "gga": "The single-game run sat behind 47 entries and the four-game run was number 180. Surface both immediately. Use the organizers’ harness, distinguish the benchmark score scale from the Kaggle evaluator, and measure actual action timing and transfer under the offline cap.",
+        "arc3": "The baseline focused on preview and early milestone winners. Add the final winners and prioritize observable replay, later-level progress, and experiments at matched action and inference budgets.",
+        "arc4": "Expect an announcement before committing to a format-specific stack. Practice open-ended invention with verifiable output and compare human-guided and autonomous proposals under controlled budgets.",
+        "paper": "Use the previous rubric and award-winning methods to develop a falsifiable claim and a working artifact alongside ARC-AGI-3 runs. Confirm current eligibility when published.",
+        "foundations": "Keep the graded sequence and native provider activities available. Use concrete baseline failures and fresh independent transfer to choose what needs study now."
+      },
+      "sources": {
+        "gga_competition": "https://generalistgaming.org/competition/",
+        "gga_benchmark": "https://generalistgaming.org/benchmark/",
+        "gga_kaggle": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+        "gga_starter": "https://www.kaggle.com/code/martynaplomecka/gga-starter-gemma-4-31b-on-transformers",
+        "arc_results": "https://arcprize.org/competitions/2026",
+        "arc_recap": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+        "arc3_scoring": "https://docs.arcprize.org/methodology",
+        "tufa_code": "https://github.com/Tufalabs/arc-prize-2026",
+        "tufa_training_report": "https://tufalabs.ai/research/arc-prize-2026-post-training/",
+        "fields_model_report": "https://preprints.friederrrr.org/ARC_Prize_2026_Chen_Frieder.pdf",
+        "paper_rubric_2026": "https://arcprize.org/competitions/2026/paper",
+        "pro_long": "https://arxiv.org/abs/2607.20064",
+        "opine_world": "https://arxiv.org/abs/2607.01531"
+      },
+      "limits": [
+        "Documentary and application audit. No new learner mastery, live competition score, GPU run, or private-game generalization is inferred.",
+        "ARC-AGI-4 is targeted for Q1 2027. The preparation exercise is synthetic and revisable after the specification.",
+        "2026 Paper Prize eligibility is historical. This audit did not find published 2027 entry requirements."
+      ]
     }
   }
 }

@@ -1,5 +1,9 @@
 # Current learning path
 
+See the [current four-target audit and practice priorities](#four-competition-targets-2026-12-12).
+
+## Previous revisions
+
 The latest owner decision supersedes the prior competition queue and policy. The learner-facing authority is [Learning Path](docs/learning-path.json); selection evidence is [LEARNING_PATH_EVIDENCE.json](LEARNING_PATH_EVIDENCE.json). One integrated sequence, no broad PhD or literature obligations. Keep historic V1, previous V2 and all provenance. Native tasks are completed on the original platforms; exact repeat activity accepted once on provider. Parent headings have no checkbox. New fixed leaf IDs are stable; previous GitHub progress is preserved and exact whole-source records may initialize matching leaves only. Current-browser completion saves instantly in localStorage; it does not synchronize devices or write to GitHub. No automatic mastery inference. Problem Bank contains only selected confirmed-complementary source activities. New advanced exclusivity claims are not made. Owner authorization to merge and deploy is recorded; full paid/provider membership remains unresolved.
 
 146 unique leaf scopes: {"Deep-ML":84,"TensorTonic":19,"Zulearn":43}; 30 bank activities shared with the path. First: understand what a fraction means.
@@ -25,3 +29,24 @@ Owner requested targeted optimization without redesign. 166 resource scopes ({"D
 ## Original notebook audit (2026-12-04)
 
 182 active leaves (83 Deep-ML, 19 TensorTonic, 80 Zulearn), 36 bank entries. Add scoped D109 and GGA system synthesis; expand D034, D056 (exact MIS), LP-ARCFORGE-SYSTEM (verified original source and contamination boundaries) and LP-GGA-PRACTICE (fair transfer). No removals or reordering of existing leaves. Original notebooks statically audited; external mounts and full provider membership unavailable. See COMPETITION_NOTEBOOK_AUDIT.md and evidence.competition_revision.notebook_audit. Historical decisions/progress preserved.
+
+## Four competition targets (2026-12-12)
+
+The audit compared five live website assets with `26f1eb3f9e81e6dfd8e81501fef6b840cd287789`. The site had 182 resources and 36 problems, with the minimal GGA baseline at item 48 and the four-game run at item 180. Core coverage includes grid synthesis and pruning, unknown-goal exploration, replay and memory, matched-budget evaluation and action latency. The immediate bottleneck is establishing runnable baselines and controlled experiments early enough to learn from them.
+
+The revised path has **185 resources (83 Deep-ML, 19 TensorTonic, 83 Zulearn) and 36 bank problems**. Competition practice links open specific entries in the numbered path. The first unchecked entry still follows the numbered sequence. Expanded assignments use new completion keys so a legacy checkmark stays associated with the scope that was completed. [Source and decision record](LEARNING_PATH_EVIDENCE.json)
+
+| Target | What to build and measure |
+|---|---|
+| **GGA** | Start with one public notebook run and confirm the frame-to-action path. Then run one offline agent on a single GPU across all four practice games. Compare a fast actor against the same actor with a planner, and test persistent memory separately. Record per-game scores, latency, action age, timeouts and VRAM. Freeze policy before fresh-family tests and report their outcomes separately. The organizer lists 1 March 2027 as the deadline. [Competition](https://generalistgaming.org/competition/) · [Benchmark](https://generalistgaming.org/benchmark/) · [Kaggle](https://www.kaggle.com/competitions/generalist-gaming-agent) |
+| **ARC-AGI-3** | Run the public SDK and save replays. Tufa Labs (72.56%) and Fields Model (71.16%) provide final 2026 private-score references. Use their released harnesses to choose one component to reproduce. Test goal inference, world-model checking or replay memory against a baseline at equal action and inference budgets. Record later-level completion and official RHAE where applicable. Tufa reports that its final checkpoint had no ARC-specific reinforcement learning. [Results](https://arcprize.org/blog/arc-prize-2026-results-analysis#arc-agi-3-high-scores) · [Tufa code](https://github.com/Tufalabs/arc-prize-2026) · [Training report](https://tufalabs.ai/research/arc-prize-2026-post-training/) · [Scoring](https://docs.arcprize.org/methodology) |
+| **ARC-AGI-4** | Practice inventing and falsifying mechanisms on original, executable task families. Compare AI-only proposals with human-guided invention using the same model and inference budget. Preserve independent checks and human effort measurements. The organizers highlight open-ended invention and human–AI complementarity and aim to launch in Q1 2027. Reassess the exercise when the benchmark format is public. [Organizer update](https://arcprize.org/blog/arc-prize-2026-results-analysis#arc-agi-4) |
+| **ARC Paper Prize** | Build a claim around one ARC-AGI-3 failure and run a controlled ablation with a pinned artifact. Compare the mechanism with searchable interaction logs in PRO-LONG and executable world-model revision in OPINE-World. The 2026 rubric covered accuracy, universality, progress, theory, completeness and novelty, and required a working linked Kaggle entry. Apply the 2027 requirements once released. [2026 rubric](https://arcprize.org/competitions/2026/paper) · [PRO-LONG](https://arxiv.org/abs/2607.20064) · [OPINE-World](https://arxiv.org/abs/2607.01531) |
+
+### Select foundations from the first failed step
+
+- For a new learner, check the meaning of quantities and practice a short Python function independently. Then read and crop a two-dimensional array and reproduce one hand-worked output. Use the first uncertain arithmetic or programming concept to choose a lesson. Run the public starter with guidance while building these basics.
+- If a starter runs but an action arrives too late, reproduce the delay on a recorded trace and use CP-02, CP-06 or D082 for the corresponding scheduling or latency gap. Compare policies through actual environment interaction.
+- If a legal public replay runs but state or goal inference fails, start with CP-03 and one explicit transition prediction with a falsifying observation. Use the graph/search exercises when the hypothesis is usable but planning fails.
+- If a baseline appears stronger only on tasks used in development, repair the evaluation using D003, D007, CP-05 or the ARC-AGI-2 family split. Record excluded cases and test a fresh family with one factor changed.
+- If a familiar foundation is unlikely to block execution, attempt a small unseen transfer task independently. Use the result to place the next lesson. Use the broader RL, model training and serving work when a measured limitation calls for it.

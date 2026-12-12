@@ -4,7 +4,8 @@ const m=JSON.parse(fs.readFileSync('docs/learning-path.json')),a=JSON.parse(fs.r
 assert.ok(M.validate(m));assert.equal(l[0].id,'LP-GGA-RULES');assert.equal(new Set(l.map(x=>x.id)).size,l.length);const evidence=JSON.parse(fs.readFileSync('LEARNING_PATH_EVIDENCE.json'));assert.ok(m.bank.every(x=>a.entries.some(y=>y.id===x.id&&y.status==='confirmed_complementary')||Object.hasOwn(evidence.competition_revision.bank_adjudications,x.id)));assert.ok(m.bank.every(x=>l.filter(y=>y.id===x.id).length===1));assert.ok(l.filter(x=>x.kind==='concept').every(x=>x.locator.includes('Deep-Path Everything')));assert.ok(l.every(x=>!M.completion(x.id,by,{},p)||x.committed_id));assert.equal(M.completion(l[0].id,by,{[l[0].id]:true},p),true);assert.equal(M.completion(l[0].id,by,{[l[0].id]:false},p),false);
 const pos=id=>l.findIndex(x=>x.id===id);
 for(const [a,b] of [["OS-PA2-TI-4.133","OS-PA2-TI-4.47"],["LP-PYTHON","LP-UNIT-TT-PLAN-NUMPY-SECTION-1"],["LP-D001","D024"],["D107","LP-ALG-SYN"],["LP-ALG-SYN","LP-ARC-007bbfb7"],["LP-D003","LP-D002"],["LP-D025","LP-UNIT-DML-PROJECTS-3B579ABA3C31"],["LP-D070","LP-UNIT-DML-PROJECTS-78F1D6EAB3F7"],["LP-UNIT-DML-PROJECTS-78F1D6EAB3F7","LP-D071"],["LP-TT-ENV","LP-UNIT-DML-PROJECTS-A430C8767EE5"],["LP-D036","LP-UNIT-DML-PROJECTS-AA0292BEC707"],["LP-UNIT-DML-PROJECTS-AA0292BEC707","LP-D037"],["LP-D057","LP-D059"]])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
-assert.equal(l.length,Object.values(evidence.competition_revision.notebook_audit.counts).reduce((a,b)=>a+b,0));
+const targetAudit = evidence.competition_revision.target_audit;
+assert.equal(l.length, Object.values(targetAudit.counts).reduce((a, b) => a + b, 0));
 assert.equal(m.bank.filter(x=>x.problem&&x.hint&&x.solution).length,6);
 for(const [a,b] of [['LP-GGA-BENCHMARK','LP-FRA-01'],['LP-GGA-EARLY-BASELINE','CP-02'],['LP-GGA-EARLY-BASELINE','LP-GGA-PRACTICE'],['CP-01','LP-ARC1-TRANSFER'],['LP-DML-1878','LP-DML-FEWSHOT-LAB'],['LP-ARC3-PREVIEW','LP-ARC3-MILESTONE1'],['LP-DREAMCODER','CP-04']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 assert.equal(m.bank.length,36);
@@ -54,16 +55,19 @@ for(const [a,b] of [['LP-D048','LP-D049'],['LP-D054','LP-D041'],['LP-D041','LP-D
 for(const id of [...system.restored,...system.expanded]){const key=by.get(id).completion_key;assert.ok(key&&key!==id);assert.equal(M.completion(id,by,{[id]:true},p),false);assert.equal(M.completion(id,by,{[key]:true},p),true);}
 console.log('PASS system refinement invariants');
 
-// Original notebook audit: preserve historical order and exact bank, revision-specific completion.
+// Verify the original notebook audit at its committed snapshot.
 const na=evidence.competition_revision.notebook_audit;
+const notebookPath = JSON.parse(cp.execFileSync('git', ['show', targetAudit.baseline + ':docs/learning-path.json'], {encoding: 'utf8'}));
+const notebookLeaves = M.leaves(notebookPath.sections);
+const notebookById = new Map(notebookLeaves.map(resource => [resource.id, resource]));
 const oldLeaves=M.leaves(priorSystem.sections), oldIds=new Set(oldLeaves.map(x=>x.id));
-assert.deepEqual(l.filter(x=>oldIds.has(x.id)).map(x=>x.id),oldLeaves.map(x=>x.id));
-assert.deepEqual(m.bank,priorSystem.bank);
-assert.deepEqual(l.filter(x=>!oldIds.has(x.id)).map(x=>x.id).sort(),na.added.slice().sort());
-assert.deepEqual(l.reduce((o,x)=>(o[x.platform]=(o[x.platform]||0)+1,o),{}),na.counts);
+assert.deepEqual(notebookLeaves.filter(x=>oldIds.has(x.id)).map(x=>x.id),oldLeaves.map(x=>x.id));
+assert.deepEqual(notebookPath.bank,priorSystem.bank);
+assert.deepEqual(notebookLeaves.filter(x=>!oldIds.has(x.id)).map(x=>x.id).sort(),na.added.slice().sort());
+assert.deepEqual(notebookLeaves.reduce((o,x)=>(o[x.platform]=(o[x.platform]||0)+1,o),{}),na.counts);
 assert.deepEqual(na.removed,[]);assert.deepEqual(na.reordered,[]);
-for(const id of na.expanded){const key=by.get(id).completion_key,oldKey=oldLeaves.find(x=>x.id===id).completion_key||id;assert.notEqual(key,oldKey);assert.equal(M.completion(id,by,{[oldKey]:true},p),false);assert.equal(M.completion(id,by,{[key]:true},p),true);}
-for(const x of oldLeaves.filter(x=>!na.expanded.includes(x.id)))assert.deepEqual(by.get(x.id),x);
+for(const id of na.expanded){const key=notebookById.get(id).completion_key,oldKey=oldLeaves.find(x=>x.id===id).completion_key||id;assert.notEqual(key,oldKey);assert.equal(M.completion(id,notebookById,{[oldKey]:true},p),false);assert.equal(M.completion(id,notebookById,{[key]:true},p),true);}
+for(const x of oldLeaves.filter(x=>!na.expanded.includes(x.id)))assert.deepEqual(notebookById.get(x.id),x);
 for(const [a,b] of [['LP-D035','LP-D109'],['LP-D109','LP-D070'],['LP-D056','LP-ARCFORGE-SYSTEM'],['CP-06','LP-GGA-SYSTEM'],['LP-GGA-SYSTEM','LP-GGA-PRACTICE']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 // Deterministic math fixtures: not a training run or competition-score assertion.
 const misWeight=r=>r>=0.2&&r<=5?r:0;
@@ -78,3 +82,35 @@ assert.deepEqual([pix(0,10,110),pix(999,10,110)],[10,109]);
 assert.equal(na.sources.arc.embedded.manifest_mismatches,0);
 assert.equal(na.contamination.c2_exact_overlap,0);assert.equal(na.contamination.d3_exact_overlap,0);
 console.log('PASS notebook audit retention, scopes, MIS and crop fixtures');
+
+// Four-target revision: keep the foundation sequence and bank while exposing public runs.
+assert.deepEqual(m.bank, notebookPath.bank);
+assert.deepEqual(l.filter(x => notebookById.has(x.id)).map(x => x.id), notebookLeaves.map(x => x.id));
+assert.deepEqual(l.filter(x => !notebookById.has(x.id)).map(x => x.id), targetAudit.added);
+assert.deepEqual(l.reduce((counts, x) => {
+  counts[x.platform] = (counts[x.platform] ?? 0) + 1;
+  return counts;
+}, {}), targetAudit.counts);
+for (const before of notebookLeaves) {
+  const after = by.get(before.id);
+  if (!targetAudit.edited.includes(before.id)) assert.deepEqual(after, before);
+  if (targetAudit.revised_scopes.includes(before.id)) {
+    const oldKey = before.completion_key ?? before.id;
+    assert.notEqual(after.completion_key, oldKey);
+    assert.equal(M.completion(before.id, by, {[oldKey]: true}, p), false);
+    assert.equal(M.completion(before.id, by, {[after.completion_key]: true}, p), true);
+  } else {
+    assert.equal(after.completion_key, before.completion_key);
+  }
+}
+
+assert.deepEqual(m.entry_points.map(x => x.id), [
+  'LP-GGA-EARLY-BASELINE', 'LP-GGA-PRACTICE', 'LP-ARC3-TOOLKIT', 'LP-ARC4-INVENTION', 'LP-ARC-PAPER-PRIZE'
+]);
+assert.ok(pos('LP-ARC3-FINAL2026') < pos('LP-ARC3-PRACTICE'));
+assert.ok(pos('LP-ARC3-PRACTICE') < pos('LP-ARC-PAPER-PRIZE'));
+assert.ok(M.validate(notebookPath));
+assert.equal(M.validate({...m, entry_points: [{id: 'missing', label: 'Invalid'}]}), false);
+assert.equal(M.validate({...m, entry_points: [m.entry_points[0], m.entry_points[0]]}), false);
+assert.equal(M.validate({...m, entry_points: [{id: m.entry_points[0].id, label: ''}]}), false);
+console.log('PASS four-target revision, active practice links and scope completion');
