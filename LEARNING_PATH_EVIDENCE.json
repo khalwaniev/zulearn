@@ -1324,6 +1324,105 @@
         "arc3_quickstart": "https://docs.arcprize.org/"
       },
       "scope": "The audit verifies recommendation order and scopes, with a direct browser observation of the published baseline. Competition runs, learner time and rank require their own observations."
+    },
+    "knowledge_coverage": {
+      "date": "2026-12-12",
+      "baseline": "59e76c8f95ce5dc73031264c147f06ab777e7e7c",
+      "criterion": "Learning resources cover the technical capabilities needed to design, implement and defend a competitive method on unfamiliar tasks.",
+      "resources_before": 186,
+      "counts": {
+        "Zulearn": 89,
+        "TensorTonic": 19,
+        "Deep-ML": 83
+      },
+      "bank": 36,
+      "sources": {
+        "gga_benchmark": "https://generalistgaming.org/benchmark/",
+        "gga_competition": "https://generalistgaming.org/competition/",
+        "arc_prize_results_and_arc4_directions": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+        "arc3_metrics": "https://docs.arcprize.org/methodology",
+        "arc3_winner": "https://github.com/Tufalabs/arc-prize-2026",
+        "paper_prize_rubric_2026": "https://arcprize.org/competitions/2026/paper",
+        "nitrogen": "https://arxiv.org/html/2601.02427v1",
+        "dagger": "https://proceedings.mlr.press/v15/ross11a.html",
+        "pro_long": "https://arxiv.org/abs/2607.20064",
+        "opine_world": "https://arxiv.org/abs/2607.01531",
+        "map_elites": "https://arxiv.org/abs/1504.04909",
+        "rliable": "https://agarwl.github.io/rliable/"
+      },
+      "added": [
+        {
+          "id": "LP-RLIABLE-AGENT",
+          "after": "LP-D007",
+          "gap": "D003, D007 and CP-05 cover baselines, inference and leakage. This applies uncertainty to dependent game and session scores under low replication.",
+          "url": "https://agarwl.github.io/rliable/"
+        },
+        {
+          "id": "LP-GGA-DEMONSTRATIONS",
+          "after": "LP-D066",
+          "gap": "D034–D035, D066 and the audited actor and coach already cover perception and inference. This adds learning a controller from trajectories and diagnosing learner-induced distribution shift.",
+          "url": "https://arxiv.org/html/2601.02427v1"
+        },
+        {
+          "id": "LP-PRO-LONG",
+          "after": "CP-04",
+          "gap": "D061 and CP-04 cover learned adaptation and reusable primitives. PRO-LONG adds retrieval over complete interaction history and compares access modes.",
+          "url": "https://arxiv.org/abs/2607.20064"
+        },
+        {
+          "id": "LP-MAP-ELITES",
+          "after": "LP-SOAR",
+          "gap": "SOAR and CP-01 supply evaluator-guided synthesis. This adds explicit behavioral diversity and verification of useful candidates across different solution families.",
+          "url": "https://arxiv.org/abs/1504.04909"
+        },
+        {
+          "id": "LP-OPINE-WORLD",
+          "after": "LP-ARC3-FINAL2026",
+          "gap": "CP-03 covers belief-state exploration and the ARC-AGI-3 winners illustrate agent harnesses. This practices jointly changing task ontology, executable dynamics and goal hypotheses.",
+          "url": "https://arxiv.org/abs/2607.01531"
+        }
+      ],
+      "provider_review": {
+        "examined": [
+          "data/deep_path.json",
+          "data/catalogue/inventory.json",
+          "docs/activities.json",
+          "docs/learning-path.json",
+          "COMPETITION_PRACTICE.md",
+          "COMPETITION_NOTEBOOK_AUDIT.md"
+        ],
+        "rationale": "Reuse native perception, planning, statistics, learning, serving and adaptation scopes. Add only applied demands not explicit in the active provider scopes or the original integration exercises.",
+        "evidence_boundary": "Catalogue metadata and inspected scope descriptions establish what the active path assigns. Some provider item bodies remain access-restricted."
+      },
+      "capability_chains": {
+        "gga": [
+          "LP-GGA-DEMONSTRATIONS",
+          "LP-GGA-SYSTEM",
+          "LP-GGA-PRACTICE",
+          "CP-06",
+          "LP-RLIABLE-AGENT"
+        ],
+        "arc3": [
+          "CP-03",
+          "LP-PRO-LONG",
+          "LP-ARC3-FINAL2026",
+          "LP-OPINE-WORLD",
+          "LP-ARC3-PRACTICE"
+        ],
+        "arc4": [
+          "CP-01",
+          "LP-SOAR",
+          "LP-MAP-ELITES",
+          "LP-ARC4-INVENTION"
+        ],
+        "paper": [
+          "LP-RLIABLE-AGENT",
+          "LP-PRO-LONG",
+          "LP-OPINE-WORLD",
+          "LP-ARC-PAPER-PRIZE"
+        ]
+      },
+      "arc4_evidence_boundary": "Current official material names open-ended invention and human–AI collaboration as directions. The coverage decision addresses those skills pending the benchmark specification."
     }
   }
 }

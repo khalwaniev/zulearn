@@ -1022,6 +1022,16 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-RLIABLE-AGENT",
+          "title": "Reliable agent evaluation — paired outcomes, few runs and uncertainty",
+          "url": "https://agarwl.github.io/rliable/",
+          "locator": "Agarwal et al., Deep RL at the Edge of the Statistical Precipice. Read interval estimates, aggregate metrics and performance profiles.",
+          "scope": "Recompute the official aggregate and show the matched score differences for each game. Justify the independent unit and check how stable a paired interval is under resampling. Keep a full session together when memory links its games. Keep both variants together when resampling a matched run. Explain the uncertainty with four practice games and test one transfer claim on a disjoint rule family.",
+          "platform": "Zulearn",
+          "kind": "competition resource",
+          "evidence": "D003, D007 and CP-05 cover baselines, inference and leakage. This applies uncertainty to dependent game and session scores under low replication."
+        },
+        {
           "id": "LP-D008",
           "title": "Part 01 · Bayesian Inference — posterior inference and predictive uncertainty (math and problems)",
           "platform": "Deep-ML",
@@ -1720,6 +1730,16 @@
           "evidence": "Exact retained and current public concept title/part. Inner canonical membership not fully available."
         },
         {
+          "id": "LP-GGA-DEMONSTRATIONS",
+          "title": "NitroGen and DAgger — learn a visual policy from demonstrations",
+          "url": "https://arxiv.org/html/2601.02427v1",
+          "locator": "NitroGen §§2.1–2.3 and Figure 7. For learner-induced distribution shift and expert feedback on visited states, read the introduction and Algorithm 1 in Ross et al. at https://proceedings.mlr.press/v15/ross11a.html",
+          "scope": "Explain how frames and actions are aligned, how action chunks change feedback, and why high held-out action accuracy can coexist with poor closed-loop play. Compare a tiny behavior-cloned visual policy with a scripted baseline in a fresh toy environment at an equal action or time budget. Show a recovery case after labeling states visited by the policy with a scripted expert. Explain which parts of the policy transfer from gamepad to the GGA keyboard and mouse interface.",
+          "platform": "Zulearn",
+          "kind": "competition resource",
+          "evidence": "D034–D035, D066 and the audited actor and coach already cover perception and inference. This adds learning a controller from trajectories and diagnosing learner-induced distribution shift."
+        },
+        {
           "id": "LP-D057",
           "title": "Part 03 · Evaluating LLMs — held-out evaluation and exact-output scoring only",
           "platform": "Deep-ML",
@@ -1917,6 +1937,16 @@
           "completion_key": "CP-04@2026-12-04"
         },
         {
+          "id": "LP-PRO-LONG",
+          "title": "PRO-LONG — programmatically searchable interaction memory",
+          "url": "https://arxiv.org/abs/2607.20064",
+          "locator": "Read the interaction-log design, §3.1 for ARC-AGI-3, and the tool and workspace ablations in Tables 2–3.",
+          "scope": "Keep a timestamped observation, action and outcome log for a toy environment. Write two queries that recover past evidence for a current hypothesis. Compare a recent-window or summary policy with the same policy given the queryable history under matched action and inference caps. Explain when exact evidence should survive a summary and when game-local memory should reset.",
+          "platform": "Zulearn",
+          "kind": "competition resource",
+          "evidence": "D061 and CP-04 cover learned adaptation and reusable primitives. PRO-LONG adds retrieval over complete interaction history and compares access modes."
+        },
+        {
           "id": "LP-LAB-MAZE",
           "title": "Most Goals in a Changing Maze",
           "platform": "Deep-ML",
@@ -1983,6 +2013,16 @@
           "locator": "ICML 2025 paper method and ARC evaluation",
           "evidence": "2025 paper award second place; primary publication.",
           "kind": "competition resource"
+        },
+        {
+          "id": "LP-MAP-ELITES",
+          "title": "MAP-Elites — quality-diversity search over verifiable programs",
+          "url": "https://arxiv.org/abs/1504.04909",
+          "locator": "Mouret and Clune, Illuminating search spaces by mapping elites. Read the illumination objective and the algorithm pseudocode in Figure 2.",
+          "scope": "Use CP-01 programs or an original small invention task. Define two behavior descriptors and an independent correctness checker. Compare an archive with one elite per descriptor cell against score-only search at the same number of evaluations. Report valid coverage, best utility and success on reserved cases. Find a counterexample to a weak descriptor or checker.",
+          "platform": "Zulearn",
+          "kind": "competition resource",
+          "evidence": "SOAR and CP-01 supply evaluator-guided synthesis. This adds explicit behavioral diversity and verification of useful candidates across different solution families."
         },
         {
           "id": "LP-D083",
@@ -2087,6 +2127,16 @@
           "locator": "Tufa Labs → arc3/ and the linked write-up. ARC Prize 2026 results link the Fields Model code and report. The Tufa Labs post-training report compares the Duck and the Seal.",
           "scope": "Trace one observation, candidate Python world model, simulated probe, real action and replay in the winning approach. Compare with the Fields Model agent and its tool/workspace harness. Build one small reproduction with a no-simulator or no-memory control, at equal action and inference budgets. Use failure traces to choose a change before trying more costly training.",
           "evidence": "Tufa Labs scored 72.56% and Yi-Chia Chen at Fields Model scored 71.16% on the final private leaderboard. Tufa reports its final submission used no ARC-specific RL."
+        },
+        {
+          "id": "LP-OPINE-WORLD",
+          "title": "OPINE-World — infer and revise executable rules through probes",
+          "url": "https://arxiv.org/abs/2607.01531",
+          "locator": "Read §§3.1–3.2 for the representations and learning loop, then §5.2 for the Bayesian-guidance ablation.",
+          "scope": "Form two executable action-effect or goal hypotheses that fit an observed prefix. Pick an allowed action whose predicted outcomes differ, predict before observing, then repair the model on a contradiction. Compare the probe rule against random probing at matched action budgets on an unseen toy rule family. Explain how better predictions affect planning and which evidence updates goals.",
+          "platform": "Zulearn",
+          "kind": "competition resource",
+          "evidence": "CP-03 covers belief-state exploration and the ARC-AGI-3 winners illustrate agent harnesses. This practices jointly changing task ontology, executable dynamics and goal hypotheses."
         },
         {
           "id": "LP-ARC3-PRACTICE",

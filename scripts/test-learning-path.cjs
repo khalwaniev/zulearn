@@ -7,8 +7,9 @@ for(const [a,b] of [["OS-PA2-TI-4.133","OS-PA2-TI-4.47"],["LP-PYTHON","LP-UNIT-T
 const targetAudit = evidence.competition_revision.target_audit;
 const foundationAudit = evidence.competition_revision.foundation_entry_audit;
 const firstRunAudit = evidence.competition_revision.competition_first_run;
+const knowledgeAudit = evidence.competition_revision.knowledge_coverage;
 const pathAt = hash => JSON.parse(cp.execFileSync('git', ['show', hash + ':docs/learning-path.json'], {encoding: 'utf8'}));
-assert.equal(l.length, foundationAudit.resources + 1);
+assert.equal(l.length, knowledgeAudit.resources_before + knowledgeAudit.added.length);
 assert.equal(m.bank.filter(x=>x.problem&&x.hint&&x.solution).length,6);
 for(const [a,b] of [['LP-GGA-BENCHMARK','LP-FRA-01'],['LP-GGA-EARLY-BASELINE','CP-02'],['LP-GGA-EARLY-BASELINE','LP-GGA-PRACTICE'],['CP-01','LP-ARC1-TRANSFER'],['LP-DML-1878','LP-DML-FEWSHOT-LAB'],['LP-ARC3-PREVIEW','LP-ARC3-MILESTONE1'],['LP-DREAMCODER','CP-04']])assert.ok(pos(a)>=0&&pos(a)<pos(b),a+' before '+b);
 assert.equal(m.bank.length,36);
@@ -165,7 +166,10 @@ const ggaSequence = [
 ];
 assert.deepEqual(M.leaves([m.sections[0]]).map(x => x.id), ggaSequence);
 assert.deepEqual(l.slice(7, 10).map(x => x.id), ['LP-ARC3-ORIENT', 'LP-ARC3-TOOLKIT', 'LP-ARC-GUIDE']);
-assert.deepEqual(l.filter(x => !foundationById.has(x.id)).map(x => x.id), [firstRunAudit.added]);
+const firstRunPath = pathAt(knowledgeAudit.baseline);
+const firstRunLeaves = M.leaves(firstRunPath.sections);
+assert.equal(firstRunLeaves.length, foundationAudit.resources + 1);
+assert.deepEqual(firstRunLeaves.filter(x => !foundationById.has(x.id)).map(x => x.id), [firstRunAudit.added]);
 const moved = new Set(firstRunAudit.moved);
 assert.deepEqual(
   l.filter(x => foundationById.has(x.id) && !moved.has(x.id)).map(x => x.id),
@@ -200,3 +204,29 @@ assert.equal(by.get('LP-GGA-FIRST-RUN').url, firstRunAudit.source_checks.gga_sta
 assert.ok(by.get('LP-GGA-EARLY-BASELINE').url.endsWith('#first-gga-change'));
 assert.ok(fs.readFileSync('LEARNING_PATH.md', 'utf8').includes('### First GGA change'));
 console.log('PASS GGA run at #2, first measured change at #7, ARC-AGI-3 starter at #9 and prior progress');
+
+// Keep the published checklist and progress identities intact while adding the missing scopes.
+const firstRunIds = new Set(firstRunLeaves.map(resource => resource.id));
+assert.equal(firstRunLeaves.length, knowledgeAudit.resources_before);
+assert.deepEqual(l.filter(resource => firstRunIds.has(resource.id)), firstRunLeaves);
+assert.deepEqual(l.filter(resource => !firstRunIds.has(resource.id)).map(resource => resource.id),
+  knowledgeAudit.added.map(resource => resource.id));
+assert.deepEqual(m.entry_points, firstRunPath.entry_points);
+assert.equal(m.bank.length, knowledgeAudit.bank);
+assert.deepEqual(m.bank, firstRunPath.bank);
+assert.deepEqual(l.reduce((counts, resource) => {
+  counts[resource.platform] = (counts[resource.platform] ?? 0) + 1;
+  return counts;
+}, {}), knowledgeAudit.counts);
+for (const {id, after, url} of knowledgeAudit.added) {
+  assert.equal(by.get(id).url, url);
+  assert.equal(pos(id), pos(after) + 1);
+}
+for (const [foundation, application] of [
+  ['LP-GGA-DEMONSTRATIONS', 'LP-GGA-SYSTEM'],
+  ['LP-PRO-LONG', 'LP-ARC3-PRACTICE'],
+  ['LP-OPINE-WORLD', 'LP-ARC3-PRACTICE'],
+  ['LP-MAP-ELITES', 'LP-ARC4-INVENTION'],
+  ['LP-RLIABLE-AGENT', 'LP-ARC-PAPER-PRIZE']
+]) assert.ok(pos(foundation) >= 0 && pos(foundation) < pos(application), foundation + ' before ' + application);
+console.log('PASS knowledge coverage additions, prerequisite order and unchanged existing checklist');
