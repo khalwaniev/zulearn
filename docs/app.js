@@ -68,7 +68,7 @@
       '<a href="#'+esc(resourceAnchor(point.id))+'">'+esc(point.label)+'</a>'
     );
     const practice = links.length
-      ? '<p id="competition-practice" class="resource-guide"><strong>Competition practice</strong> · '+links.join(' · ')+'</p>'
+      ? '<p id="competition-practice" class="resource-guide"><strong>Practice shortcuts</strong> · '+links.join(' · ')+'</p>'
       : '';
     app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Start the public baselines alongside the numbered sequence. Use a fresh independent task before accelerating a familiar scope. Checkmarks record completed scopes.</p>'+practice+'<div id="next" class="next" aria-live="polite"></div>'+nodes(manifest.sections,true)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';
     showNext();

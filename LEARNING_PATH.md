@@ -1,6 +1,7 @@
 # Current learning path
 
 See the [current four-target audit and practice priorities](#four-competition-targets-2026-12-12).
+For a return to basics, open the [foundation entry audit](#foundation-entry-audit-2026-12-12).
 
 ## Previous revisions
 
@@ -50,3 +51,11 @@ The revised path has **185 resources (83 Deep-ML, 19 TensorTonic, 83 Zulearn) an
 - If a legal public replay runs but state or goal inference fails, start with CP-03 and one explicit transition prediction with a falsifying observation. Use the graph/search exercises when the hypothesis is usable but planning fails.
 - If a baseline appears stronger only on tasks used in development, repair the evaluation using D003, D007, CP-05 or the ARC-AGI-2 family split. Record excluded cases and test a fresh family with one factor changed.
 - If a familiar foundation is unlikely to block execution, attempt a small unseen transfer task independently. Use the result to place the next lesson. Use the broader RL, model training and serving work when a measured limitation calls for it.
+
+## Foundation entry audit (2026-12-12)
+
+The published baseline was `eff98d7290e7ac95c16d3d3d0fb2616bac511add`. The audit inventoried 163 tracked files and checked all 185 active resource entries and 36 bank entries for identity, fields, and links. The 130 unique references include 36 Problem Bank fragments, 12 files in Zulearn and 67 external pages after combining fragments and shared sources. The Harvard Stat 110 page returned a request-specific restriction during the automated pass. The public course directory and its Strategic Practice 2 and 4 links were verified separately. [Evidence](LEARNING_PATH_EVIDENCE.json) · [Harvard Stat 110](https://stat110.hsites.harvard.edu/strategic-practice-problems)
+
+The existing Python entry pointed at a file ending at CODE-01. CODE-02–06 were already authored in the activity registry. The [readable Python guide](PYTHON_FOUNDATIONS.md) brings those six lessons together and adds an optional toy frame-to-action exercise for independent transfer. The Learning Path opens the Python guide and the fractions entry via practice shortcuts. The existing MAT-LOG item now opens at its exact source line and links function notation to a small graphing check.
+
+Use one fresh example to recall an operation you have studied. When the explanation or implementation stalls, work through the corresponding lesson and try a fresh example afterward. Start from equivalent fractions if fraction meaning is familiar. In Python, try the original assignment and output task, then proceed to lists, functions and conditions. Practice parsing a frame and choosing an action before using a slow model to compensate for a brittle loop. [Equivalent fractions](https://khalwaniev.github.io/zulearn/#problem-OS-PA2-TI-4.29) · [Python refresher](PYTHON_FOUNDATIONS.md)

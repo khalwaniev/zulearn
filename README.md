@@ -10,10 +10,11 @@ Start with a measured public run in the competition you are working on. Use the 
 |---|---|
 | Current practice and rationale | [Competition learning path](LEARNING_PATH.md) |
 | Arithmetic lesson and local check | [Fractions](learning/NOW.md) |
+| Python refresher and first frame-to-action exercise | [Python foundations](PYTHON_FOUNDATIONS.md) |
 | Historical V1 foundations | [Master path](learning/MASTER_PATH.md) · [First-week queue](curriculum/v1/operations/WEEKLY_DAILY_WORKFLOW.md) |
 | Copyable ChatGPT Web tutoring protocol | [Tutor instructions](learning/CHATGPT_TUTOR.md) |
 | Full historical Deep-Path reference | [112 concept definitions](tracking/DEEP_PATH_EVERYTHING.md) |
-| Complementary platform allocation and factual inventory | [Platform policy](practice/PLATFORM_POLICY.md), [inventory](data/catalogue/README.md) |
+| Current platform selection and historical source inventory | [Active scopes](docs/learning-path.json) · [Source inventory](data/catalogue/README.md) |
 | Competencies, activity records and private mastery evidence | [Tracking](tracking/README.md) |
 | Atomic Anki cards | [Anki protocol](learning/ANKI.md) |
 | Original archive challenges and continuous livestream protocol | [Independent challenges](assessment/CHALLENGE_PROTOCOL.md) |
