@@ -272,3 +272,17 @@ for (const x of m.gga_supplements) assert.ok(supplementMarkup.includes('id="' + 
 assert.ok(!supplementMarkup.includes('data-unit='));
 assert.equal(M.supplementHTML([]), '');
 console.log('PASS optional GGA resources, source links and unchanged numbered completion');
+
+// Optional supplement completion uses independent namespaced browser keys.
+assert.ok(m.gga_supplements.every(x => x.complete.length >= 2));
+assert.equal(M.validate({...m,gga_supplements:[{...m.gga_supplements[0],complete:[]}]}),false);
+for(const x of m.gga_supplements){
+  assert.ok(supplementMarkup.includes('data-supplement="'+x.id+'"'));
+  assert.equal(M.supplementDone(x.id,{}),false);
+  assert.equal(M.supplementDone(x.id,{[x.id]:true}),false);
+  assert.equal(M.supplementDone(x.id,{[M.supplementKey(x.id)]:true}),true);
+  assert.ok(M.supplementHTML([x],{[M.supplementKey(x.id)]:true}).includes(' checked'));
+  assert.equal(M.completion(l[0].id,by,{[M.supplementKey(x.id)]:true},p),M.completion(l[0].id,by,{},p));
+}
+assert.ok(supplementMarkup.includes('Complete when:'));
+console.log('PASS explicit optional completion criteria and separate browser keys');
