@@ -26,7 +26,7 @@
   const supplementDone=(id,local)=>local[supplementKey(id)]===true;
   function supplementHTML(items,local={}){
     if(!items?.length)return '';
-    const group=(title,resources)=>'<h3>'+esc(title)+'</h3>'+resources.map(x=>'<div class="learning-row'+(supplementDone(x.id,local)?' done':'')+'" id="'+esc(x.id)+'"><input type="checkbox" data-supplement="'+esc(x.id)+'" aria-label="Complete optional supplement: '+esc(x.title)+'"'+(supplementDone(x.id,local)?' checked':'')+'><div class="resource"><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a><span class="platform">'+esc(x.provider)+'</span><p class="resource-guide"><strong>Find:</strong> '+esc(x.locator)+'</p><p class="resource-guide"><strong>Apply:</strong> '+esc(x.scope)+'</p><div><strong>Complete when:</strong><ul>'+x.complete.map(c=>'<li>'+esc(c)+'</li>').join('')+'</ul></div></div></div>').join('');
+    const group=(title,resources)=>'<h3>'+esc(title)+'</h3>'+resources.map(x=>'<div class="supplement-row'+(supplementDone(x.id,local)?' done':'')+'" id="'+esc(x.id)+'"><input type="checkbox" data-supplement="'+esc(x.id)+'" aria-label="Complete optional supplement: '+esc(x.title)+'"'+(supplementDone(x.id,local)?' checked':'')+'><div class="resource"><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a><span class="platform">'+esc(x.provider)+'</span><p class="resource-guide"><strong>Find:</strong> '+esc(x.locator)+'</p><p class="resource-guide"><strong>Apply:</strong> '+esc(x.scope)+'</p><div><strong>Complete when:</strong><ul>'+x.complete.map(c=>'<li>'+esc(c)+'</li>').join('')+'</ul></div></div></div>').join('');
     return '<section class="learning-stage" id="gga-supplements"><h2>GGA supplementary resources</h2><p>Optional, just-in-time support for GGA. These are not additional mandatory steps or prerequisites for running the agent. Check a supplement only when all applicable completion criteria are demonstrated independently. Reuse equivalent evidence from existing learning steps; leave unnecessary or deferred supplements unchecked. These checkmarks are saved separately and do not affect Next in sequence.</p>'+group('Selected courses and textbook',items.filter(x=>x.kind!=='reference'))+group('Technical references',items.filter(x=>x.kind==='reference'))+'</section>';
   }
   const api={leaves,validate,completion,supplementHTML,supplementKey,supplementDone};if(typeof module!=='undefined'){module.exports=api;return;}
@@ -56,7 +56,7 @@
     }else{
       e.textContent='All selected resources checked.';
     }
-    document.querySelectorAll('.learning-row').forEach(r=>r.classList.toggle('done',r.querySelector('input').checked));
+    document.querySelectorAll('.learning-row,.supplement-row').forEach(r=>r.classList.toggle('done',r.querySelector('input').checked));
   }
   function route() {
     const hash = location.hash;
