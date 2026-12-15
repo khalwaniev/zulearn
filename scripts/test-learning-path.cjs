@@ -257,3 +257,18 @@ for (const before of knowledgeLeaves) {
   assert.equal(M.completion(before.id, by, {[newKey]: true}, p), true);
 }
 console.log('PASS three revised transfer exercises, unchanged order and scoped completion');
+
+
+// Optional GGA references are separate from numbered scopes and saved completion.
+assert.equal(m.gga_supplements.length, 11);
+assert.equal(m.gga_supplements.filter(x => x.kind !== 'reference').length, 5);
+assert.equal(m.gga_supplements.filter(x => x.kind === 'reference').length, 6);
+assert.ok(m.gga_supplements.every(x => !by.has(x.id)));
+assert.ok(M.validate(m));
+assert.equal(M.validate({...m, gga_supplements: [m.gga_supplements[0], m.gga_supplements[0]]}), false);
+assert.equal(M.validate({...m, gga_supplements: [{...m.gga_supplements[0], url: 'javascript:alert(1)'}]}), false);
+const supplementMarkup = M.supplementHTML(m.gga_supplements);
+for (const x of m.gga_supplements) assert.ok(supplementMarkup.includes('id="' + x.id + '"'));
+assert.ok(!supplementMarkup.includes('data-unit='));
+assert.equal(M.supplementHTML([]), '');
+console.log('PASS optional GGA resources, source links and unchanged numbered completion');
