@@ -2,3 +2,5 @@
 .learning-stage{margin:0 0 26px}.learning-stage h2{font-size:18px;line-height:1.4;margin:20px 0 6px;padding:0 0 7px;border-bottom:1px solid var(--line);letter-spacing:-.015em}.learning-stage .learning-row{padding:10px 0}.learning-group summary{font-size:15px;color:var(--ink)}
 
 .resource-guide{font-size:13px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}.resource-guide strong{font-weight:600}.bank-problem{margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}.bank-reveal summary{font-size:14px;padding:6px 0}.bank-reveal p{margin:0 0 10px;overflow-wrap:anywhere}
+
+.supplement-row{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}.supplement-row:last-child{border-bottom:0}.supplement-row ul{margin:5px 0 0;padding-left:20px}.supplement-row li{margin:4px 0;overflow-wrap:anywhere}.supplement-row .resource-guide{margin:6px 0}@media(max-width:420px){.supplement-row{gap:9px}}
