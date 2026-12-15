@@ -2596,5 +2596,106 @@
       "id": "LP-ARC-PAPER-PRIZE",
       "label": "Paper Prize prep"
     }
+  ],
+  "gga_supplements": [
+    {
+      "id": "GGA-SUP-PYTHON",
+      "title": "futurecoder — Python from scratch",
+      "provider": "futurecoder",
+      "url": "https://futurecoder.io/",
+      "locator": "Interactive course: variables, assignment, expressions, loops, lists, functions and debugging.",
+      "scope": "Start now. Use the exercises that expose weaknesses; predict output before running, trace mistakes, then write a fresh program without help. Reuse CODE-01–06 and the starter notebook; do not repeat material already independently mastered.",
+      "kind": "course"
+    },
+    {
+      "id": "GGA-SUP-CONTROL",
+      "title": "MIT — Underactuated Robotics",
+      "provider": "MIT",
+      "url": "https://underactuated.csail.mit.edu/",
+      "locator": "Dynamical systems, feedback, state estimation and trajectory optimization; local trajectory feedback and model predictive control.",
+      "scope": "Select only relevant sections. Compare reactive, open-loop and receding-horizon control on the same synthetic moving-target task with observation/action delay and fixed budgets. Reuse CP-02 and LP-GGA-SYSTEM. No mechanical robotics specialization.",
+      "kind": "course"
+    },
+    {
+      "id": "GGA-SUP-RL",
+      "title": "UC Berkeley CS 185/285 — Deep Reinforcement Learning",
+      "provider": "UC Berkeley",
+      "url": "https://rail.eecs.berkeley.edu/deeprlcourse-sp26/",
+      "locator": "Lectures 2–3 (behavior cloning), 15–16 (model-based RL), 17–18 (offline RL), 19/23 (exploration), 24 (multi-task RL).",
+      "scope": "Study selected lectures only when needed. Explain learner-induced distribution shift, model errors and transfer. Compare a simple policy or planning change against a matched baseline in a toy game. Reuse existing RL, DAgger and world-model activities; no mandatory full course.",
+      "kind": "course"
+    },
+    {
+      "id": "GGA-SUP-DECISION",
+      "title": "Algorithms for Decision Making",
+      "provider": "MIT Press / textbook authors",
+      "url": "https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/",
+      "locator": "MDPs, online planning, state uncertainty, POMDPs and belief-state updates.",
+      "scope": "Derive and implement a small belief update and compare a belief-aware policy with an observation-only baseline under identical action and inference budgets. Reuse CP-03 and existing search exercises. The publisher page is verified; the authors' companion site algorithmsbook.com returned a verification interstitial during review.",
+      "kind": "textbook"
+    },
+    {
+      "id": "GGA-SUP-ENGINEERING",
+      "title": "Full Stack Deep Learning — reproducible experimentation",
+      "provider": "Full Stack Deep Learning",
+      "url": "https://fullstackdeeplearning.com/course/2022/",
+      "locator": "Lecture 2 / Lab 4 (infrastructure and experiment management); Lecture 3 / Lab 5 (troubleshooting and testing).",
+      "scope": "Apply the selected techniques to one GGA experiment: pin configuration, seeds and code version; save paired outcomes and traces; write a regression test; reproduce a reported result. No deployment or unrelated course modules.",
+      "kind": "course"
+    },
+    {
+      "id": "GGA-SUP-ASYNCIO",
+      "title": "Python asyncio",
+      "provider": "Python documentation",
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "locator": "Tasks, cancellation, timeouts and synchronization.",
+      "scope": "Build a CPU-sized example with a fast action loop and slow planner; cancel or reject stale results. Asyncio alone does not make blocking inference parallel.",
+      "kind": "reference"
+    },
+    {
+      "id": "GGA-SUP-THREADING",
+      "title": "Python threading",
+      "provider": "Python documentation",
+      "url": "https://docs.python.org/3/library/threading.html",
+      "locator": "Thread lifecycle, locks, events and safe shutdown.",
+      "scope": "Test an actor/coach handoff with versioned observations and clean per-game shutdown. Do not assume CPU-bound threads provide parallel speedup.",
+      "kind": "reference"
+    },
+    {
+      "id": "GGA-SUP-QUEUE",
+      "title": "Python queue",
+      "provider": "Python documentation",
+      "url": "https://docs.python.org/3/library/queue.html",
+      "locator": "Bounded queues, nonblocking operations and thread-safe communication.",
+      "scope": "Compare FIFO and newest-observation processing with a slow consumer, using CP-02; reject stale and prior-game messages.",
+      "kind": "reference"
+    },
+    {
+      "id": "GGA-SUP-PYTEST",
+      "title": "pytest — getting started",
+      "provider": "pytest documentation",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "locator": "Assertions, test discovery and small fixtures.",
+      "scope": "Test parser legality, state resets, coordinate conversion and action fallback on synthetic inputs; keep hidden games out of development.",
+      "kind": "reference"
+    },
+    {
+      "id": "GGA-SUP-PROFILER",
+      "title": "PyTorch Profiler",
+      "provider": "PyTorch documentation",
+      "url": "https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html",
+      "locator": "CPU/GPU activities, traces and memory profiling.",
+      "scope": "Measure representative inference, distinguish warm-up from steady state, and record latency p50/p95 and peak memory. Validate any speedup at matched quality.",
+      "kind": "reference"
+    },
+    {
+      "id": "GGA-SUP-TUTOR",
+      "title": "Python Tutor — visualize execution",
+      "provider": "Python Tutor",
+      "url": "https://pythontutor.com/",
+      "locator": "Step-by-step Python execution and object references.",
+      "scope": "Predict each variable state before advancing. Trace reassignment, accumulation and initialization inside versus outside a loop; then repeat unaided.",
+      "kind": "reference"
+    }
   ]
 }
