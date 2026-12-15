@@ -2605,7 +2605,12 @@
       "url": "https://futurecoder.io/",
       "locator": "Use only the interactive lessons corresponding to gaps exposed by LP-PYTHON (CODE-01–06): variable assignment/reassignment, expressions, for loops, lists, functions and execution tracing.",
       "scope": "Not new curriculum. If you cannot solve a fresh CODE-01–06 variant, study the matching futurecoder lesson and attempt its exercises until you can solve that variant independently. Count the same competency once; skip all passed topics. No full-course completion. Python Tutor is an optional aid in this same session, not another assignment.",
-      "kind": "course"
+      "kind": "course",
+      "complete": [
+        "For each Python gap that prompted this supplement, correctly predict the output and variable states of an unseen short example before running it.",
+        "Write and run one fresh equivalent CODE-01–06 variant from memory, without copying or AI assistance; explain why it works and correct any failed test.",
+        "Reuse the evidence for LP-PYTHON; if no gap exists, leave this optional supplement unchecked or mark it complete only using existing equivalent evidence."
+      ]
     },
     {
       "id": "GGA-SUP-CONTROL",
@@ -2614,7 +2619,12 @@
       "url": "https://underactuated.csail.mit.edu/",
       "locator": "Chapter 10: trajectory optimization, local trajectory feedback and MPC — recursive feasibility only if unfamiliar. Chapter 13: linear optimal control — worst-case bounded uncertainty and robust MPC. Chapter 14: parameterized feedback policies as skills — rules of composition.",
       "scope": "Existing coverage: LP-D109, LP-D068, Plan with a Learned World Model, CP-02 and LP-GGA-SYSTEM already cover filtering, learned dynamics, rollout planning and basic receding-horizon control. Skip those repetitions. New scope: constraint feasibility under replanning, disturbance-aware control and feedback skill termination/composition. Extend the existing moving-target experiment once with bounded disturbance or infeasible action constraints; compare nominal versus robust feedback at equal budgets. No second environment, generic MPC derivation, full robotics, or repeated state-estimation exercise.",
-      "kind": "course"
+      "kind": "course",
+      "complete": [
+        "Explain the distinction between nominal and robust feedback, a feasible replan, and a skill's termination condition without notes.",
+        "Extend the existing LP-GGA-SYSTEM toy environment with a bounded disturbance or action constraint; demonstrate a feasible response or legal fallback on a fresh case, and test skill termination/composition.",
+        "Save a matched-budget nominal-versus-robust comparison with constraint violations, score and latency; explain failure cases even if robust control does not improve score."
+      ]
     },
     {
       "id": "GGA-SUP-RL",
@@ -2623,7 +2633,12 @@
       "url": "https://rail.eecs.berkeley.edu/deeprlcourse-sp26/",
       "locator": "Lectures 17–18 (Offline RL Parts 1–2), Section 9 and Homework 5 only for a missing offline-RL competency.",
       "scope": "Existing coverage: LP-D069–LP-D078, LP-GGA-DEMONSTRATIONS, LP-D068 and LP-D056 already address RL basics, imitation, model-based planning, exploration and policy gradients. Do not repeat those lectures or assignments. New scope: fixed-dataset RL, out-of-distribution action/value error, conservative or behavior-constrained learning, and offline-to-online distinction. Only if a legal fixed demonstration dataset and a corresponding research question exist, compare behavior cloning already implemented in LP-GGA-DEMONSTRATIONS against one conservative offline method using the same data and held-out evaluation. Offline competition execution does not imply offline RL training. If native D078 or another completed activity already covers the method, use that evidence and skip the duplicate.",
-      "kind": "course"
+      "kind": "course",
+      "complete": [
+        "Explain fixed-dataset RL, why unsupported actions can cause value overestimation, and how one conservative or behavior-constrained method addresses it; distinguish offline training from offline inference.",
+        "If the research requires offline RL and legally usable fixed data exist, implement or reproduce one method on the existing demonstration setup and compare it against the same behavior-cloning baseline using fixed train/eval splits and matched evaluation budgets.",
+        "Record data provenance, held-out results, and at least one unsupported-action failure or diagnostic. If no relevant data or research question exists, defer rather than fabricate evidence."
+      ]
     },
     {
       "id": "GGA-SUP-DECISION",
@@ -2632,7 +2647,12 @@
       "url": "https://mitpress.mit.edu/9780262047012/algorithms-for-decision-making/",
       "locator": "Chapter 22: Online Belief State Planning; use preceding POMDP definitions only as needed.",
       "scope": "Existing coverage: LP-D070, LP-D008, LP-DML-BELIEF, LP-ALG-SEARCH and CP-03 cover MDPs, Bayesian updates, basic search and information-gain probes. Do not repeat those chapters or derivations. New scope: planning over future observations and actions under persistent state uncertainty; distinguish belief-tree search from fully observed search. Extend CP-03 only if needed with a noisy observation or stochastic transition and an action whose value depends on future information; compare a belief-tree planner against the existing probe policy at a fixed budget. No second basic belief-update assignment.",
-      "kind": "textbook"
+      "kind": "textbook",
+      "complete": [
+        "Without notes, explain why an online belief-tree planner branches on both actions and possible observations and how this differs from ordinary state search.",
+        "Extend CP-03 with one noisy-observation or stochastic-transition variant in which information changes a future decision. Compute a small belief-tree action value independently and verify against exhaustive enumeration or a hand-calculated oracle.",
+        "Compare the existing probe policy and belief-tree policy under the same action/inference budget; record outcomes and one limitation. Reuse existing evidence if it already demonstrates these skills."
+      ]
     },
     {
       "id": "GGA-SUP-ENGINEERING",
@@ -2641,7 +2661,12 @@
       "url": "https://fullstackdeeplearning.com/course/2022/",
       "locator": "2022 Lecture 2 / Lab 4: experiment management; Lecture 3 / Lab 5: troubleshooting and testing. Select tracking, data/model checks and regression-testing segments only.",
       "scope": "Existing coverage: LP-D032, LP-D007, LP-RLIABLE-AGENT, CP-05, LP-GGA-SYSTEM and LP-GGA-PRACTICE already assign checkpointing, metrics, statistical evaluation and reproducibility evidence. Skip those repetitions. New scope: structured configuration and run provenance, automated regression checks, failure localization and reproducible artifact retrieval. Add these to one existing GGA experiment; reuse pytest reference for implementation. No duplicate experiment or text-recognition lab; no deployment course.",
-      "kind": "course"
+      "kind": "course",
+      "complete": [
+        "For one existing experiment, save its code version, configuration, seed, data/model provenance, environment and output path.",
+        "Automate at least one relevant existing correctness check; demonstrate that the check fails when a known defect is deliberately introduced and passes after restoring the correct code.",
+        "Reproduce one saved deterministic output exactly, or a stochastic result within a predeclared tolerance, using the recorded configuration; document one localized failure. Reuse pytest evidence rather than starting another experiment."
+      ]
     },
     {
       "id": "GGA-SUP-ASYNCIO",
@@ -2650,7 +2675,11 @@
       "url": "https://docs.python.org/3/library/asyncio.html",
       "locator": "Tasks, cancellation, timeouts; consult only when implementing asynchronous coordination.",
       "scope": "CP-02/06 and LP-GGA-SYSTEM already specify scheduling, staleness and fallback behavior. Do not repeat their traces. New implementation scope: task lifecycle, bounded waiting and cancellation cleanup. Use the existing scheduler test once, only if the implementation uses asyncio; do not introduce it just to complete a reference. Cancellation does not guarantee GPU work stops, and asyncio does not make blocking inference parallel.",
-      "kind": "reference"
+      "kind": "reference",
+      "complete": [
+        "If asyncio is used, demonstrate timeout or cancellation handling in the existing actor/planner test; verify cleanup, legal fallback and rejection of late results.",
+        "Explain why cancelling an asyncio task may not stop underlying blocking or GPU work; verify that a stale result cannot dispatch an action. Defer if the implementation does not use asyncio."
+      ]
     },
     {
       "id": "GGA-SUP-THREADING",
@@ -2659,7 +2688,11 @@
       "url": "https://docs.python.org/3/library/threading.html",
       "locator": "Thread lifecycle, locks, events, safe shutdown.",
       "scope": "CP-02/06 and LP-GGA-SYSTEM already cover scheduling and actor/coach staleness. New implementation scope: atomic handoff, race avoidance and shutdown/join. If the actor uses threads, implement these in the same existing scheduler or actor test; otherwise defer. Do not repeat asyncio work or assume CPU-bound threads yield parallel speedup.",
-      "kind": "reference"
+      "kind": "reference",
+      "complete": [
+        "If threads are used, demonstrate synchronized access to shared state, a versioned actor/coach handoff and shutdown/join in the existing test.",
+        "Pass cases for a stale/prior-game message and concurrent or interleaved access; verify no worker remains after shutdown. Explain the GIL limitation. Defer if threads are not needed."
+      ]
     },
     {
       "id": "GGA-SUP-QUEUE",
@@ -2668,7 +2701,11 @@
       "url": "https://docs.python.org/3/library/queue.html",
       "locator": "Bounded Queue, Empty/Full, nonblocking operations.",
       "scope": "FIFO versus newest-frame scheduling is already assigned in CP-02; do not redo it. Only learn the API needed to implement bounded thread-safe message handoff and overflow behavior in the existing test. Reuse the threading/asyncio integration where appropriate; no standalone project.",
-      "kind": "reference"
+      "kind": "reference",
+      "complete": [
+        "If a bounded queue is used, verify its maximum size, overflow policy and empty/full behavior with the existing scheduler fixture.",
+        "Demonstrate that the configured handoff rejects stale messages and produces the expected legal dispatch trace. Reuse CP-02 expected results; no second scheduling project."
+      ]
     },
     {
       "id": "GGA-SUP-PYTEST",
@@ -2677,7 +2714,11 @@
       "url": "https://docs.pytest.org/en/stable/getting-started.html",
       "locator": "Test discovery, assertions, fixtures and parametrization as needed.",
       "scope": "Reuse existing CP-02/03/06 and LP-GGA-SYSTEM fixtures and expected outputs. New scope is converting a few existing checks into repeatable automated tests, not solving those problems again. Count this under Full Stack Deep Learning engineering; no additional project.",
-      "kind": "reference"
+      "kind": "reference",
+      "complete": [
+        "Convert at least one already-solved fixture into an executable pytest test, ideally parametrized for normal and boundary cases.",
+        "Run the test suite; demonstrate one intentional failure and a clean pass after restoring the implementation. Save the command and result. Count the same evidence for Full Stack Deep Learning."
+      ]
     },
     {
       "id": "GGA-SUP-PROFILER",
@@ -2686,7 +2727,11 @@
       "url": "https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html",
       "locator": "Profiler CPU/CUDA activities, operator timing, traces and memory attribution.",
       "scope": "LP-D082, CP-06 and LP-GGA-PRACTICE already require end-to-end latency and resource metrics. Do not rerun them as a separate assignment. Only if an actual bottleneck is observed, use one existing inference workload to attribute cost to operators, host/device synchronization or transfers; use the existing matched-budget benchmark to validate the fix. Do not equate profiler instrumentation time with production latency.",
-      "kind": "reference"
+      "kind": "reference",
+      "complete": [
+        "If a measured bottleneck warrants profiling, save a trace from the existing workload with the relevant CPU/CUDA activities and identify a specific costly operator, transfer or synchronization point.",
+        "Explain the trace and distinguish profiled timing from uninstrumented latency; verify any proposed optimization using the existing matched workload and quality check. A justified no-change conclusion is valid; defer if no profiling is needed."
+      ]
     },
     {
       "id": "GGA-SUP-TUTOR",
@@ -2695,7 +2740,11 @@
       "url": "https://pythontutor.com/",
       "locator": "Execution visualization for the same Python exercises.",
       "scope": "Not a new competency or separate learning task. Use only when stuck tracing LP-PYTHON/futurecoder code, predict each next state, then solve the original fresh variant unaided. No duplicate exercise set.",
-      "kind": "reference"
+      "kind": "reference",
+      "complete": [
+        "When execution tracing is the gap, predict each relevant variable/object state before stepping through one existing exercise.",
+        "Close the visualization and solve a fresh equivalent variant unaided; explain the state transitions. Reuse LP-PYTHON/futurecoder evidence. Defer if visualization is unnecessary."
+      ]
     }
   ]
 }
