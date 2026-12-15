@@ -8,6 +8,12 @@
   function validate(m){
     if(m.schema_version!==1||!Array.isArray(m.sections)||!Array.isArray(m.bank))return false;
     const ls=leaves(m.sections),ids=new Set(ls.map(x=>x.id)),bs=new Set(m.bank.map(x=>x.id));
+    const supplements = m.gga_supplements ?? [];
+    if (!Array.isArray(supplements) ||
+        !supplements.every(x => x && typeof x.id === 'string' && x.id.startsWith('GGA-SUP-') && !ids.has(x.id) &&
+          ['title','provider','locator','scope'].every(k => typeof x[k] === 'string' && x[k].trim()) &&
+          ['course','textbook','reference'].includes(x.kind) && typeof x.url === 'string' && /^https:\/\//.test(x.url)) ||
+        new Set(supplements.map(x => x.id)).size !== supplements.length) return false;
     const entryPoints = m.entry_points ?? [];
     if (!Array.isArray(entryPoints) ||
         !entryPoints.every(point => point && ids.has(point.id) && typeof point.label === 'string' && point.label.trim()) ||
@@ -15,7 +21,12 @@
     return ls.length===ids.size&&bs.size===m.bank.length&&ls.every(x=>x.id&&x.title&&['Deep-ML','TensorTonic','Zulearn'].includes(x.platform)&&(/^https:\/\//.test(x.url)||x.url==='#problem-'+encodeURIComponent(x.id)&&bs.has(x.id)))&&m.bank.every(x=>ids.has(x.id)&&ls.find(l=>l.id===x.id).url==='#problem-'+encodeURIComponent(x.id)&&/^https:\/\//.test(x.source_url));
   }
   function completion(id,by,local,progress){const key=by.get(id)?.completion_key||id;return Object.prototype.hasOwnProperty.call(local,key)?local[key]===true:!!by.get(id)?.committed_id&&doneStatus(progress.records?.[by.get(id).committed_id]?.status)}
-  const api={leaves,validate,completion};if(typeof module!=='undefined'){module.exports=api;return;}
+  function supplementHTML(items){
+    if(!items?.length)return '';
+    const group=(title,resources)=>'<h3>'+esc(title)+'</h3>'+resources.map(x=>'<div class="resource" id="'+esc(x.id)+'"><p><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a> <span class="platform">'+esc(x.provider)+'</span></p><p><strong>Find:</strong> '+esc(x.locator)+'</p><p><strong>Apply:</strong> '+esc(x.scope)+'</p></div>').join('');
+    return '<section class="learning-stage" id="gga-supplements"><h2>GGA supplementary resources</h2><p>Optional, just-in-time support for GGA. These are not additional mandatory steps or prerequisites for running the agent. Use the selected scopes only; keep existing learning and experimentation active.</p>'+group('Selected courses and textbook',items.filter(x=>x.kind!=='reference'))+group('Technical references',items.filter(x=>x.kind==='reference'))+'</section>';
+  }
+  const api={leaves,validate,completion,supplementHTML};if(typeof module!=='undefined'){module.exports=api;return;}
   let manifest,progress,local={},by,ordered,numberBy,storageOK=true;
   const app=document.getElementById('app');
   const get=async path=>{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('Could not open '+path);return r.json()};
@@ -54,7 +65,7 @@
     });
 
     const resource = hash.startsWith('#resource-');
-    const target = resource || hash.startsWith('#problem-') ? document.getElementById(hash.slice(1)) : null;
+    const target = resource || hash.startsWith('#problem-') || hash === '#gga-supplements' ? document.getElementById(hash.slice(1)) : null;
     if (!target) {
       window.scrollTo(0, 0);
       return;
@@ -68,9 +79,9 @@
       '<a href="#'+esc(resourceAnchor(point.id))+'">'+esc(point.label)+'</a>'
     );
     const practice = links.length
-      ? '<p id="competition-practice" class="resource-guide"><strong>Practice shortcuts</strong> · '+links.join(' · ')+'</p>'
+      ? '<p id="competition-practice" class="resource-guide"><strong>Practice shortcuts</strong> · '+links.join(' · ')+(manifest.gga_supplements?.length?' · <a href="#gga-supplements">GGA supplementary resources</a>':'')+'</p>'
       : '';
-    app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Run the GGA starter, then use Python and NumPy to make one measured change. Use the shortcuts for ARC practice or a foundation review. Checkmarks record completed scopes.</p>'+practice+'<div id="next" class="next" aria-live="polite"></div>'+nodes(manifest.sections,true)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';
+    app.innerHTML='<section id="resources"><h1>Learning Path</h1><p class="resource-guide">Run the GGA starter, then use Python and NumPy to make one measured change. Use the shortcuts for ARC practice or a foundation review. Checkmarks record completed scopes.</p>'+practice+'<div id="next" class="next" aria-live="polite"></div>' +nodes(manifest.sections,true)+supplementHTML(manifest.gga_supplements)+'</section><section id="bank" hidden><h1>Problem Bank</h1>'+manifest.bank.map(x=>row(x,true)).join('')+'</section><p id="saveStatus" role="status" class="save-status"></p>';
     showNext();
     route();
     if(!storageOK)document.getElementById('saveStatus').textContent='Browser storage unavailable. Checkmarks cannot persist after reload.';
